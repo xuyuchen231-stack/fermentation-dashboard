@@ -6,6 +6,7 @@
 <title>发酵数字孪生研究结果</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fff;color:#171717;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1060px;margin:auto;padding:clamp(20px,5vw,58px)}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.15;margin:0 0 14px}h2{margin:0 0 12px;font-size:1.55rem}h3,p{margin:0 0 8px}section,footer{margin-top:34px;border-top:1px solid #ccc;padding-top:20px}.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px}.value{font-size:clamp(1.5rem,4vw,2.4rem);font-weight:700}figure{margin:18px 0}img{display:block;width:100%;height:auto}figcaption,small{color:#484848}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #ddd}a{color:inherit;text-underline-offset:3px}footer a{display:inline-block;margin:0 18px 8px 0}
+.atlas-figure{margin:26px 0 34px}.atlas-figure figcaption{margin-top:8px}
 </style>
 </head>
 <body><main>
@@ -16,24 +17,22 @@
 <article><h3>干细胞重 · 提前 4 小时</h3><p class="value">1.908 → 1.599 g/L</p><p>UAB F1–F5 平均绝对误差，选定基线 → 残差模型。5 批中 4 批误差下降。</p></article>
 </section>
 <section id="atlas"><h2>预测结果图册</h2>
-<div class="results"><figure><img loading="lazy" src="atlas/page-2.png" alt="TU Berlin OD600 实测曲线及预测误差"><figcaption>TU Berlin · OD600</figcaption></figure>
-<figure><img loading="lazy" src="atlas/page-5.png" alt="UAB F1–F5 干细胞重实测曲线及预测误差"><figcaption>UAB F1–F5 · 干细胞重</figcaption></figure></div>
-<details><summary>完整图册 · 191 页</summary><iframe loading="lazy" title="完整发酵预测曲线图册" src="Fermentation_Complete_Curve_Atlas_BW.pdf#page=2" style="width:100%;height:75vh;border:0"></iframe></details>
+<figure class="atlas-figure"><h3>留出批次的干细胞重预测</h3><a href="atlas/page-186.png"><img loading="lazy" src="atlas/page-186.png" alt="F1 与 F5 的实测值、基线和残差模型预测及逐点误差"></a><figcaption>提前 4 小时，化验延迟 30 分钟。图展示 F1、F5 的逐点实测与预测。该图未叠加逐点区间；原基准对该任务的独立组数量不足以完成训练、校准和测试。<br>来源：<a href="https://doi.org/10.34810/data2945">10.34810/data2945</a> · <a href="Fermentation_Complete_Curve_Atlas_BW.pdf#page=186">图册第 186 页</a></figcaption></figure><figure class="atlas-figure"><h3>训练误差与留出误差</h3><a href="atlas/page-188.png"><img loading="lazy" src="atlas/page-188.png" alt="训练及留出误差随迭代变化，阴影表示折间波动"></a><figcaption>提前 4 小时，化验延迟 30 分钟。阴影表示实际留出组之间的误差范围。现有分组的独立性证据不足，因此未估计统计置信区间。<br>来源：<a href="https://doi.org/10.34810/data1118">10.34810/data1118</a> · <a href="Fermentation_Complete_Curve_Atlas_BW.pdf#page=188">图册第 188 页</a></figcaption></figure><figure class="atlas-figure"><h3>模型与基线的配对误差</h3><a href="atlas/page-187.png"><img loading="lazy" src="atlas/page-187.png" alt="TU Berlin 和 UAB 的各留出组配对误差差值及 UAB 区间"></a><figcaption>UAB 菱形旁的误差线为按整批重采样得到的描述性 95% 自助法区间，基于 5 个批次。TU Berlin 只有 3 个反应器列分组，图册未估计分组自助法区间。<br>来源：<a href="https://doi.org/10.34810/data2945">10.34810/data2945</a> · <a href="https://doi.org/10.14279/depositonce-19528">TU Berlin 数据</a> · <a href="Fermentation_Complete_Curve_Atlas_BW.pdf#page=187">图册第 187 页</a></figcaption></figure><figure class="atlas-figure"><h3>生物量预测区间与实际覆盖率</h3><a href="atlas/page-189.png"><img loading="lazy" src="atlas/page-189.png" alt="名义 80% 预测带、实测点及各提前量的实际覆盖率"></a><figcaption>名义 80% 分组预测区间已画在左图。右图报告各提前量的实际整组覆盖率与平均带宽。区间校准依赖分组可交换假设。<br>来源：<a href="https://doi.org/10.34810/data673">10.34810/data673</a> · <a href="Fermentation_Complete_Curve_Atlas_BW.pdf#page=189">图册第 189 页</a></figcaption></figure><details><summary>完整图册 · 191 页</summary><iframe loading="lazy" title="完整发酵预测曲线图册" src="Fermentation_Complete_Curve_Atlas_BW.pdf#page=2" style="width:100%;height:75vh;border:0"></iframe></details>
 <p><a href="Fermentation_Complete_Curve_Atlas_BW.pdf">打开图册 PDF</a></p></section>
 <section>
 <h2>新增观测与预测</h2>
 <p>32 个新增变量任务，384 组设置中 367 组可评分。</p>
-<figure><img src="additional-data/observed_series.svg" alt="乳酸、3-HP、葡萄糖、乙酸与酶活性的观测曲线"></figure>
+<figure><img src="additional-data/observed_series.svg" alt="乳酸、3-HP、葡萄糖、乙酸与酶活性的观测曲线"><figcaption>来源：<a href="additional-data/index.html#sources">新增任务的原始数据与 DOI</a>。曲线展示观测值；各任务缺少足够的独立重复来校准预测区间。</figcaption></figure>
 <div class="scroll"><table><caption>提前 4 小时，无额外延迟，留出 MAE（g/L）</caption>
 <thead><tr><th scope="col">预测目标</th><th scope="col">最近观测值</th><th scope="col">选定基线</th><th scope="col">嵌套选择</th></tr></thead>
 <tbody><tr><td>UAB1104 3-HP</td><td>2.739</td><td>0.280</td><td>0.280</td></tr><tr><td>UAB1807 3-HP</td><td>3.561</td><td>0.742</td><td>0.742</td></tr><tr><td>UAB2286 葡萄糖</td><td>4.299</td><td>3.181</td><td>3.393</td></tr></tbody>
 </table></div>
-<figure><img loading="lazy" src="additional-data/training_curves.svg" alt="四项预测目标的训练误差和留出误差随迭代次数变化"></figure>
+<figure><img loading="lazy" src="additional-data/training_curves.svg" alt="四项预测目标的训练误差和留出误差随迭代次数变化"><figcaption>来源：<a href="https://doi.org/10.34810/data1104">UAB1104</a>、<a href="https://doi.org/10.34810/data1807">UAB1807</a>、<a href="https://doi.org/10.34810/data2286">UAB2286</a>。每条线对应一个留出组；独立重复不足，未估计置信区间。</figcaption></figure>
 </section>
 <section>
 <h2>敏感性分析</h2>
 <p>UAB F1–F5 · 6,000 个扰动种子 · 24,000 条模型结果</p>
-<figure><img loading="lazy" src="sensitivity/held_out_errors.svg" alt="各留出批次的干细胞重与甲醇预测误差"><figcaption>区间为扰动结果的第 10 至第 90 百分位。</figcaption></figure>
+<figure><img loading="lazy" src="sensitivity/held_out_errors.svg" alt="各留出批次的干细胞重与甲醇预测误差"><figcaption>来源：<a href="https://doi.org/10.34810/data2945">UAB F1–F5</a>。区间表示扰动结果的第 10 至第 90 百分位，描述对输入扰动的敏感性。</figcaption></figure>
 <p>简化质量平衡模型收敛率较高。加入抑制或损失项后，留出误差没有稳定下降。</p>
 </section>
 <section>
