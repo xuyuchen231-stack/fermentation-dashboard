@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="UAB F1–F5 甲醇主实验的逐批误差、代表轨迹与独立报告的扰动试验。">
+<title>甲醇主实验 · 发酵数字孪生研究结果</title>
+<link rel="stylesheet" href="../dashboard.css">
+<style>
+.paper-intro{max-width:72ch}.paper-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1px;background:#bfbfbf;border:1px solid #bfbfbf;margin-top:1.4rem}
+.paper-facts>div{background:#f6f6f6;padding:.85rem 1rem}.paper-facts strong{display:block;font-size:1.15rem}
+.paper-main figure{max-width:100%;border:1px solid #d0d0d0;padding:clamp(.65rem,2vw,1.45rem)}
+.paper-main figure img{display:block;width:100%;height:auto;filter:none}
+.paper-main figcaption{max-width:87ch;margin-top:1rem}
+.figure-tools{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
+.paper-main summary{font-size:1rem}
+.paper-main aside{margin-top:1rem;padding:.75rem 1rem;border-left:3px solid #222;background:#f5f5f5}
+.paper-main .method-table th,.paper-main .method-table td{white-space:normal;vertical-align:top}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="bar-inner">
+<a class="brand" href="../">发酵数字孪生</a>
+<nav aria-label="甲醇实验导航"><a href="#batch-errors">逐批误差</a><a href="#trajectories">实测与预测</a><a href="#perturbation">扰动试验</a><a href="#methods">数据与方法</a></nav>
+</div></div>
+<main class="paper-main">
+<header class="intro">
+<p class="meta">UAB DATA2945 · F1–F5</p>
+<h1>甲醇主实验</h1>
+<p class="paper-intro"><strong>质量平衡可以跟踪生物量，甲醇积累仍是误差较大的阶段。</strong> 五批整批留出回放中，加入岭回归校正后，干细胞重和残余甲醇的平均误差都上升。下面可以先看每批误差，再回到 F3 和 F5 的实测与预测曲线。</p>
+<div class="paper-facts" aria-label="五批等权平均结果">
+<div><strong>2.40 → 4.74 g/L</strong>干细胞重 MAE</div>
+<div><strong>5.96 → 15.99 g/L</strong>残余甲醇 MAE</div>
+<div><strong>7.30 → 18.18 g/L</strong>甲醇上升区间 MAE</div>
+</div>
+<p class="meta" style="margin-top:.65rem">质量平衡 → 加岭校正。五批等权。干细胞重及全段甲醇各有 40 个评分点，上升区间有 28 个。</p>
+</header>
+
+<section id="batch-errors">
+<h2>F1–F5 逐批误差</h2>
+<p class="section-intro">看整体平均值之前，先看每一批。甲醇上升区间中，岭校正在 F2、F5 降低了误差，在 F1、F3、F4 提高了误差。</p>
+<figure>
+<img src="figure-1-batch-mae.svg" width="930" height="310" alt="F1 至 F5 五批实测与预测的平均绝对误差。三图分别是干细胞重、全段残余甲醇和甲醇上升区间。实心柱是质量平衡，斜线柱是加岭校正。">
+<figcaption lang="en"><strong>Figure 1. Batch-wise prediction errors under leave-one-batch-out replay.</strong> (A) Dry cell weight, (B) residual methanol at all scored times, and (C) residual methanol during intervals with rising measured concentrations. Each held-out batch was scored using models fitted on the other four batches. The number of scored observations is shown below each batch. Consecutive measured increases define the accumulation subset retrospectively.</figcaption>
+<div class="figure-tools" aria-label="Figure 1 downloads"><a class="button" href="figure-1-batch-mae.pdf" download>PDF</a><a class="button" href="figure-1-batch-mae.svg" download>SVG</a><a class="button" href="figure-1-batch-mae.csv" download>绘图 CSV</a></div>
+</figure>
+<details>
+<summary>查看逐批评分表</summary>
+<div class="scroll" tabindex="0" aria-label="F1 到 F5 逐批评分">
+<table><caption>各批 MAE（g/L），质量平衡 → 加岭回归校正</caption>
+<thead><tr><th scope="col">留出批次</th><th scope="col">全段评分点</th><th scope="col">干细胞重</th><th scope="col">全段残余甲醇</th><th scope="col">甲醇上升区间</th><th scope="col">上升区间评分点</th></tr></thead>
+<tbody>
+<tr><th scope="row">F1</th><td>7</td><td>1.50 → 2.13</td><td>0.51 → 3.98</td><td>0.76 → 6.34</td><td>4</td></tr>
+<tr><th scope="row">F2</th><td>8</td><td>2.73 → 2.75</td><td>9.16 → 7.60</td><td>9.16 → 7.60</td><td>8</td></tr>
+<tr><th scope="row">F3</th><td>8</td><td>2.83 → 8.47</td><td>1.62 → 28.33</td><td>2.16 → 30.41</td><td>3</td></tr>
+<tr><th scope="row">F4</th><td>9</td><td>0.93 → 6.37</td><td>0.80 → 25.02</td><td>0.92 → 26.53</td><td>7</td></tr>
+<tr><th scope="row">F5</th><td>8</td><td>4.00 → 3.98</td><td>17.69 → 15.02</td><td>23.52 → 20.00</td><td>6</td></tr>
+</tbody></table></div>
+</details>
+</section>
+
+<section id="trajectories">
+<h2>典型批次与高甲醇误差批次</h2>
+<p class="section-intro"><strong>F3</strong> 是按质量平衡模型的全段甲醇 MAE 取的中位批次。<strong>F5</strong> 在同一口径下误差最高，后段实测甲醇明显上升，两条预测曲线都低于实测。两列使用同一纵轴尺度，方便直接比较。</p>
+<figure>
+<img src="figure-2-trajectories.svg" width="840" height="560" loading="lazy" alt="F3 和 F5 的干细胞重和残余甲醇轨迹。黑点是实测，黑实线是质量平衡，灰虚线是质量平衡加岭校正。">
+<figcaption lang="en"><strong>Figure 2. Held-out dry-cell-weight and methanol trajectories for F3 and F5.</strong> F3 was selected as the median batch by the simplified mass-balance model’s residual methanol MAE, and F5 as the batch with the largest MAE under the same criterion. Points denote measurements, solid lines denote the simplified mass-balance prediction, and dashed lines denote the ridge-corrected prediction. Both columns share the same scale within each variable. Times are elapsed hours in the feed phase.</figcaption>
+<div class="figure-tools" aria-label="Figure 2 downloads"><a class="button" href="figure-2-trajectories.pdf" download>PDF</a><a class="button" href="figure-2-trajectories.svg" download>SVG</a><a class="button" href="figure-2-trajectories.csv" download>绘图 CSV</a><a class="button" href="../ridge-validation/predictions.csv" download>F1–F5 全部逐点预测</a></div>
+</figure>
+</section>
+
+<section id="perturbation">
+<h2>扰动试验</h2>
+<p class="section-intro">这组结果考察同一批次在反复计算下的误差波动。图中点为中位数，误差线为第 10 至第 90 百分位，两条纵轴均用对数尺度。</p>
+<aside><strong>和上面的原始回放分开读。</strong> 图 3 采用固定批次顺序的 5,768 个种子，共 23,072 条模型结果。另有 232 个早期种子随完整表保留。扰动试验复用了同一组五批，误差线描述扰动分布。</aside>
+<figure>
+<img src="figure-3-perturbation.svg" width="880" height="365" loading="lazy" alt="四个机理模型在 F1 至 F5 各批的干细胞重与残余甲醇误差。点为中位数、误差线为第十和第九十分位数，纵轴为对数尺度。">
+<figcaption lang="en"><strong>Figure 3. Within-batch variability of prediction errors across perturbation runs.</strong> Symbols show median MAE and whiskers show the 10th and 90th empirical percentiles in the fixed-order cohort (5,768 seeds, four models per seed). The same five held-out batches are reused across seeds. Only finite errors are summarized, including finite errors from fits that reached their evaluation limit. Both vertical axes are logarithmic.</figcaption>
+<div class="figure-tools" aria-label="Figure 3 downloads"><a class="button" href="figure-3-perturbation.pdf" download>PDF</a><a class="button" href="figure-3-perturbation.svg" download>SVG</a><a class="button" href="figure-3-perturbation-quantiles.csv" download>绘图 CSV</a><a class="button" href="../sensitivity/sensitivity_results_with_cohort.csv" download>原始扰动结果 CSV</a></div>
+</figure>
+</section>
+
+<section id="methods">
+<h2>数据与评估口径</h2>
+<div class="scroll" tabindex="0" aria-label="原始回放和扰动试验的区别">
+<table class="method-table">
+<thead><tr><th scope="col">评估类型</th><th scope="col">比较内容</th><th scope="col">统计单位</th></tr></thead>
+<tbody>
+<tr><th scope="row">原始留批回放 · 图 1–2</th><td>在已记录的进料和体积条件下回放同一个留出批次，对照质量平衡与岭回归校正。</td><td>每次留出一整批，报告逐批 MAE。汇总时五批等权。</td></tr>
+<tr><th scope="row">扰动试验 · 图 3</th><td>用同一组历史批次评估四个机理模型在扰动和不同训练批次抽样下的误差变化。</td><td>按留出批次分别汇总种子分布。种子数代表计算次数。</td></tr>
+</tbody>
+</table></div>
+<p style="margin-top:.85rem">原数据来自 <a href="https://doi.org/10.34810/data2945">UAB DATA2945</a>。甲醇上升区间通过相邻两次实测之间的浓度增加确定，用于事后误差诊断。</p>
+<div class="figure-tools"><a class="button" href="build_figures.py" download>绘图脚本</a><a class="button" href="../#result-browser">完整结果浏览器</a></div>
+</section>
+</main>
+</body></html>

@@ -3,3 +3,16 @@
 Static research website. Open index.html or serve this directory with a static HTTP server. The additional-data directory contains the latest results. Downloadable reports, data tables, figures, and source references are included.
 
 The original website code may be used, modified, and redistributed under the MIT License. Third-party datasets, publications, and other cited materials retain their original rights and terms. See source-audit and individual download packages for provenance.
+
+## Monochrome dashboard
+
+Serve the repository root with `python -m http.server 8000` and open
+`http://localhost:8000`. The full result tables are loaded on demand. The first
+page retains the original reports, experiment figures, and source links.
+
+The interactive batch plots use `ridge-validation/predictions.csv` and
+`ridge-validation/batch_mae.csv`. Baseline results in `result-data/` are
+extracted from `Fermentation_Public_Training.zip`. New-task results use
+`downloads/Additional_Data_Results_Sources.zip`, and the perturbation table uses
+`sensitivity/sensitivity_results_with_cohort.csv`. The ridge configuration
+table reads the published CSV directly.
