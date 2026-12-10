@@ -8,17 +8,17 @@
 <body><div class="sitebar"><div class="bar-inner"><a class="brand" href="#overview">发酵数字孪生</a><nav aria-label="主要导航"><a href="#overview">概览</a><a href="methanol/">甲醇主实验</a><a href="#result-browser">完整结果</a><a href="#atlas">实验图表</a><a href="#reliability">数据与复现</a></nav></div></div><main>
 <header class="intro" id="overview">
   <p class="meta">科研结果 · <i>Komagataella phaffii</i></p>
-  <h1>发酵数字孪生研究结果</h1>
-  <p><strong>生物量回放误差明显下降，甲醇积累段仍容易偏离实测。</strong> 下图可以查看 F1–F5 每一批，也能打开逐批成绩和完整实验结果。</p>
+  <h1>预测发酵罐里的生物量和残余甲醇</h1>
+  <p>用历史发酵数据建模，每次留出一个完整批次，检验模型在未见批次上的表现。</p>
   <div class="lead-layout">
     <div class="chart-shell">
       <div class="chart-head">
         <div><h3>同一批次的实测与预测</h3><p class="meta">UAB F1–F5 · 整批留出历史回放</p></div>
-        <label>选择批次 <select id="hero-batch"><option>F1</option><option>F2</option><option>F3</option><option>F4</option><option selected>F5</option></select></label>
+        <label>批次 <select id="hero-batch"><option>F1</option><option>F2</option><option>F3</option><option>F4</option><option selected>F5</option></select></label>
       </div>
       <div class="legend" aria-label="图例"><span><i class="dot"></i>实测</span><span><i></i>质量平衡</span><span><i class="dash"></i>加岭回归校正</span></div>
       <div id="hero-curves" aria-live="polite"></div>
-      <p class="chart-caption meta" id="hero-caption"></p>
+      <p class="chart-caption meta" id="hero-caption"></p><noscript><a href="methanol/figure-2-trajectories.svg">查看实测与预测图</a></noscript>
       <div class="actions"><button id="hero-csv" type="button">下载所选批次 CSV</button><button id="hero-svg" type="button">下载双图 SVG</button><a class="button" href="#atlas">查看 F1 与 F5 对照</a></div>
     </div>
     <aside class="scorecard" aria-label="五批汇总误差">
@@ -26,30 +26,18 @@
       <p class="meta">初值保持 → 简化质量平衡 · 批次等权 MAE</p>
       <div class="score"><p>干细胞重</p><strong>21.75 → 2.40</strong><p class="meta">g/L</p></div>
       <div class="score"><p>残余甲醇</p><strong>6.53 → 5.96</strong><p class="meta">g/L</p></div>
-      <p class="meta">每个变量 40 个评分点。使用历史进料和体积做回放，自有发酵罐前瞻验证待完成。</p>
-      <div class="actions"><a class="button primary" href="methanol/">查看甲醇主实验</a><a class="button" href="#result-browser">查看完整结果</a><a class="button" href="#reliability">检查数据证据</a></div>
+      <div class="score"><p>甲醇积累段</p><strong>7.30</strong><p class="meta">g/L · 简化质量平衡</p></div>
+      <p class="meta">五批整批留出。积累段共 28 个评分点。</p>
+      <div id="conclusions" aria-labelledby="takeaway">
+        <h2 id="takeaway">关键结论</h2>
+        <p><strong>F1–F5 保留简化质量平衡。</strong> 岭校正使甲醇积累段 MAE 升至 18.18 g/L。</p>
+        <p><strong>在线信号值得继续验证。</strong> DATA1118 的同点 MAE 从 21.77 降至 3.99 g/L，共 4 个留出组、17 个评分点。</p>
+      </div>
     </aside>
   </div>
 </header>
-<section id="result-browser" aria-labelledby="result-heading">
-  <h2 id="result-heading">查找完整结果</h2>
-  <p class="section-intro">按任务、批次和模型筛选，或直接搜索变量名。可以下载当前筛选的全部记录。</p>
-  <div class="coverage" id="coverage-counts"></div>
-  <div class="controls">
-    <label>结果表<select id="result-view"></select></label>
-    <label>任务、批次或模型<select id="result-group"></select></label>
-    <label>再筛一项<select id="result-detail"></select></label>
-    <label>搜索当前结果<input type="search" id="result-search" placeholder="例如 F5 或 3-HP"></label>
-  </div>
-  <p id="result-notes" class="meta"></p>
-  <div class="view-meta"><span id="result-count" role="status"></span><button id="result-csv" type="button">下载筛选结果 CSV</button></div>
-  <div class="scroll" id="result-content" tabindex="0" aria-label="筛选结果表"></div>
-  <div class="pager"><button id="result-prev" type="button">上一页</button><span id="result-page"></span><button id="result-next" type="button">下一页</button></div>
-  <div id="atlas-download"><label for="atlas-page">曲线图册页码</label><input id="atlas-page" type="number" min="1" max="191" value="186"><a id="atlas-jump" class="button" href="Fermentation_Complete_Curve_Atlas_BW.pdf#page=186" target="_blank" rel="noopener">打开第 186 页</a></div>
-</section>
-<noscript><p>交互表格需要 JavaScript。完整资料可从页面末尾下载。</p></noscript><section class="takeaway" aria-labelledby="takeaway" id="conclusions"><h2 id="takeaway">研究结论</h2>
-<p><strong>短时预测在部分任务上有改善，复杂模型的优势随数据和批次变化。</strong> 两项 3-HP 预测中，嵌套选择最终保留了简单基线。加入抑制或损失项后，机理模型的留出误差也未稳定下降。</p>
-<p>这些结论来自历史数据的留出评估。实罐前瞻预测仍待验证。</p></section>
+
+
 <section id="ridge-validation"><h2>加入岭校正后，五批平均误差上升</h2>
 <p><strong>校正后误差上升。保留简化质量平衡作为当前基线。</strong></p>
 <div class="scroll"><table><caption>五批等权平均 MAE（g/L）</caption><thead><tr><th>目标</th><th>评分点</th><th>质量平衡</th><th>加岭校正</th></tr></thead><tbody>
@@ -93,6 +81,22 @@
 <figure><img src="data1118-review/heldout_mae.png" alt="四个留出组加入在线信号前后的生物量误差"><figcaption><strong>扩展评估的配对 MAE 从 21.77 降至 3.99 g/L，四组均改善。</strong> 共 5 个运行、17 个相同评分点。组数不足以估计可靠的置信区间。</figcaption></figure>
 <p>CalB HPX 的补料起点可交叉核实，新增 3 个评分点。其 26 小时样本的两套离线时钟相差 1.80 小时，已排除。其余 7 个运行仍缺少可交叉验证的证据。扩展结果待独立验证。</p>
 <p><a href="https://doi.org/10.34810/data1118">UAB DATA1118</a> · <a href="data1118-review/alignment_audit.csv">对齐核查</a> · <a href="data1118-review/prorol_diagnostics.csv">诊断对照</a> · <a href="data1118-review/paired_predictions.csv">逐点结果</a> · <a href="data1118-review/heldout_mae.csv">逐组误差</a></p></section>
+<section id="result-browser" aria-labelledby="result-heading">
+  <h2 id="result-heading">完整结果</h2>
+  <p class="section-intro">按任务、批次和模型查看或下载。</p>
+  <div class="coverage" id="coverage-counts"></div>
+  <div class="controls">
+    <label>结果表<select id="result-view"></select></label>
+    <label>任务、批次或模型<select id="result-group"></select></label>
+    <label>再筛一项<select id="result-detail"></select></label>
+    <label>搜索当前结果<input type="search" id="result-search" placeholder="例如 F5 或 3-HP"></label>
+  </div>
+  <p id="result-notes" class="meta"></p>
+  <div class="view-meta"><span id="result-count" role="status"></span><button id="result-csv" type="button">下载筛选结果 CSV</button></div>
+  <div class="scroll" id="result-content" tabindex="0" aria-label="筛选结果表"></div>
+  <div class="pager"><button id="result-prev" type="button">上一页</button><span id="result-page"></span><button id="result-next" type="button">下一页</button></div>
+  <div id="atlas-download"><label for="atlas-page">曲线图册页码</label><input id="atlas-page" type="number" min="1" max="191" value="186"><a id="atlas-jump" class="button" href="Fermentation_Complete_Curve_Atlas_BW.pdf#page=186" target="_blank" rel="noopener">打开第 186 页</a></div>
+</section>
 <section id="reliability"><h2>数据可靠性与验证范围</h2>
 <div class="scroll"><table style="white-space:normal"><thead><tr><th scope="col">核查</th><th scope="col">结果</th></tr></thead><tbody>
 <tr><th scope="row">来源一致性</th><td>1,326 条新增观测逐条核对源表，时间和数值均一致。可疑重复记录单独存档。</td></tr>

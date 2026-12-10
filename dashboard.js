@@ -74,7 +74,7 @@
     $("hero-curves").replaceChildren(chart(rows,"dcw","干细胞重",width),chart(rows,"meoh","残余甲醇",width));
     const errs=data.ridgeBatch.rows.filter(r=>r[0]===batch && r[1]==="all");
     const details=errs.map(r=>`${r[2]==="dcw"?"干细胞重":"残余甲醇"} ${fmt(r[4],2)} → ${fmt(r[5],2)} g/L`);
-    $("hero-caption").textContent=`${batch} · ${rows.length} 个采样时点 · 质量平衡 → 加岭回归的 MAE：${details.join("；")}。`;
+    $("hero-caption").textContent=`${batch} · ${rows.length} 个采样时点 · 质量平衡 → 加岭回归的 MAE：${details.join("；")}。` + (batch === "F5" ? " 后段甲醇实测快速上升，两个模型均明显低估。" : "");
   };
   $("hero-batch").addEventListener("change",renderHero);
   window.addEventListener("resize",renderHero);
