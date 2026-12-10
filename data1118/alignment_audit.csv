@@ -1,0 +1,13 @@
+run,sheet,status,reason,offline_anchor_h,workbook_sha256,online_anchor_h,anchor_diff_minutes,fed_batch_utc,online_rows
+pair1_left,0.03 HPX,excluded,Offline fermentation clock absent,,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,,,,
+pair1_right,,excluded,No online sheet,,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,,,,
+pair2_left,0.065 HPX,excluded,Offline fermentation clock absent,,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,,,,
+pair2_right,0.065 NMX,excluded,Offline fermentation and fed-batch columns imply inconsistent origins,,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,,,,
+pair3_left,0.1 HPX,aligned_relative,,23.0,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,22.99888888888889,-0.06666666666667709,2022-06-08 15:59:56,2580.0
+pair3_right,0.1 NMX,excluded,Multiple log IDs; offline origin not independently verified,,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,,,,
+pair4_left,0.12 HPX,aligned_relative,,17.933333333333334,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,17.94972222222222,0.9833333333332206,2022-02-17 08:00:54,2046.0
+pair4_right,0.12 NMX,aligned_relative,,20.18,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,20.179444444444446,-0.03333333333323196,2022-03-23 07:30:09,2170.0
+pair5_left,proROL NMX,excluded,ProcessTime starts near zero without independent phase anchor,,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,,,,
+pair5_right,proROL HPX,aligned_relative,,29.0,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,29.040277777777778,2.4166666666666714,2022-06-21 19:01:25,3019.0
+pair6_left,CalB NMX,excluded,Multiple log IDs and competing process origins,,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,,,,
+pair6_right,CalB HPX,excluded,Offline fermentation and fed-batch columns disagree at one assay,,6e939a2cb0bb8850b8a532cd50dadd057d999f98bedf6c216f11fbaf24ac25b3,,,,

@@ -59,6 +59,12 @@
 <p>简化质量平衡模型收敛率较高。加入抑制或损失项后，留出误差没有稳定下降。</p>
 </section>
 
+<section id="data1118"><h2>DATA1118：在线信号能否改善生物量预测？</h2>
+<p><strong>在同一批评分点上，加入在线信号后，整组等权 MAE 从 22.13 降至 18.90 g/L。</strong> 两组改善，proROL 留出组从 18.42 升至 46.01 g/L。</p>
+<figure><img loading="lazy" src="data1118/heldout_mae.png" alt="三个留出组加入在线信号前后的干细胞重预测误差"><figcaption>复用既有最近值预测，比较加入温度、搅拌、pH 和溶氧信号的岭校正。提前 4 小时，化验延迟 30 分钟，共 14 个相同评分点、4 个运行、3 个留出组。组数不足以支持可靠的区间估计。</figcaption></figure>
+<p>12 个离线条件中，4 个运行的补料起点可在原表交叉核实。其余 8 个因缺少在线表、批次无法唯一匹配或时钟有冲突而排除。在线信号取预测签发前的记录，结果支持局部改善，跨工况收益仍待验证。</p>
+<p>来源：<a href="https://doi.org/10.34810/data1118">UAB DATA1118</a> · <a href="data1118/alignment_audit.csv">逐运行对齐核查</a> · <a href="data1118/paired_predictions.csv">逐点配对结果</a> · <a href="data1118/heldout_mae.csv">逐组 MAE</a></p>
+</section>
 <section id="reliability"><h2>数据可靠性</h2>
 <div class="scroll"><table style="white-space:normal"><thead><tr><th scope="col">核查</th><th scope="col">结果</th></tr></thead><tbody>
 <tr><th scope="row">来源一致性</th><td>1,326 条新增观测逐条核对源表，时间和数值均一致。可疑重复记录单独存档。</td></tr>
