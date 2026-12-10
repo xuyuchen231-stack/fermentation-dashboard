@@ -1,0 +1,9 @@
+check,mae
+original,46.006567936493745
+without_pH,3.9039734449830874
+without_pO2,72.23958333333333
+without_pH_or_pO2,4.293097572355052
+posthoc_clock_shift_-15_min,46.14083699221611
+posthoc_clock_shift_-5_min,45.99481770828808
+posthoc_clock_shift_+5_min,46.07820676132506
+posthoc_clock_shift_+15_min,45.9325723827487

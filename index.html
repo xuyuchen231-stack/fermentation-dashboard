@@ -88,6 +88,11 @@
 <p>12 个离线条件中，4 个运行的补料起点可在原表交叉核实。其余 8 个因缺少在线表、批次无法唯一匹配或时钟有冲突而排除。在线信号取预测签发前的记录，结果支持局部改善，跨工况收益仍待验证。</p>
 <p>来源：<a href="https://doi.org/10.34810/data1118">UAB DATA1118</a> · <a href="data1118/alignment_audit.csv">逐运行对齐核查</a> · <a href="data1118/paired_predictions.csv">逐点配对结果</a> · <a href="data1118/heldout_mae.csv">逐组 MAE</a></p>
 </section>
+<section id="data1118-review"><h2>DATA1118：proROL 误差复核</h2>
+<p><strong>原模型主要在 pH 上外推。</strong> 原训练组 pH 约 5.94，proROL 约 4.94，pH 项把四个预测各下调约 47–48 g/L。移除 pH 的事后诊断把 MAE 从 46.01 降至 3.90 g/L；仅移除溶氧时为 72.24 g/L。溶氧负读数仍需核实。前后偏移 5–15 分钟时，MAE 仍为 45.93–46.14 g/L。</p>
+<figure><img src="data1118-review/heldout_mae.png" alt="四个留出组加入在线信号前后的生物量误差"><figcaption><strong>扩展评估的配对 MAE 从 21.77 降至 3.99 g/L，四组均改善。</strong> 共 5 个运行、17 个相同评分点。组数不足以估计可靠的置信区间。</figcaption></figure>
+<p>CalB HPX 的补料起点可交叉核实，新增 3 个评分点。其 26 小时样本的两套离线时钟相差 1.80 小时，已排除。其余 7 个运行仍缺少可交叉验证的证据。扩展结果待独立验证。</p>
+<p><a href="https://doi.org/10.34810/data1118">UAB DATA1118</a> · <a href="data1118-review/alignment_audit.csv">对齐核查</a> · <a href="data1118-review/prorol_diagnostics.csv">诊断对照</a> · <a href="data1118-review/paired_predictions.csv">逐点结果</a> · <a href="data1118-review/heldout_mae.csv">逐组误差</a></p></section>
 <section id="reliability"><h2>数据可靠性与验证范围</h2>
 <div class="scroll"><table style="white-space:normal"><thead><tr><th scope="col">核查</th><th scope="col">结果</th></tr></thead><tbody>
 <tr><th scope="row">来源一致性</th><td>1,326 条新增观测逐条核对源表，时间和数值均一致。可疑重复记录单独存档。</td></tr>
