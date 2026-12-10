@@ -1,0 +1,303 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>新增数据与结果</title><style>body{font:16px/1.7 system-ui,'Microsoft YaHei';max-width:1100px;margin:40px auto;padding:0 22px;color:#171717}img{width:100%}table{border-collapse:collapse;font-size:14px}td,th{padding:9px;border-bottom:1px solid #ccc;text-align:left}.scroll{overflow:auto}a{color:inherit}li{margin:12px 0}</style><a href="../">研究结果首页</a><h1>新增数据与结果</h1><p>1326条观测 · 32个变量任务 · 来自已有研究</p><p>可追溯提取不等于测量完全无误。新增任务尚不具备经验证的独立重复证据，未给出校准置信区间。</p><h2>观测曲线</h2><img src="observed_series.svg" alt="乳酸、3HP、葡萄糖、乙酸与酶活性的六组观测曲线"><h2>训练与留出误差</h2><p>固定4小时预测、零额外延迟；每条黑线对应一个留出组，不是置信区间。</p><img src="training_curves.svg" alt="四项任务的训练和各留出组误差随迭代次数变化"><h2>主要结论</h2><p>新增数据扩展了产物、底物、酶活性与荧光覆盖。3-HP任务的嵌套选择仍保留基线；UAB2286葡萄糖和体积酶活性的嵌套选择误差高于选定基线。现有结果不支持复杂模型普遍更好的结论。</p><p>188个观测点附有作者报告的标准差。各面板正均值点CV中位数为1.31%–16.08%，个别点达100%；标准差不能直接当作置信区间。</p><h2>4小时预测结果</h2><p>persistence为最近观测值；selected_baseline为训练组内选择的基线；guarded_model为嵌套选择后的模型。单位不同的MAE不可直接比较。常数零记录仅作描述。</p><div class="scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>数据目标</th>
+      <th>观测数</th>
+      <th>评估范围</th>
+      <th>单位</th>
+      <th>最近值 MAE</th>
+      <th>选定基线 MAE</th>
+      <th>嵌套选择 MAE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Bachleitner 图3 乳酸</td>
+      <td>14</td>
+      <td>仅因果基线评估</td>
+      <td>g/L</td>
+      <td>0.9404</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Bachleitner 图5B 乳酸</td>
+      <td>49</td>
+      <td>仅因果基线评估</td>
+      <td>g/L</td>
+      <td>0.1038</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Bachleitner 图5D 乳酸</td>
+      <td>63</td>
+      <td>仅因果基线评估</td>
+      <td>g/L</td>
+      <td>4.2973</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Bachleitner 图6B 乳酸</td>
+      <td>24</td>
+      <td>仅因果基线评估</td>
+      <td>g/L</td>
+      <td>1.5146</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Bachleitner 图6D 乳酸</td>
+      <td>15</td>
+      <td>仅因果基线评估</td>
+      <td>g/L</td>
+      <td>0.3201</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Bachleitner 图6D 甲醇</td>
+      <td>15</td>
+      <td>仅因果基线评估</td>
+      <td>g/L</td>
+      <td>7.2498</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Bachleitner 图6F 乳酸</td>
+      <td>15</td>
+      <td>仅因果基线评估</td>
+      <td>g/L</td>
+      <td>0.2567</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Bachleitner 图6F 甲醇</td>
+      <td>15</td>
+      <td>仅因果基线评估</td>
+      <td>g/L</td>
+      <td>11.1351</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Bachleitner 图7A 乳酸</td>
+      <td>16</td>
+      <td>仅因果基线评估</td>
+      <td>g/L</td>
+      <td>2.5169</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>TU Berlin GFP荧光</td>
+      <td>280</td>
+      <td>仅因果基线评估</td>
+      <td>RFU</td>
+      <td>45955.1438</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>TU Berlin F10/F11 乙酸</td>
+      <td>37</td>
+      <td>仅因果基线评估</td>
+      <td>source sheet scale</td>
+      <td>0.2654</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>TU Berlin F10/F11 胞外Fab</td>
+      <td>4</td>
+      <td>仅因果基线评估</td>
+      <td>source sheet scale</td>
+      <td>0.0543</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>TU Berlin F10/F11 Fab总量</td>
+      <td>4</td>
+      <td>仅因果基线评估</td>
+      <td>source sheet scale</td>
+      <td>0.0787</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>TU Berlin F10/F11 总蛋白</td>
+      <td>37</td>
+      <td>仅因果基线评估</td>
+      <td>source sheet scale</td>
+      <td>0.4892</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>TU Berlin F10/F11 底物</td>
+      <td>37</td>
+      <td>仅因果基线评估</td>
+      <td>source sheet scale</td>
+      <td>5.0261</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>TU Berlin F10/F11 黏度</td>
+      <td>1</td>
+      <td>常数记录，仅作描述</td>
+      <td>source sheet scale</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Severinsen 图2B 衣康酸质量</td>
+      <td>28</td>
+      <td>仅因果基线评估</td>
+      <td>g</td>
+      <td>0.2488</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Severinsen 图2B 活细胞校正OD600</td>
+      <td>28</td>
+      <td>仅因果基线评估</td>
+      <td>viability-adjusted OD600</td>
+      <td>4.4145</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>UAB1104 3-HP</td>
+      <td>48</td>
+      <td>分组留出评估</td>
+      <td>g/L</td>
+      <td>2.739</td>
+      <td>0.2804</td>
+      <td>0.2804</td>
+    </tr>
+    <tr>
+      <td>UAB1104 甘油</td>
+      <td>48</td>
+      <td>分组留出评估</td>
+      <td>g/L</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>UAB1118 CalB酶活性</td>
+      <td>12</td>
+      <td>仅因果基线评估</td>
+      <td>AU/mL</td>
+      <td>1.0875</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>UAB1118 生长速率系列酶活性</td>
+      <td>48</td>
+      <td>仅因果基线评估</td>
+      <td>AU/mL</td>
+      <td>54.153</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>UAB1118 proROL酶活性</td>
+      <td>12</td>
+      <td>仅因果基线评估</td>
+      <td>AU/mL</td>
+      <td>1.9906</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>UAB1118 阿拉伯糖醇</td>
+      <td>72</td>
+      <td>分组留出评估</td>
+      <td>g/L</td>
+      <td>0.3534</td>
+      <td>0.1991</td>
+      <td>0.1991</td>
+    </tr>
+    <tr>
+      <td>UAB1118 葡萄糖</td>
+      <td>72</td>
+      <td>分组留出评估</td>
+      <td>g/L</td>
+      <td>0.1669</td>
+      <td>0.1669</td>
+      <td>0.1669</td>
+    </tr>
+    <tr>
+      <td>UAB1118 琥珀酸</td>
+      <td>72</td>
+      <td>常数记录，仅作描述</td>
+      <td>g/L</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>UAB1807 3-HP</td>
+      <td>34</td>
+      <td>分组留出评估</td>
+      <td>g/L</td>
+      <td>3.5605</td>
+      <td>0.742</td>
+      <td>0.742</td>
+    </tr>
+    <tr>
+      <td>UAB2286 乙酸</td>
+      <td>52</td>
+      <td>分组留出评估</td>
+      <td>g/L</td>
+      <td>0.6715</td>
+      <td>0.7083</td>
+      <td>0.7083</td>
+    </tr>
+    <tr>
+      <td>UAB2286 葡萄糖</td>
+      <td>71</td>
+      <td>分组留出评估</td>
+      <td>g/L</td>
+      <td>4.2985</td>
+      <td>3.1811</td>
+      <td>3.3926</td>
+    </tr>
+    <tr>
+      <td>UAB2286 蛋白浓度</td>
+      <td>20</td>
+      <td>分组留出评估</td>
+      <td>mg/mL</td>
+      <td>2.5378</td>
+      <td>3.9957</td>
+      <td>3.9957</td>
+    </tr>
+    <tr>
+      <td>UAB2286 体积酶活性</td>
+      <td>33</td>
+      <td>分组留出评估</td>
+      <td>AU/L</td>
+      <td>11195.7606</td>
+      <td>6313.0131</td>
+      <td>8648.0763</td>
+    </tr>
+    <tr>
+      <td>Yu 补充图S5 OD600</td>
+      <td>50</td>
+      <td>仅因果基线评估</td>
+      <td>OD600</td>
+      <td>1.1037</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table></div><h2>数据来源</h2><ul><li id="bach3_lactate"><b>Bachleitner 图3 乳酸</b> · <a href="https://doi.org/10.6084/m9.figshare.26181083.v1">10.6084/m9.figshare.26181083.v1</a> · 14条观测 · 仅因果基线评估</li><li id="bach5b_lactate"><b>Bachleitner 图5B 乳酸</b> · <a href="https://doi.org/10.6084/m9.figshare.26181083.v1">10.6084/m9.figshare.26181083.v1</a> · 49条观测 · 仅因果基线评估</li><li id="bach5d_lactate"><b>Bachleitner 图5D 乳酸</b> · <a href="https://doi.org/10.6084/m9.figshare.26181083.v1">10.6084/m9.figshare.26181083.v1</a> · 63条观测 · 仅因果基线评估</li><li id="bach6b_lactate"><b>Bachleitner 图6B 乳酸</b> · <a href="https://doi.org/10.6084/m9.figshare.26181083.v1">10.6084/m9.figshare.26181083.v1</a> · 24条观测 · 仅因果基线评估</li><li id="bach6d_lactate"><b>Bachleitner 图6D 乳酸</b> · <a href="https://doi.org/10.6084/m9.figshare.26181083.v1">10.6084/m9.figshare.26181083.v1</a> · 15条观测 · 仅因果基线评估</li><li id="bach6d_meoh"><b>Bachleitner 图6D 甲醇</b> · <a href="https://doi.org/10.6084/m9.figshare.26181083.v1">10.6084/m9.figshare.26181083.v1</a> · 15条观测 · 仅因果基线评估</li><li id="bach6f_lactate"><b>Bachleitner 图6F 乳酸</b> · <a href="https://doi.org/10.6084/m9.figshare.26181083.v1">10.6084/m9.figshare.26181083.v1</a> · 15条观测 · 仅因果基线评估</li><li id="bach6f_meoh"><b>Bachleitner 图6F 甲醇</b> · <a href="https://doi.org/10.6084/m9.figshare.26181083.v1">10.6084/m9.figshare.26181083.v1</a> · 15条观测 · 仅因果基线评估</li><li id="bach7a_lactate"><b>Bachleitner 图7A 乳酸</b> · <a href="https://doi.org/10.6084/m9.figshare.26181083.v1">10.6084/m9.figshare.26181083.v1</a> · 16条观测 · 仅因果基线评估</li><li id="berlin19528_fluo_gfp"><b>TU Berlin GFP荧光</b> · <a href="https://doi.org/10.14279/depositonce-19528">10.14279/depositonce-19528</a> · 280条观测 · 仅因果基线评估</li><li id="berlin24508_acetate"><b>TU Berlin F10/F11 乙酸</b> · <a href="https://doi.org/10.14279/depositonce-24508">10.14279/depositonce-24508</a> · 37条观测 · 仅因果基线评估</li><li id="berlin24508_fab_extracellular"><b>TU Berlin F10/F11 胞外Fab</b> · <a href="https://doi.org/10.14279/depositonce-24508">10.14279/depositonce-24508</a> · 4条观测 · 仅因果基线评估</li><li id="berlin24508_fab_total"><b>TU Berlin F10/F11 Fab总量</b> · <a href="https://doi.org/10.14279/depositonce-24508">10.14279/depositonce-24508</a> · 4条观测 · 仅因果基线评估</li><li id="berlin24508_protein"><b>TU Berlin F10/F11 总蛋白</b> · <a href="https://doi.org/10.14279/depositonce-24508">10.14279/depositonce-24508</a> · 37条观测 · 仅因果基线评估</li><li id="berlin24508_substrate"><b>TU Berlin F10/F11 底物</b> · <a href="https://doi.org/10.14279/depositonce-24508">10.14279/depositonce-24508</a> · 37条观测 · 仅因果基线评估</li><li id="berlin24508_viscosity"><b>TU Berlin F10/F11 黏度</b> · <a href="https://doi.org/10.14279/depositonce-24508">10.14279/depositonce-24508</a> · 1条观测 · 常数记录，仅作描述</li><li id="sev2b_itaconate_mass"><b>Severinsen 图2B 衣康酸质量</b> · <a href="https://doi.org/10.6084/m9.figshare.25913494.v1">10.6084/m9.figshare.25913494.v1</a> · 28条观测 · 仅因果基线评估</li><li id="sev2b_viable_od"><b>Severinsen 图2B 活细胞校正OD600</b> · <a href="https://doi.org/10.6084/m9.figshare.25913494.v1">10.6084/m9.figshare.25913494.v1</a> · 28条观测 · 仅因果基线评估</li><li id="uab1104_3hp"><b>UAB1104 3-HP</b> · <a href="https://doi.org/10.34810/data1104">10.34810/data1104</a> · 48条观测 · 分组留出评估</li><li id="uab1104_glycerol"><b>UAB1104 甘油</b> · <a href="https://doi.org/10.34810/data1104">10.34810/data1104</a> · 48条观测 · 分组留出评估</li><li id="uab1118_activity_calb"><b>UAB1118 CalB酶活性</b> · <a href="https://doi.org/10.34810/data1118">10.34810/data1118</a> · 12条观测 · 仅因果基线评估</li><li id="uab1118_activity_growth_series"><b>UAB1118 生长速率系列酶活性</b> · <a href="https://doi.org/10.34810/data1118">10.34810/data1118</a> · 48条观测 · 仅因果基线评估</li><li id="uab1118_activity_prorol"><b>UAB1118 proROL酶活性</b> · <a href="https://doi.org/10.34810/data1118">10.34810/data1118</a> · 12条观测 · 仅因果基线评估</li><li id="uab1118_arabitol"><b>UAB1118 阿拉伯糖醇</b> · <a href="https://doi.org/10.34810/data1118">10.34810/data1118</a> · 72条观测 · 分组留出评估</li><li id="uab1118_glucose"><b>UAB1118 葡萄糖</b> · <a href="https://doi.org/10.34810/data1118">10.34810/data1118</a> · 72条观测 · 分组留出评估</li><li id="uab1118_succinate"><b>UAB1118 琥珀酸</b> · <a href="https://doi.org/10.34810/data1118">10.34810/data1118</a> · 72条观测 · 常数记录，仅作描述</li><li id="uab1807_3hp"><b>UAB1807 3-HP</b> · <a href="https://doi.org/10.34810/data1807">10.34810/data1807</a> · 34条观测 · 分组留出评估</li><li id="uab2286_acetate"><b>UAB2286 乙酸</b> · <a href="https://doi.org/10.34810/data2286">10.34810/data2286</a> · 52条观测 · 分组留出评估</li><li id="uab2286_glucose"><b>UAB2286 葡萄糖</b> · <a href="https://doi.org/10.34810/data2286">10.34810/data2286</a> · 71条观测 · 分组留出评估</li><li id="uab2286_protein"><b>UAB2286 蛋白浓度</b> · <a href="https://doi.org/10.34810/data2286">10.34810/data2286</a> · 20条观测 · 分组留出评估</li><li id="uab2286_vol_activity"><b>UAB2286 体积酶活性</b> · <a href="https://doi.org/10.34810/data2286">10.34810/data2286</a> · 33条观测 · 分组留出评估</li><li id="yu_s5_od"><b>Yu 补充图S5 OD600</b> · <a href="https://doi.org/10.1038/s41467-025-65793-x">10.1038/s41467-025-65793-x</a> · 50条观测 · 仅因果基线评估</li></ul><p><a href="../downloads/Additional_Data_Results_Sources.zip">下载数据、结果、曲线、全部文献与复现代码</a> · <a href="接入结论.md">可靠性与排除说明</a></p></html>

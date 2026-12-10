@@ -1,0 +1,774 @@
+{
+  "doi": "10.34810/data673",
+  "api_url": "https://api.datacite.org/dois/10.34810%2Fdata673",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.34810/data673",
+    "prefix": "10.34810",
+    "suffix": "data673",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "Fina Romero, Albert",
+        "nameType": "Personal",
+        "givenName": "Albert",
+        "familyName": "Fina Romero",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-7949-0484",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Millard, Pierre",
+        "nameType": "Personal",
+        "givenName": "Pierre",
+        "familyName": "Millard",
+        "affiliation": [
+          "Université de Toulouse. Toulouse Biotechnology Institute (TBI)"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-8136-9963",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Albiol, Joan",
+        "nameType": "Personal",
+        "givenName": "Joan",
+        "familyName": "Albiol",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-5626-429X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Ferrer, Pau",
+        "nameType": "Personal",
+        "givenName": "Pau",
+        "familyName": "Ferrer",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-5287-4127",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Heux, Stephanie",
+        "nameType": "Personal",
+        "givenName": "Stephanie",
+        "familyName": "Heux",
+        "affiliation": [
+          "Université de Toulouse. Toulouse Biotechnology Institute (TBI)"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0003-1312-3002",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "titles": [
+      {
+        "title": "Supplementary materials of research article \"High throughput 13C-metabolic flux analysis of 3-hydroxypropionic acid producing Pichia pastoris reveals limited availability of acetyl-CoA and ATP due to tight control of the glycolytic flux\""
+      }
+    ],
+    "publisher": "CORA.Repositori de Dades de Recerca",
+    "container": {},
+    "publicationYear": 2023,
+    "subjects": [
+      {
+        "subject": "Chemistry"
+      },
+      {
+        "subject": "Engineering"
+      },
+      {
+        "subject": "Fluxomics"
+      },
+      {
+        "subject": "13C-Metabolic Flux Analysis"
+      },
+      {
+        "subject": "13C-MFA"
+      },
+      {
+        "subject": "Pichia pastoris"
+      },
+      {
+        "subject": "High Throughput"
+      },
+      {
+        "subject": "3-hydroxypropionic acid"
+      },
+      {
+        "subject": "pH"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Universitat Autònoma Barcelona",
+        "nameType": "Personal",
+        "affiliation": [],
+        "contributorType": "Producer",
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Universitat Autònoma Barcelona",
+        "nameType": "Personal",
+        "affiliation": [],
+        "contributorType": "Distributor",
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Ferrer, Pau",
+        "nameType": "Personal",
+        "givenName": "Pau",
+        "familyName": "Ferrer",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "contributorType": "ContactPerson",
+        "nameIdentifiers": []
+      }
+    ],
+    "dates": [
+      {
+        "date": "2023-03-06",
+        "dateType": "Submitted"
+      },
+      {
+        "date": "2023-03-06",
+        "dateType": "Available"
+      },
+      {
+        "date": "2023-07-21",
+        "dateType": "Updated"
+      },
+      {
+        "date": "2020-09-01/2021-12-23",
+        "dateType": "Collected"
+      },
+      {
+        "date": "2023",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Experimental data",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "10.1186/s12934-023-02123-0",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [
+      "2167011",
+      "22085",
+      "77475",
+      "247526",
+      "2178122",
+      "21315",
+      "2167965",
+      "10618",
+      "22085",
+      "4521",
+      "22085",
+      "22085",
+      "22085",
+      "22085",
+      "22085",
+      "22085",
+      "10087",
+      "2175711",
+      "2175843",
+      "22085",
+      "10618",
+      "2165498",
+      "22085",
+      "22085",
+      "22085",
+      "2171199",
+      "2169017",
+      "2169314",
+      "22085",
+      "2164396",
+      "22085",
+      "22085",
+      "2162219",
+      "2172713",
+      "2171918",
+      "2106934",
+      "2182072",
+      "2173367",
+      "22085",
+      "209163",
+      "187090",
+      "380968",
+      "2279",
+      "22085",
+      "2119937",
+      "51690",
+      "21312",
+      "22085",
+      "2181630",
+      "21325",
+      "22085",
+      "21311",
+      "240268",
+      "22085",
+      "2171681",
+      "2179848",
+      "22085",
+      "2172137",
+      "10087",
+      "22085",
+      "2162473",
+      "2169593",
+      "22085",
+      "2178315",
+      "2171575",
+      "22085",
+      "22085",
+      "22085",
+      "22085",
+      "4420",
+      "22085",
+      "34034",
+      "21350",
+      "2162913",
+      "63205",
+      "1069",
+      "2179054",
+      "2112997",
+      "2183061",
+      "2177934",
+      "2108546",
+      "2160991",
+      "2173641",
+      "22085",
+      "2163711",
+      "35034",
+      "21338",
+      "2167676",
+      "2163296",
+      "2168873",
+      "22085",
+      "65589",
+      "22085",
+      "2177379",
+      "2169373",
+      "2160682",
+      "22085",
+      "3147",
+      "22085",
+      "22085",
+      "2172592",
+      "22085",
+      "22085",
+      "2109120",
+      "2170579",
+      "22085",
+      "14457",
+      "22085",
+      "22085",
+      "2166761",
+      "8368",
+      "21329",
+      "2171954",
+      "22085",
+      "2113283",
+      "2168573",
+      "22085",
+      "22085",
+      "2164464",
+      "11619",
+      "11907"
+    ],
+    "formats": [
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "application/matlab-mat",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/matlab-mat",
+      "application/octet-stream",
+      "text/x-matlab",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/matlab-mat",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/matlab-mat",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "text/tab-separated-values",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "text/tab-separated-values",
+      "text/tab-separated-values",
+      "application/octet-stream",
+      "application/octet-stream",
+      "text/tab-separated-values",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/matlab-mat",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/matlab-mat",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "text/x-matlab",
+      "application/octet-stream",
+      "text/tab-separated-values",
+      "application/octet-stream",
+      "application/octet-stream",
+      "text/tab-separated-values",
+      "text/x-matlab",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/matlab-mat",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "text/tab-separated-values",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "text/x-matlab",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "text/tab-separated-values",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "text/tab-separated-values",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "text/plain",
+      "text/plain"
+    ],
+    "version": "2.2",
+    "rightsList": [
+      {
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      },
+      {
+        "rights": "Creative Commons Zero v1.0 Universal",
+        "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc0-1.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Supplementary files of research article \"High throughput 13C-metabolic flux analysis of 3-hydroxypropionic acid producing Pichia pastoris reveals \nlimited availability of acetyl-CoA and ATP due to tight control of the glycolytic flux \". This research paper describes the fluxome of 3-hydroxypropionic \nacid producing Pichia pastoris recombinant strains. Glycerol was used as a sole carbon source. A High Throughput platform was used to simultaneously \ncharacterize the fluxome of 10 recombinant strains at pH 5 and 6 recombinant strains at pH 3.5. All the experiments were carried in triplicates. To \ndetermine the intracellular fluxes, stationary 13C-Metabolic Flux Analysis was used using the data of the isotopologue distribution of the proteinogenic \namino acids.\n\nThe files attached herein contain: the description of how to obtain the models used for this study, the raw data obtained from the mini-bioreactor \ncultivations, the files to process the raw data, and the results (bioprocess parameters and fluxes from 13C-Metabolic flux analysis and Flux Balance \nAnalysis).",
+        "descriptionType": "Abstract"
+      },
+      {
+        "description": "1. Description of methods used for collection-generation of data: \n\nThe files contain relevant information and scripts which are used for:\n - Compression of a Genome Scale Metabolic Model of Pichia pastoris into a core model using Matlab.\n - Addition of the 3-hydroxypropionic acid producing pathway to the metabolic core model.\n - Translation of the core model into a FTBL format core model, which is the input model for the python-based software influx_si and IsoDesign.\n - Modification of the core FTBL model to generate an input model for IsoDesign (a software for the optimization of the C-source for 13C-Metabolic Flux Analysis).\n - IsoDesign results. Optimization of the C-source for the 13C-Metabolix Flux Analysis experiment.\n - Raw data from the NMR analyses of the supernatant of bioreactor cultures.\n - Calculation of the bioprocess parameters.\n - Raw data of the isotopoic distribution of each amino acid.\n - Correction of the isotopic distribution of the amino acids accounting for the natural abundance of the amino acids and the labelling of the inoculum.\n - 13C-Metabolic Flux Analysis results. Flux values.\n - Flux Balance Analysis results using 13C-Metabolic Flux Analysis results as flux boundaries.\n\n\n2. Methods for processing the data: \n\nMatlab scripts using the linear programming tools CobraToolbox and CellNetAnalyzer were used to generate the Core model of the metabolism of Pichia pastoris from its Genome Scale Model. \nExcel was used to simplify the stoichiometry coefficient of the biomass reaction. To do so, some intermediary reactions were manually lumped.\nThe core model was modified in matlab to account for the lumped reactions. The model was further refined based on literature data. the 3-HP-production reactons were also manually added.\nThe FTBL model was manually written from the previously generated core model. The C-transitions for each reaction were checked on https://metacyc.org.\nIsoDesign was used to optimize the labelling of the C-source for 13C-Metabolic Flux Analysis experiments using the previously generated FTBL format file.\nThe experiments were carried in a High Throughput mini-bioreactor platform using glycerol as substrate. Glycerol was labelled accordingly to IsoDesign results (20% 1-13C-glycerol + 80% 2-13C-glycerol).\nThe samples were withdrawn and processed as described in the main text linked to the supplementary materials attached herein.\nThe supernatant samples were analysed using Nuclear Magnetic Resonance (NMR).\nThe NMR and the biomass concentration data (OD600) were used to calculate the bioprocess parameters using PhysioFit.\nThe amino acids isotopologue distribution was first analyzed using Liquid-Chromatography coupled to Mass Spectrometry (LC-MS). The derived data was processed to account for the the volume of inoculum, anc correction of the isotopologue distribution based on the abundance of the natural isotopes using IsoCor.\nThe metabolic fluxes were calculated using influx_s for 13C-Metabolic Flux Analysis. The bioprocess parameters and the isotopologue distribution of the amino acids were used as input data for each experiment.\nThe flux results were used as input for Flux Balance Analysis in Matlab using the CobraToolbox and the previously generated core model for 3-HP-producing Pichia pastoris strains.",
+        "descriptionType": "Other"
+      },
+      {
+        "description": "Matlab, null",
+        "descriptionType": "TechnicalInfo"
+      },
+      {
+        "description": "COBRA Toolbox, null",
+        "descriptionType": "TechnicalInfo"
+      },
+      {
+        "description": "CellNetAnalyzer, null",
+        "descriptionType": "TechnicalInfo"
+      },
+      {
+        "description": "Python 2, null",
+        "descriptionType": "TechnicalInfo"
+      },
+      {
+        "description": "influx_si, null",
+        "descriptionType": "TechnicalInfo"
+      },
+      {
+        "description": "IsoDeisgn, null",
+        "descriptionType": "TechnicalInfo"
+      },
+      {
+        "description": "IsoCor, null",
+        "descriptionType": "TechnicalInfo"
+      },
+      {
+        "description": "PhysioFit, null",
+        "descriptionType": "TechnicalInfo"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [
+      {
+        "funderName": "Agencia Estatal de Investigación",
+        "awardNumber": "PID2019-104666GB-I00"
+      },
+      {
+        "funderName": "Ministerio de Ciencia e Innovación",
+        "awardNumber": "FPU17/05434"
+      },
+      {
+        "funderName": "European Molecular Biology Organization",
+        "awardNumber": "8853"
+      }
+    ],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4zNDgxMC9EQVRBNjczPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5GaW5hIFJvbWVybywgQWxiZXJ0PC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5BbGJlcnQ8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+RmluYSBSb21lcm88L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPmh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMS03OTQ5LTA0ODQ8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24+VW5pdmVyc2l0YXQgQXV0w7Jub21hIGRlIEJhcmNlbG9uYS4gRGVwYXJ0YW1lbnQgZCZhbXA7YXBvcztFbmdpbnllcmlhIFF1w61taWNhLCBCaW9sw7JnaWNhIGkgQW1iaWVudGFsPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5NaWxsYXJkLCBQaWVycmU8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlBpZXJyZTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5NaWxsYXJkPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDItODEzNi05OTYzPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uPlVuaXZlcnNpdMOpIGRlIFRvdWxvdXNlLiBUb3Vsb3VzZSBCaW90ZWNobm9sb2d5IEluc3RpdHV0ZSAoVEJJKTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+QWxiaW9sLCBKb2FuPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Kb2FuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkFsYmlvbDwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAxLTU2MjYtNDI5WDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgZGUgQmFyY2Vsb25hLiBEZXBhcnRhbWVudCBkJmFtcDthcG9zO0VuZ2lueWVyaWEgUXXDrW1pY2EsIEJpb2zDsmdpY2EgaSBBbWJpZW50YWw8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkZlcnJlciwgUGF1PC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5QYXU8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+RmVycmVyPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDItNTI4Ny00MTI3PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uPlVuaXZlcnNpdGF0IEF1dMOybm9tYSBkZSBCYXJjZWxvbmEuIERlcGFydGFtZW50IGQmYW1wO2Fwb3M7RW5naW55ZXJpYSBRdcOtbWljYSwgQmlvbMOyZ2ljYSBpIEFtYmllbnRhbDwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+SGV1eCwgU3RlcGhhbmllPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5TdGVwaGFuaWU8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+SGV1eDwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAzLTEzMTItMzAwMjwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5Vbml2ZXJzaXTDqSBkZSBUb3Vsb3VzZS4gVG91bG91c2UgQmlvdGVjaG5vbG9neSBJbnN0aXR1dGUgKFRCSSk8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5TdXBwbGVtZW50YXJ5IG1hdGVyaWFscyBvZiByZXNlYXJjaCBhcnRpY2xlICJIaWdoIHRocm91Z2hwdXQgMTNDLW1ldGFib2xpYyBmbHV4IGFuYWx5c2lzIG9mIDMtaHlkcm94eXByb3Bpb25pYyBhY2lkIHByb2R1Y2luZyBQaWNoaWEgcGFzdG9yaXMgcmV2ZWFscyBsaW1pdGVkIGF2YWlsYWJpbGl0eSBvZiBhY2V0eWwtQ29BIGFuZCBBVFAgZHVlIHRvIHRpZ2h0IGNvbnRyb2wgb2YgdGhlIGdseWNvbHl0aWMgZmx1eCI8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+Q09SQS5SZXBvc2l0b3JpIGRlIERhZGVzIGRlIFJlY2VyY2E8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjM8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdD5DaGVtaXN0cnk8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5FbmdpbmVlcmluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkZsdXhvbWljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PjEzQy1NZXRhYm9saWMgRmx1eCBBbmFseXNpczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PjEzQy1NRkE8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5QaWNoaWEgcGFzdG9yaXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5IaWdoIFRocm91Z2hwdXQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdD4zLWh5ZHJveHlwcm9waW9uaWMgYWNpZDwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnBIPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlByb2R1Y2VyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlVuaXZlcnNpdGF0IEF1dMOybm9tYSBCYXJjZWxvbmE8L2NvbnRyaWJ1dG9yTmFtZT4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJEaXN0cmlidXRvciI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgQmFyY2Vsb25hPC9jb250cmlidXRvck5hbWU+CiAgICA8L2NvbnRyaWJ1dG9yPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iQ29udGFjdFBlcnNvbiI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5GZXJyZXIsIFBhdTwvY29udHJpYnV0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlBhdTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5GZXJyZXI8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgZGUgQmFyY2Vsb25hLiBEZXBhcnRhbWVudCBkJmFtcDthcG9zO0VuZ2lueWVyaWEgUXXDrW1pY2EsIEJpb2zDsmdpY2EgaSBBbWJpZW50YWw8L2FmZmlsaWF0aW9uPgogICAgPC9jb250cmlidXRvcj4KICA8L2NvbnRyaWJ1dG9ycz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIj4yMDIzLTAzLTA2PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSI+MjAyMy0wMy0wNjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIj4yMDIzLTA3LTIxPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkNvbGxlY3RlZCI+MjAyMC0wOS0wMS8yMDIxLTEyLTIzPC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ij5FeHBlcmltZW50YWwgZGF0YTwvcmVzb3VyY2VUeXBlPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRpb25UeXBlPSJJc1N1cHBsZW1lbnRUbyIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiPjEwLjExODYvUzEyOTM0LTAyMy0wMjEyMy0wPC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8c2l6ZXM+CiAgICA8c2l6ZT4yMTY3MDExPC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT43NzQ3NTwvc2l6ZT4KICAgIDxzaXplPjI0NzUyNjwvc2l6ZT4KICAgIDxzaXplPjIxNzgxMjI8L3NpemU+CiAgICA8c2l6ZT4yMTMxNTwvc2l6ZT4KICAgIDxzaXplPjIxNjc5NjU8L3NpemU+CiAgICA8c2l6ZT4xMDYxODwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+NDUyMTwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjEwMDg3PC9zaXplPgogICAgPHNpemU+MjE3NTcxMTwvc2l6ZT4KICAgIDxzaXplPjIxNzU4NDM8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjEwNjE4PC9zaXplPgogICAgPHNpemU+MjE2NTQ5ODwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjIxNzExOTk8L3NpemU+CiAgICA8c2l6ZT4yMTY5MDE3PC9zaXplPgogICAgPHNpemU+MjE2OTMxNDwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjE2NDM5Njwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMTYyMjE5PC9zaXplPgogICAgPHNpemU+MjE3MjcxMzwvc2l6ZT4KICAgIDxzaXplPjIxNzE5MTg8L3NpemU+CiAgICA8c2l6ZT4yMTA2OTM0PC9zaXplPgogICAgPHNpemU+MjE4MjA3Mjwvc2l6ZT4KICAgIDxzaXplPjIxNzMzNjc8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjIwOTE2Mzwvc2l6ZT4KICAgIDxzaXplPjE4NzA5MDwvc2l6ZT4KICAgIDxzaXplPjM4MDk2ODwvc2l6ZT4KICAgIDxzaXplPjIyNzk8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjIxMTk5Mzc8L3NpemU+CiAgICA8c2l6ZT41MTY5MDwvc2l6ZT4KICAgIDxzaXplPjIxMzEyPC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMTgxNjMwPC9zaXplPgogICAgPHNpemU+MjEzMjU8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjIxMzExPC9zaXplPgogICAgPHNpemU+MjQwMjY4PC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMTcxNjgxPC9zaXplPgogICAgPHNpemU+MjE3OTg0ODwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjE3MjEzNzwvc2l6ZT4KICAgIDxzaXplPjEwMDg3PC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMTYyNDczPC9zaXplPgogICAgPHNpemU+MjE2OTU5Mzwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjE3ODMxNTwvc2l6ZT4KICAgIDxzaXplPjIxNzE1NzU8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjQ0MjA8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjM0MDM0PC9zaXplPgogICAgPHNpemU+MjEzNTA8L3NpemU+CiAgICA8c2l6ZT4yMTYyOTEzPC9zaXplPgogICAgPHNpemU+NjMyMDU8L3NpemU+CiAgICA8c2l6ZT4xMDY5PC9zaXplPgogICAgPHNpemU+MjE3OTA1NDwvc2l6ZT4KICAgIDxzaXplPjIxMTI5OTc8L3NpemU+CiAgICA8c2l6ZT4yMTgzMDYxPC9zaXplPgogICAgPHNpemU+MjE3NzkzNDwvc2l6ZT4KICAgIDxzaXplPjIxMDg1NDY8L3NpemU+CiAgICA8c2l6ZT4yMTYwOTkxPC9zaXplPgogICAgPHNpemU+MjE3MzY0MTwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjE2MzcxMTwvc2l6ZT4KICAgIDxzaXplPjM1MDM0PC9zaXplPgogICAgPHNpemU+MjEzMzg8L3NpemU+CiAgICA8c2l6ZT4yMTY3Njc2PC9zaXplPgogICAgPHNpemU+MjE2MzI5Njwvc2l6ZT4KICAgIDxzaXplPjIxNjg4NzM8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjY1NTg5PC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMTc3Mzc5PC9zaXplPgogICAgPHNpemU+MjE2OTM3Mzwvc2l6ZT4KICAgIDxzaXplPjIxNjA2ODI8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjMxNDc8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjE3MjU5Mjwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMTA5MTIwPC9zaXplPgogICAgPHNpemU+MjE3MDU3OTwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MTQ0NTc8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjIyMDg1PC9zaXplPgogICAgPHNpemU+MjE2Njc2MTwvc2l6ZT4KICAgIDxzaXplPjgzNjg8L3NpemU+CiAgICA8c2l6ZT4yMTMyOTwvc2l6ZT4KICAgIDxzaXplPjIxNzE5NTQ8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjIxMTMyODM8L3NpemU+CiAgICA8c2l6ZT4yMTY4NTczPC9zaXplPgogICAgPHNpemU+MjIwODU8L3NpemU+CiAgICA8c2l6ZT4yMjA4NTwvc2l6ZT4KICAgIDxzaXplPjIxNjQ0NjQ8L3NpemU+CiAgICA8c2l6ZT4xMTYxOTwvc2l6ZT4KICAgIDxzaXplPjExOTA3PC9zaXplPgogIDwvc2l6ZXM+CiAgPGZvcm1hdHM+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vdm5kLm9wZW54bWxmb3JtYXRzLW9mZmljZWRvY3VtZW50LnNwcmVhZHNoZWV0bWwuc2hlZXQ8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vbWF0bGFiLW1hdDwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9tYXRsYWItbWF0PC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD50ZXh0L3gtbWF0bGFiPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL21hdGxhYi1tYXQ8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vbWF0bGFiLW1hdDwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD50ZXh0L3RhYi1zZXBhcmF0ZWQtdmFsdWVzPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL3ZuZC5vcGVueG1sZm9ybWF0cy1vZmZpY2Vkb2N1bWVudC5zcHJlYWRzaGVldG1sLnNoZWV0PC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQvdGFiLXNlcGFyYXRlZC12YWx1ZXM8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+dGV4dC90YWItc2VwYXJhdGVkLXZhbHVlczwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQvdGFiLXNlcGFyYXRlZC12YWx1ZXM8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vbWF0bGFiLW1hdDwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL21hdGxhYi1tYXQ8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQveC1tYXRsYWI8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQvdGFiLXNlcGFyYXRlZC12YWx1ZXM8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD50ZXh0L3RhYi1zZXBhcmF0ZWQtdmFsdWVzPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQveC1tYXRsYWI8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vbWF0bGFiLW1hdDwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQvdGFiLXNlcGFyYXRlZC12YWx1ZXM8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD50ZXh0L3gtbWF0bGFiPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+dGV4dC90YWItc2VwYXJhdGVkLXZhbHVlczwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD50ZXh0L3RhYi1zZXBhcmF0ZWQtdmFsdWVzPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbTwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi9vY3RldC1zdHJlYW08L2Zvcm1hdD4KICAgIDxmb3JtYXQ+dGV4dC9wbGFpbjwvZm9ybWF0PgogICAgPGZvcm1hdD50ZXh0L3BsYWluPC9mb3JtYXQ+CiAgPC9mb3JtYXRzPgogIDx2ZXJzaW9uPjIuMjwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJpbmZvOmV1LXJlcG8vc2VtYW50aWNzL29wZW5BY2Nlc3MiLz4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwOi8vY3JlYXRpdmVjb21tb25zLm9yZy9wdWJsaWNkb21haW4vemVyby8xLjAiPkNDMCAxLjA8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5TdXBwbGVtZW50YXJ5IGZpbGVzIG9mIHJlc2VhcmNoIGFydGljbGUgJmFtcDtxdW90O0hpZ2ggdGhyb3VnaHB1dCAxM0MtbWV0YWJvbGljIGZsdXggYW5hbHlzaXMgb2YgMy1oeWRyb3h5cHJvcGlvbmljIGFjaWQgcHJvZHVjaW5nIFBpY2hpYSBwYXN0b3JpcyByZXZlYWxzIApsaW1pdGVkIGF2YWlsYWJpbGl0eSBvZiBhY2V0eWwtQ29BIGFuZCBBVFAgZHVlIHRvIHRpZ2h0IGNvbnRyb2wgb2YgdGhlIGdseWNvbHl0aWMgZmx1eCAmYW1wO3F1b3Q7LiBUaGlzIHJlc2VhcmNoIHBhcGVyIGRlc2NyaWJlcyB0aGUgZmx1eG9tZSBvZiAzLWh5ZHJveHlwcm9waW9uaWMgCmFjaWQgcHJvZHVjaW5nIFBpY2hpYSBwYXN0b3JpcyByZWNvbWJpbmFudCBzdHJhaW5zLiBHbHljZXJvbCB3YXMgdXNlZCBhcyBhIHNvbGUgY2FyYm9uIHNvdXJjZS4gQSBIaWdoIFRocm91Z2hwdXQgcGxhdGZvcm0gd2FzIHVzZWQgdG8gc2ltdWx0YW5lb3VzbHkgCmNoYXJhY3Rlcml6ZSB0aGUgZmx1eG9tZSBvZiAxMCByZWNvbWJpbmFudCBzdHJhaW5zIGF0IHBIIDUgYW5kIDYgcmVjb21iaW5hbnQgc3RyYWlucyBhdCBwSCAzLjUuIEFsbCB0aGUgZXhwZXJpbWVudHMgd2VyZSBjYXJyaWVkIGluIHRyaXBsaWNhdGVzLiBUbyAKZGV0ZXJtaW5lIHRoZSBpbnRyYWNlbGx1bGFyIGZsdXhlcywgc3RhdGlvbmFyeSAxM0MtTWV0YWJvbGljIEZsdXggQW5hbHlzaXMgd2FzIHVzZWQgdXNpbmcgdGhlIGRhdGEgb2YgdGhlIGlzb3RvcG9sb2d1ZSBkaXN0cmlidXRpb24gb2YgdGhlIHByb3RlaW5vZ2VuaWMgCmFtaW5vIGFjaWRzLgoKVGhlIGZpbGVzIGF0dGFjaGVkIGhlcmVpbiBjb250YWluOiB0aGUgZGVzY3JpcHRpb24gb2YgaG93IHRvIG9idGFpbiB0aGUgbW9kZWxzIHVzZWQgZm9yIHRoaXMgc3R1ZHksIHRoZSByYXcgZGF0YSBvYnRhaW5lZCBmcm9tIHRoZSBtaW5pLWJpb3JlYWN0b3IgCmN1bHRpdmF0aW9ucywgdGhlIGZpbGVzIHRvIHByb2Nlc3MgdGhlIHJhdyBkYXRhLCBhbmQgdGhlIHJlc3VsdHMgKGJpb3Byb2Nlc3MgcGFyYW1ldGVycyBhbmQgZmx1eGVzIGZyb20gMTNDLU1ldGFib2xpYyBmbHV4IGFuYWx5c2lzIGFuZCBGbHV4IEJhbGFuY2UgCkFuYWx5c2lzKS48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPjEuIERlc2NyaXB0aW9uIG9mIG1ldGhvZHMgdXNlZCBmb3IgY29sbGVjdGlvbi1nZW5lcmF0aW9uIG9mIGRhdGE6IAoKVGhlIGZpbGVzIGNvbnRhaW4gcmVsZXZhbnQgaW5mb3JtYXRpb24gYW5kIHNjcmlwdHMgd2hpY2ggYXJlIHVzZWQgZm9yOgoJLSBDb21wcmVzc2lvbiBvZiBhIEdlbm9tZSBTY2FsZSBNZXRhYm9saWMgTW9kZWwgb2YgUGljaGlhIHBhc3RvcmlzIGludG8gYSBjb3JlIG1vZGVsIHVzaW5nIE1hdGxhYi4KCS0gQWRkaXRpb24gb2YgdGhlIDMtaHlkcm94eXByb3Bpb25pYyBhY2lkIHByb2R1Y2luZyBwYXRod2F5IHRvIHRoZSBtZXRhYm9saWMgY29yZSBtb2RlbC4KCS0gVHJhbnNsYXRpb24gb2YgdGhlIGNvcmUgbW9kZWwgaW50byBhIEZUQkwgZm9ybWF0IGNvcmUgbW9kZWwsIHdoaWNoIGlzIHRoZSBpbnB1dCBtb2RlbCBmb3IgdGhlIHB5dGhvbi1iYXNlZCBzb2Z0d2FyZSBpbmZsdXhfc2kgYW5kIElzb0Rlc2lnbi4KCS0gTW9kaWZpY2F0aW9uIG9mIHRoZSBjb3JlIEZUQkwgbW9kZWwgdG8gZ2VuZXJhdGUgYW4gaW5wdXQgbW9kZWwgZm9yIElzb0Rlc2lnbiAoYSBzb2Z0d2FyZSBmb3IgdGhlIG9wdGltaXphdGlvbiBvZiB0aGUgQy1zb3VyY2UgZm9yIDEzQy1NZXRhYm9saWMgRmx1eCBBbmFseXNpcykuCgktIElzb0Rlc2lnbiByZXN1bHRzLiBPcHRpbWl6YXRpb24gb2YgdGhlIEMtc291cmNlIGZvciB0aGUgMTNDLU1ldGFib2xpeCBGbHV4IEFuYWx5c2lzIGV4cGVyaW1lbnQuCgktIFJhdyBkYXRhIGZyb20gdGhlIE5NUiBhbmFseXNlcyBvZiB0aGUgc3VwZXJuYXRhbnQgb2YgYmlvcmVhY3RvciBjdWx0dXJlcy4KCS0gQ2FsY3VsYXRpb24gb2YgdGhlIGJpb3Byb2Nlc3MgcGFyYW1ldGVycy4KCS0gUmF3IGRhdGEgb2YgdGhlIGlzb3RvcG9pYyBkaXN0cmlidXRpb24gb2YgZWFjaCBhbWlubyBhY2lkLgoJLSBDb3JyZWN0aW9uIG9mIHRoZSBpc290b3BpYyBkaXN0cmlidXRpb24gb2YgdGhlIGFtaW5vIGFjaWRzIGFjY291bnRpbmcgZm9yIHRoZSBuYXR1cmFsIGFidW5kYW5jZSBvZiB0aGUgYW1pbm8gYWNpZHMgYW5kIHRoZSBsYWJlbGxpbmcgb2YgdGhlIGlub2N1bHVtLgoJLSAxM0MtTWV0YWJvbGljIEZsdXggQW5hbHlzaXMgcmVzdWx0cy4gRmx1eCB2YWx1ZXMuCgktIEZsdXggQmFsYW5jZSBBbmFseXNpcyByZXN1bHRzIHVzaW5nIDEzQy1NZXRhYm9saWMgRmx1eCBBbmFseXNpcyByZXN1bHRzIGFzIGZsdXggYm91bmRhcmllcy4KCgoyLiBNZXRob2RzIGZvciBwcm9jZXNzaW5nIHRoZSBkYXRhOiAKCk1hdGxhYiBzY3JpcHRzIHVzaW5nIHRoZSBsaW5lYXIgcHJvZ3JhbW1pbmcgdG9vbHMgQ29icmFUb29sYm94IGFuZCBDZWxsTmV0QW5hbHl6ZXIgd2VyZSB1c2VkIHRvIGdlbmVyYXRlIHRoZSBDb3JlIG1vZGVsIG9mIHRoZSBtZXRhYm9saXNtIG9mIFBpY2hpYSBwYXN0b3JpcyBmcm9tIGl0cyBHZW5vbWUgU2NhbGUgTW9kZWwuIApFeGNlbCB3YXMgdXNlZCB0byBzaW1wbGlmeSB0aGUgc3RvaWNoaW9tZXRyeSBjb2VmZmljaWVudCBvZiB0aGUgYmlvbWFzcyByZWFjdGlvbi4gVG8gZG8gc28sIHNvbWUgaW50ZXJtZWRpYXJ5IHJlYWN0aW9ucyB3ZXJlIG1hbnVhbGx5IGx1bXBlZC4KVGhlIGNvcmUgbW9kZWwgd2FzIG1vZGlmaWVkIGluIG1hdGxhYiB0byBhY2NvdW50IGZvciB0aGUgbHVtcGVkIHJlYWN0aW9ucy4gVGhlIG1vZGVsIHdhcyBmdXJ0aGVyIHJlZmluZWQgYmFzZWQgb24gbGl0ZXJhdHVyZSBkYXRhLiB0aGUgMy1IUC1wcm9kdWN0aW9uIHJlYWN0b25zIHdlcmUgYWxzbyBtYW51YWxseSBhZGRlZC4KVGhlIEZUQkwgbW9kZWwgd2FzIG1hbnVhbGx5IHdyaXR0ZW4gZnJvbSB0aGUgcHJldmlvdXNseSBnZW5lcmF0ZWQgY29yZSBtb2RlbC4gVGhlIEMtdHJhbnNpdGlvbnMgZm9yIGVhY2ggcmVhY3Rpb24gd2VyZSBjaGVja2VkIG9uIGh0dHBzOi8vbWV0YWN5Yy5vcmcuCklzb0Rlc2lnbiB3YXMgdXNlZCB0byBvcHRpbWl6ZSB0aGUgbGFiZWxsaW5nIG9mIHRoZSBDLXNvdXJjZSBmb3IgMTNDLU1ldGFib2xpYyBGbHV4IEFuYWx5c2lzIGV4cGVyaW1lbnRzIHVzaW5nIHRoZSBwcmV2aW91c2x5IGdlbmVyYXRlZCBGVEJMIGZvcm1hdCBmaWxlLgpUaGUgZXhwZXJpbWVudHMgd2VyZSBjYXJyaWVkIGluIGEgSGlnaCBUaHJvdWdocHV0IG1pbmktYmlvcmVhY3RvciBwbGF0Zm9ybSB1c2luZyBnbHljZXJvbCBhcyBzdWJzdHJhdGUuIEdseWNlcm9sIHdhcyBsYWJlbGxlZCBhY2NvcmRpbmdseSB0byBJc29EZXNpZ24gcmVzdWx0cyAoMjAlIDEtMTNDLWdseWNlcm9sICsgODAlIDItMTNDLWdseWNlcm9sKS4KVGhlIHNhbXBsZXMgd2VyZSB3aXRoZHJhd24gYW5kIHByb2Nlc3NlZCBhcyBkZXNjcmliZWQgaW4gdGhlIG1haW4gdGV4dCBsaW5rZWQgdG8gdGhlIHN1cHBsZW1lbnRhcnkgbWF0ZXJpYWxzIGF0dGFjaGVkIGhlcmVpbi4KVGhlIHN1cGVybmF0YW50IHNhbXBsZXMgd2VyZSBhbmFseXNlZCB1c2luZyBOdWNsZWFyIE1hZ25ldGljIFJlc29uYW5jZSAoTk1SKS4KVGhlIE5NUiBhbmQgdGhlIGJpb21hc3MgY29uY2VudHJhdGlvbiBkYXRhIChPRDYwMCkgd2VyZSB1c2VkIHRvIGNhbGN1bGF0ZSB0aGUgYmlvcHJvY2VzcyBwYXJhbWV0ZXJzIHVzaW5nIFBoeXNpb0ZpdC4KVGhlIGFtaW5vIGFjaWRzIGlzb3RvcG9sb2d1ZSBkaXN0cmlidXRpb24gd2FzIGZpcnN0IGFuYWx5emVkIHVzaW5nIExpcXVpZC1DaHJvbWF0b2dyYXBoeSBjb3VwbGVkIHRvIE1hc3MgU3BlY3Ryb21ldHJ5IChMQy1NUykuIFRoZSBkZXJpdmVkIGRhdGEgd2FzIHByb2Nlc3NlZCB0byBhY2NvdW50IGZvciB0aGUgdGhlIHZvbHVtZSBvZiBpbm9jdWx1bSwgYW5jIGNvcnJlY3Rpb24gb2YgdGhlIGlzb3RvcG9sb2d1ZSBkaXN0cmlidXRpb24gYmFzZWQgb24gdGhlIGFidW5kYW5jZSBvZiB0aGUgbmF0dXJhbCBpc290b3BlcyB1c2luZyBJc29Db3IuClRoZSBtZXRhYm9saWMgZmx1eGVzIHdlcmUgY2FsY3VsYXRlZCB1c2luZyBpbmZsdXhfcyBmb3IgMTNDLU1ldGFib2xpYyBGbHV4IEFuYWx5c2lzLiBUaGUgYmlvcHJvY2VzcyBwYXJhbWV0ZXJzIGFuZCB0aGUgaXNvdG9wb2xvZ3VlIGRpc3RyaWJ1dGlvbiBvZiB0aGUgYW1pbm8gYWNpZHMgd2VyZSB1c2VkIGFzIGlucHV0IGRhdGEgZm9yIGVhY2ggZXhwZXJpbWVudC4KVGhlIGZsdXggcmVzdWx0cyB3ZXJlIHVzZWQgYXMgaW5wdXQgZm9yIEZsdXggQmFsYW5jZSBBbmFseXNpcyBpbiBNYXRsYWIgdXNpbmcgdGhlIENvYnJhVG9vbGJveCBhbmQgdGhlIHByZXZpb3VzbHkgZ2VuZXJhdGVkIGNvcmUgbW9kZWwgZm9yIDMtSFAtcHJvZHVjaW5nIFBpY2hpYSBwYXN0b3JpcyBzdHJhaW5zLjwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJUZWNobmljYWxJbmZvIj5NYXRsYWIsIG51bGw8L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iVGVjaG5pY2FsSW5mbyI+Q09CUkEgVG9vbGJveCwgbnVsbDwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJUZWNobmljYWxJbmZvIj5DZWxsTmV0QW5hbHl6ZXIsIG51bGw8L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iVGVjaG5pY2FsSW5mbyI+UHl0aG9uIDIsIG51bGw8L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iVGVjaG5pY2FsSW5mbyI+aW5mbHV4X3NpLCBudWxsPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IlRlY2huaWNhbEluZm8iPklzb0RlaXNnbiwgbnVsbDwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJUZWNobmljYWxJbmZvIj5Jc29Db3IsIG51bGw8L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iVGVjaG5pY2FsSW5mbyI+UGh5c2lvRml0LCBudWxsPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8ZnVuZGluZ1JlZmVyZW5jZXM+CiAgICA8ZnVuZGluZ1JlZmVyZW5jZT4KICAgICAgPGZ1bmRlck5hbWU+QWdlbmNpYSBFc3RhdGFsIGRlIEludmVzdGlnYWNpw7NuPC9mdW5kZXJOYW1lPgogICAgICA8YXdhcmROdW1iZXI+UElEMjAxOS0xMDQ2NjZHQi1JMDA8L2F3YXJkTnVtYmVyPgogICAgPC9mdW5kaW5nUmVmZXJlbmNlPgogICAgPGZ1bmRpbmdSZWZlcmVuY2U+CiAgICAgIDxmdW5kZXJOYW1lPk1pbmlzdGVyaW8gZGUgQ2llbmNpYSBlIElubm92YWNpw7NuPC9mdW5kZXJOYW1lPgogICAgICA8YXdhcmROdW1iZXI+RlBVMTcvMDU0MzQ8L2F3YXJkTnVtYmVyPgogICAgPC9mdW5kaW5nUmVmZXJlbmNlPgogICAgPGZ1bmRpbmdSZWZlcmVuY2U+CiAgICAgIDxmdW5kZXJOYW1lPkV1cm9wZWFuIE1vbGVjdWxhciBCaW9sb2d5IE9yZ2FuaXphdGlvbjwvZnVuZGVyTmFtZT4KICAgICAgPGF3YXJkTnVtYmVyPjg4NTM8L2F3YXJkTnVtYmVyPgogICAgPC9mdW5kaW5nUmVmZXJlbmNlPgogIDwvZnVuZGluZ1JlZmVyZW5jZXM+CjwvcmVzb3VyY2U+",
+    "url": "https://dataverse.csuc.cat/citation?persistentId=doi:10.34810/data673",
+    "contentUrl": null,
+    "metadataVersion": 7,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 2501,
+    "viewsOverTime": [
+      {
+        "yearMonth": "2023-03",
+        "total": 15
+      },
+      {
+        "yearMonth": "2023-04",
+        "total": 2
+      },
+      {
+        "yearMonth": "2023-05",
+        "total": 2
+      },
+      {
+        "yearMonth": "2023-06",
+        "total": 7
+      },
+      {
+        "yearMonth": "2023-07",
+        "total": 63
+      },
+      {
+        "yearMonth": "2024-04",
+        "total": 10
+      },
+      {
+        "yearMonth": "2024-05",
+        "total": 9
+      },
+      {
+        "yearMonth": "2024-06",
+        "total": 4
+      },
+      {
+        "yearMonth": "2024-07",
+        "total": 6
+      },
+      {
+        "yearMonth": "2024-08",
+        "total": 3
+      },
+      {
+        "yearMonth": "2024-09",
+        "total": 5
+      },
+      {
+        "yearMonth": "2024-10",
+        "total": 8
+      },
+      {
+        "yearMonth": "2024-11",
+        "total": 25
+      },
+      {
+        "yearMonth": "2024-12",
+        "total": 16
+      },
+      {
+        "yearMonth": "2025-01",
+        "total": 31
+      },
+      {
+        "yearMonth": "2025-02",
+        "total": 30
+      },
+      {
+        "yearMonth": "2025-03",
+        "total": 38
+      },
+      {
+        "yearMonth": "2025-04",
+        "total": 31
+      },
+      {
+        "yearMonth": "2025-05",
+        "total": 109
+      },
+      {
+        "yearMonth": "2025-06",
+        "total": 829
+      },
+      {
+        "yearMonth": "2025-07",
+        "total": 63
+      },
+      {
+        "yearMonth": "2025-08",
+        "total": 24
+      },
+      {
+        "yearMonth": "2025-09",
+        "total": 31
+      },
+      {
+        "yearMonth": "2025-10",
+        "total": 37
+      },
+      {
+        "yearMonth": "2025-11",
+        "total": 56
+      },
+      {
+        "yearMonth": "2025-12",
+        "total": 104
+      },
+      {
+        "yearMonth": "2026-01",
+        "total": 72
+      },
+      {
+        "yearMonth": "2026-02",
+        "total": 91
+      },
+      {
+        "yearMonth": "2026-03",
+        "total": 32
+      },
+      {
+        "yearMonth": "2026-04",
+        "total": 64
+      },
+      {
+        "yearMonth": "2026-05",
+        "total": 8
+      },
+      {
+        "yearMonth": "2026-06",
+        "total": 288
+      },
+      {
+        "yearMonth": "2026-07",
+        "total": 35
+      },
+      {
+        "yearMonth": "2026-08",
+        "total": 131
+      },
+      {
+        "yearMonth": "2026-09",
+        "total": 142
+      },
+      {
+        "yearMonth": "2026-10",
+        "total": 18
+      },
+      {
+        "yearMonth": "2026-11",
+        "total": 43
+      },
+      {
+        "yearMonth": "2026-12",
+        "total": 19
+      }
+    ],
+    "downloadCount": 57,
+    "downloadsOverTime": [
+      {
+        "yearMonth": "2023-03",
+        "total": 1
+      },
+      {
+        "yearMonth": "2023-06",
+        "total": 3
+      },
+      {
+        "yearMonth": "2023-07",
+        "total": 4
+      },
+      {
+        "yearMonth": "2024-04",
+        "total": 5
+      },
+      {
+        "yearMonth": "2024-05",
+        "total": 1
+      },
+      {
+        "yearMonth": "2024-08",
+        "total": 1
+      },
+      {
+        "yearMonth": "2024-10",
+        "total": 1
+      },
+      {
+        "yearMonth": "2024-11",
+        "total": 1
+      },
+      {
+        "yearMonth": "2025-01",
+        "total": 2
+      },
+      {
+        "yearMonth": "2025-06",
+        "total": 5
+      },
+      {
+        "yearMonth": "2025-07",
+        "total": 2
+      },
+      {
+        "yearMonth": "2025-12",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-05",
+        "total": 8
+      },
+      {
+        "yearMonth": "2026-07",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-08",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-09",
+        "total": 2
+      },
+      {
+        "yearMonth": "2026-10",
+        "total": 2
+      },
+      {
+        "yearMonth": "2026-11",
+        "total": 8
+      },
+      {
+        "yearMonth": "2026-12",
+        "total": 8
+      }
+    ],
+    "referenceCount": 0,
+    "citationCount": 1,
+    "citationsOverTime": [
+      {
+        "year": "2025",
+        "total": 1
+      }
+    ],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2023-03-03T13:52:18.000Z",
+    "registered": "2023-03-06T14:22:25.000Z",
+    "published": "2023",
+    "updated": "2025-06-10T23:20:03.000Z"
+  }
+}

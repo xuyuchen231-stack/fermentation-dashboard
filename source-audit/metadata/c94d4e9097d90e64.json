@@ -1,0 +1,467 @@
+{
+  "doi": "10.34810/data1118",
+  "api_url": "https://api.datacite.org/dois/10.34810%2Fdata1118",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.34810/data1118",
+    "prefix": "10.34810",
+    "suffix": "data1118",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "Sales Vallverdú, Albert",
+        "nameType": "Personal",
+        "givenName": "Albert",
+        "familyName": "Sales Vallverdú",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-0699-3045",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Gasset Franch, Arnau",
+        "nameType": "Personal",
+        "givenName": "Arnau",
+        "familyName": "Gasset Franch",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-2583-6416",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Requena-Moreno, Guillermo",
+        "nameType": "Personal",
+        "givenName": "Guillermo",
+        "familyName": "Requena-Moreno",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0009-0005-1231-4028",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Valero Barranco, Francisco",
+        "nameType": "Personal",
+        "givenName": "Francisco",
+        "familyName": "Valero Barranco",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0003-0429-9620",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Montesinos Seguí, José Luis",
+        "nameType": "Personal",
+        "givenName": "José Luis",
+        "familyName": "Montesinos Seguí",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-9941-0832",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Garcia-Ortega, Xavier",
+        "nameType": "Personal",
+        "givenName": "Xavier",
+        "familyName": "Garcia-Ortega",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-7833-3655",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "titles": [
+      {
+        "title": "Replication data for \"Synergic kinetic and physiological control to improve the efficiency of Komagataella phaffii recombinant protein production bioprocesses\""
+      }
+    ],
+    "publisher": "CORA.Repositori de Dades de Recerca",
+    "container": {},
+    "publicationYear": 2024,
+    "subjects": [
+      {
+        "subject": "Chemistry"
+      },
+      {
+        "subject": "Engineering"
+      },
+      {
+        "subject": "Raw data"
+      },
+      {
+        "subject": "Off-line data"
+      },
+      {
+        "subject": "On-line data"
+      },
+      {
+        "subject": "Hypoxic fermentation"
+      },
+      {
+        "subject": "Bormoxic fermentation"
+      },
+      {
+        "subject": "Fermentation",
+        "schemeUri": "https://id.loc.gov/authorities/subjects/sh85047829.html",
+        "subjectScheme": "LCSH"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Universitat Autònoma Barcelona",
+        "nameType": "Personal",
+        "affiliation": [],
+        "contributorType": "Producer",
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Universitat Autònoma Barcelona",
+        "nameType": "Personal",
+        "affiliation": [],
+        "contributorType": "Distributor",
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Garcia-Ortega, Xavier",
+        "nameType": "Personal",
+        "givenName": "Xavier",
+        "familyName": "Garcia-Ortega",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona. Departament d&apos;Enginyeria Química, Biològica i Ambiental"
+        ],
+        "contributorType": "ContactPerson",
+        "nameIdentifiers": []
+      }
+    ],
+    "dates": [
+      {
+        "date": "2024-02-19",
+        "dateType": "Submitted"
+      },
+      {
+        "date": "2024-02-21",
+        "dateType": "Available"
+      },
+      {
+        "date": "2024-02-21",
+        "dateType": "Updated"
+      },
+      {
+        "date": "2021-12-03/2022-07-05",
+        "dateType": "Collected"
+      },
+      {
+        "date": "2024",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Experimental data",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "10.1111/1751-7915.14411",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [
+      "9412",
+      "19390"
+    ],
+    "formats": [
+      "text/tab-separated-values",
+      "text/plain"
+    ],
+    "version": "1.0",
+    "rightsList": [
+      {
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      },
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "The file incorporates the primary dataset derived from the various fermentations discussed in the article. This includes on-line data acquired in real-time through the control software, which integrates various process variables, as well as offline data obtained from the analysis of samples extracted at different stages of the bioprocess.",
+        "descriptionType": "Abstract"
+      },
+      {
+        "description": "The method for estimating discrete rates or time-dependent specific growth rate (µ(t)), specific substrate consumption rate (qS(t)), specific product (or by-product) formation rate (qP(t)), specific oxygen consumption rate (qO2(t)), and specific carbon dioxide production rate (qCO2(t)) was adapted from a study by Cos (2005). Initially, global state variables such as biomass (XV), substrate (SV), and product (PV) concentrations were estimated using off-line data collected during the feeding phase. The Curvefit Toolbox of Matlab R2009a was employed to smooth the curves of these global state variables, and their first time-derivatives were calculated.\nOn-line data on O2 and CO2 concentrations were utilized to calculate the oxygen uptake rate (OUR) and carbon dioxide evolution rate (CER). \nThe specific rates of µ(t), qS(t), and qP(t) were then derived by applying their corresponding mass balances, whereas qO2(t) and qCO2(t) were determined by dividing the calculated OUR and CER by the biomass concentration measured from off-line samples. The uncertainties in these discrete specific rates were quantified through error propagation. As mentioned, the equations for these calculations can be found in the literature, specifically in the work of Cos (2005).",
+        "descriptionType": "Other"
+      },
+      {
+        "description": "Matlab, null",
+        "descriptionType": "TechnicalInfo"
+      },
+      {
+        "description": "SigmaPlot, null",
+        "descriptionType": "TechnicalInfo"
+      },
+      {
+        "description": "MS Excel, null",
+        "descriptionType": "TechnicalInfo"
+      }
+    ],
+    "geoLocations": [
+      {
+        "geoLocationPlace": "Universitat Autonòma de Barcelona. Escola d'Enginyeria"
+      }
+    ],
+    "fundingReferences": [
+      {
+        "funderName": "Agencia Estatal de Investigación",
+        "awardNumber": "PID2019-104666GB-I00"
+      },
+      {
+        "funderName": "Agencia Estatal de Investigación",
+        "awardNumber": "PID2022-136936OB-I00"
+      }
+    ],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4zNDgxMC9EQVRBMTExODwvaWRlbnRpZmllcj4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+U2FsZXMgVmFsbHZlcmTDuiwgQWxiZXJ0PC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5BbGJlcnQ8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+U2FsZXMgVmFsbHZlcmTDujwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAyLTA2OTktMzA0NTwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgZGUgQmFyY2Vsb25hLiBEZXBhcnRhbWVudCBkJmFtcDthcG9zO0VuZ2lueWVyaWEgUXXDrW1pY2EsIEJpb2zDsmdpY2EgaSBBbWJpZW50YWw8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkdhc3NldCBGcmFuY2gsIEFybmF1PC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Bcm5hdTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5HYXNzZXQgRnJhbmNoPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDItMjU4My02NDE2PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uPlVuaXZlcnNpdGF0IEF1dMOybm9tYSBkZSBCYXJjZWxvbmEuIERlcGFydGFtZW50IGQmYW1wO2Fwb3M7RW5naW55ZXJpYSBRdcOtbWljYSwgQmlvbMOyZ2ljYSBpIEFtYmllbnRhbDwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+UmVxdWVuYS1Nb3Jlbm8sIEd1aWxsZXJtbzwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+R3VpbGxlcm1vPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJlcXVlbmEtTW9yZW5vPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDA5LTAwMDUtMTIzMS00MDI4PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uPlVuaXZlcnNpdGF0IEF1dMOybm9tYSBkZSBCYXJjZWxvbmEuIERlcGFydGFtZW50IGQmYW1wO2Fwb3M7RW5naW55ZXJpYSBRdcOtbWljYSwgQmlvbMOyZ2ljYSBpIEFtYmllbnRhbDwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+VmFsZXJvIEJhcnJhbmNvLCBGcmFuY2lzY288L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkZyYW5jaXNjbzwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5WYWxlcm8gQmFycmFuY288L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPmh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMy0wNDI5LTk2MjA8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24+VW5pdmVyc2l0YXQgQXV0w7Jub21hIGRlIEJhcmNlbG9uYS4gRGVwYXJ0YW1lbnQgZCZhbXA7YXBvcztFbmdpbnllcmlhIFF1w61taWNhLCBCaW9sw7JnaWNhIGkgQW1iaWVudGFsPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5Nb250ZXNpbm9zIFNlZ3XDrSwgSm9zw6kgTHVpczwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+Sm9zw6kgTHVpczwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5Nb250ZXNpbm9zIFNlZ3XDrTwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAxLTk5NDEtMDgzMjwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgZGUgQmFyY2Vsb25hLiBEZXBhcnRhbWVudCBkJmFtcDthcG9zO0VuZ2lueWVyaWEgUXXDrW1pY2EsIEJpb2zDsmdpY2EgaSBBbWJpZW50YWw8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkdhcmNpYS1PcnRlZ2EsIFhhdmllcjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+WGF2aWVyPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkdhcmNpYS1PcnRlZ2E8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPmh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMS03ODMzLTM2NTU8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24+VW5pdmVyc2l0YXQgQXV0w7Jub21hIGRlIEJhcmNlbG9uYS4gRGVwYXJ0YW1lbnQgZCZhbXA7YXBvcztFbmdpbnllcmlhIFF1w61taWNhLCBCaW9sw7JnaWNhIGkgQW1iaWVudGFsPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+UmVwbGljYXRpb24gZGF0YSBmb3IgIlN5bmVyZ2ljIGtpbmV0aWMgYW5kIHBoeXNpb2xvZ2ljYWwgY29udHJvbCB0byBpbXByb3ZlIHRoZSBlZmZpY2llbmN5IG9mIEtvbWFnYXRhZWxsYSBwaGFmZmlpIHJlY29tYmluYW50IHByb3RlaW4gcHJvZHVjdGlvbiBiaW9wcm9jZXNzZXMiPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPkNPUkEuUmVwb3NpdG9yaSBkZSBEYWRlcyBkZSBSZWNlcmNhPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI0PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Q+Q2hlbWlzdHJ5PC9zdWJqZWN0PgogICAgPHN1YmplY3Q+RW5naW5lZXJpbmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5SYXcgZGF0YTwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pk9mZi1saW5lIGRhdGE8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5Pbi1saW5lIGRhdGE8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5IeXBveGljIGZlcm1lbnRhdGlvbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkJvcm1veGljIGZlcm1lbnRhdGlvbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHNjaGVtZVVSST0iaHR0cHM6Ly9pZC5sb2MuZ292L2F1dGhvcml0aWVzL3N1YmplY3RzL3NoODUwNDc4MjkuaHRtbCIgc3ViamVjdFNjaGVtZT0iTENTSCI+RmVybWVudGF0aW9uPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlByb2R1Y2VyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlVuaXZlcnNpdGF0IEF1dMOybm9tYSBCYXJjZWxvbmE8L2NvbnRyaWJ1dG9yTmFtZT4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJEaXN0cmlidXRvciI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgQmFyY2Vsb25hPC9jb250cmlidXRvck5hbWU+CiAgICA8L2NvbnRyaWJ1dG9yPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iQ29udGFjdFBlcnNvbiI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5HYXJjaWEtT3J0ZWdhLCBYYXZpZXI8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5YYXZpZXI8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+R2FyY2lhLU9ydGVnYTwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uPlVuaXZlcnNpdGF0IEF1dMOybm9tYSBkZSBCYXJjZWxvbmEuIERlcGFydGFtZW50IGQmYW1wO2Fwb3M7RW5naW55ZXJpYSBRdcOtbWljYSwgQmlvbMOyZ2ljYSBpIEFtYmllbnRhbDwvYWZmaWxpYXRpb24+CiAgICA8L2NvbnRyaWJ1dG9yPgogIDwvY29udHJpYnV0b3JzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiPjIwMjQtMDItMTk8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIj4yMDI0LTAyLTIxPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiPjIwMjQtMDItMjE8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQ29sbGVjdGVkIj4yMDIxLTEyLTAzLzIwMjItMDctMDU8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkV4cGVyaW1lbnRhbCBkYXRhPC9yZXNvdXJjZVR5cGU+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGlvblR5cGU9IklzU3VwcGxlbWVudFRvIiByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMTExMS8xNzUxLTc5MTUuMTQ0MTE8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxzaXplcz4KICAgIDxzaXplPjk0MTI8L3NpemU+CiAgICA8c2l6ZT4xOTM5MDwvc2l6ZT4KICA8L3NpemVzPgogIDxmb3JtYXRzPgogICAgPGZvcm1hdD50ZXh0L3RhYi1zZXBhcmF0ZWQtdmFsdWVzPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQvcGxhaW48L2Zvcm1hdD4KICA8L2Zvcm1hdHM+CiAgPHZlcnNpb24+MS4wPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9ImluZm86ZXUtcmVwby9zZW1hbnRpY3Mvb3BlbkFjY2VzcyIvPgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHA6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMCI+Q0MgQlkgNC4wPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+VGhlIGZpbGUgaW5jb3Jwb3JhdGVzIHRoZSBwcmltYXJ5IGRhdGFzZXQgZGVyaXZlZCBmcm9tIHRoZSB2YXJpb3VzIGZlcm1lbnRhdGlvbnMgZGlzY3Vzc2VkIGluIHRoZSBhcnRpY2xlLiBUaGlzIGluY2x1ZGVzIG9uLWxpbmUgZGF0YSBhY3F1aXJlZCBpbiByZWFsLXRpbWUgdGhyb3VnaCB0aGUgY29udHJvbCBzb2Z0d2FyZSwgd2hpY2ggaW50ZWdyYXRlcyB2YXJpb3VzIHByb2Nlc3MgdmFyaWFibGVzLCBhcyB3ZWxsIGFzIG9mZmxpbmUgZGF0YSBvYnRhaW5lZCBmcm9tIHRoZSBhbmFseXNpcyBvZiBzYW1wbGVzIGV4dHJhY3RlZCBhdCBkaWZmZXJlbnQgc3RhZ2VzIG9mIHRoZSBiaW9wcm9jZXNzLjwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJPdGhlciI+VGhlIG1ldGhvZCBmb3IgZXN0aW1hdGluZyBkaXNjcmV0ZSByYXRlcyBvciB0aW1lLWRlcGVuZGVudCBzcGVjaWZpYyBncm93dGggcmF0ZSAowrUodCkpLCBzcGVjaWZpYyBzdWJzdHJhdGUgY29uc3VtcHRpb24gcmF0ZSAocVModCkpLCBzcGVjaWZpYyBwcm9kdWN0IChvciBieS1wcm9kdWN0KSBmb3JtYXRpb24gcmF0ZSAocVAodCkpLCBzcGVjaWZpYyBveHlnZW4gY29uc3VtcHRpb24gcmF0ZSAocU8yKHQpKSwgYW5kIHNwZWNpZmljIGNhcmJvbiBkaW94aWRlIHByb2R1Y3Rpb24gcmF0ZSAocUNPMih0KSkgd2FzIGFkYXB0ZWQgZnJvbSBhIHN0dWR5IGJ5IENvcyAoMjAwNSkuIEluaXRpYWxseSwgZ2xvYmFsIHN0YXRlIHZhcmlhYmxlcyBzdWNoIGFzIGJpb21hc3MgKFhWKSwgc3Vic3RyYXRlIChTViksIGFuZCBwcm9kdWN0IChQVikgY29uY2VudHJhdGlvbnMgd2VyZSBlc3RpbWF0ZWQgdXNpbmcgb2ZmLWxpbmUgZGF0YSBjb2xsZWN0ZWQgZHVyaW5nIHRoZSBmZWVkaW5nIHBoYXNlLiBUaGUgQ3VydmVmaXQgVG9vbGJveCBvZiBNYXRsYWIgUjIwMDlhIHdhcyBlbXBsb3llZCB0byBzbW9vdGggdGhlIGN1cnZlcyBvZiB0aGVzZSBnbG9iYWwgc3RhdGUgdmFyaWFibGVzLCBhbmQgdGhlaXIgZmlyc3QgdGltZS1kZXJpdmF0aXZlcyB3ZXJlIGNhbGN1bGF0ZWQuCk9uLWxpbmUgZGF0YSBvbiBPMiBhbmQgQ08yIGNvbmNlbnRyYXRpb25zIHdlcmUgdXRpbGl6ZWQgdG8gY2FsY3VsYXRlIHRoZSBveHlnZW4gdXB0YWtlIHJhdGUgKE9VUikgYW5kIGNhcmJvbiBkaW94aWRlIGV2b2x1dGlvbiByYXRlIChDRVIpLiAKVGhlIHNwZWNpZmljIHJhdGVzIG9mIMK1KHQpLCBxUyh0KSwgYW5kIHFQKHQpIHdlcmUgdGhlbiBkZXJpdmVkIGJ5IGFwcGx5aW5nIHRoZWlyIGNvcnJlc3BvbmRpbmcgbWFzcyBiYWxhbmNlcywgd2hlcmVhcyBxTzIodCkgYW5kIHFDTzIodCkgd2VyZSBkZXRlcm1pbmVkIGJ5IGRpdmlkaW5nIHRoZSBjYWxjdWxhdGVkIE9VUiBhbmQgQ0VSIGJ5IHRoZSBiaW9tYXNzIGNvbmNlbnRyYXRpb24gbWVhc3VyZWQgZnJvbSBvZmYtbGluZSBzYW1wbGVzLiBUaGUgdW5jZXJ0YWludGllcyBpbiB0aGVzZSBkaXNjcmV0ZSBzcGVjaWZpYyByYXRlcyB3ZXJlIHF1YW50aWZpZWQgdGhyb3VnaCBlcnJvciBwcm9wYWdhdGlvbi4gQXMgbWVudGlvbmVkLCB0aGUgZXF1YXRpb25zIGZvciB0aGVzZSBjYWxjdWxhdGlvbnMgY2FuIGJlIGZvdW5kIGluIHRoZSBsaXRlcmF0dXJlLCBzcGVjaWZpY2FsbHkgaW4gdGhlIHdvcmsgb2YgQ29zICgyMDA1KS48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iVGVjaG5pY2FsSW5mbyI+TWF0bGFiLCBudWxsPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IlRlY2huaWNhbEluZm8iPlNpZ21hUGxvdCwgbnVsbDwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJUZWNobmljYWxJbmZvIj5NUyBFeGNlbCwgbnVsbDwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPGdlb0xvY2F0aW9ucz4KICAgIDxnZW9Mb2NhdGlvbj4KICAgICAgPGdlb0xvY2F0aW9uUGxhY2U+VW5pdmVyc2l0YXQgQXV0b27Dsm1hIGRlIEJhcmNlbG9uYS4gRXNjb2xhIGQnRW5naW55ZXJpYTwvZ2VvTG9jYXRpb25QbGFjZT4KICAgIDwvZ2VvTG9jYXRpb24+CiAgPC9nZW9Mb2NhdGlvbnM+CiAgPGZ1bmRpbmdSZWZlcmVuY2VzPgogICAgPGZ1bmRpbmdSZWZlcmVuY2U+CiAgICAgIDxmdW5kZXJOYW1lPkFnZW5jaWEgRXN0YXRhbCBkZSBJbnZlc3RpZ2FjacOzbjwvZnVuZGVyTmFtZT4KICAgICAgPGF3YXJkTnVtYmVyPlBJRDIwMTktMTA0NjY2R0ItSTAwPC9hd2FyZE51bWJlcj4KICAgIDwvZnVuZGluZ1JlZmVyZW5jZT4KICAgIDxmdW5kaW5nUmVmZXJlbmNlPgogICAgICA8ZnVuZGVyTmFtZT5BZ2VuY2lhIEVzdGF0YWwgZGUgSW52ZXN0aWdhY2nDs248L2Z1bmRlck5hbWU+CiAgICAgIDxhd2FyZE51bWJlcj5QSUQyMDIyLTEzNjkzNk9CLUkwMDwvYXdhcmROdW1iZXI+CiAgICA8L2Z1bmRpbmdSZWZlcmVuY2U+CiAgPC9mdW5kaW5nUmVmZXJlbmNlcz4KPC9yZXNvdXJjZT4=",
+    "url": "https://dataverse.csuc.cat/citation?persistentId=doi:10.34810/data1118",
+    "contentUrl": null,
+    "metadataVersion": 2,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 720,
+    "viewsOverTime": [
+      {
+        "yearMonth": "2024-04",
+        "total": 2
+      },
+      {
+        "yearMonth": "2024-05",
+        "total": 6
+      },
+      {
+        "yearMonth": "2024-06",
+        "total": 6
+      },
+      {
+        "yearMonth": "2024-07",
+        "total": 6
+      },
+      {
+        "yearMonth": "2024-08",
+        "total": 3
+      },
+      {
+        "yearMonth": "2024-09",
+        "total": 5
+      },
+      {
+        "yearMonth": "2024-10",
+        "total": 3
+      },
+      {
+        "yearMonth": "2024-11",
+        "total": 14
+      },
+      {
+        "yearMonth": "2024-12",
+        "total": 10
+      },
+      {
+        "yearMonth": "2025-01",
+        "total": 16
+      },
+      {
+        "yearMonth": "2025-02",
+        "total": 24
+      },
+      {
+        "yearMonth": "2025-03",
+        "total": 19
+      },
+      {
+        "yearMonth": "2025-04",
+        "total": 20
+      },
+      {
+        "yearMonth": "2025-05",
+        "total": 18
+      },
+      {
+        "yearMonth": "2025-06",
+        "total": 26
+      },
+      {
+        "yearMonth": "2025-07",
+        "total": 13
+      },
+      {
+        "yearMonth": "2025-08",
+        "total": 9
+      },
+      {
+        "yearMonth": "2025-09",
+        "total": 21
+      },
+      {
+        "yearMonth": "2025-10",
+        "total": 34
+      },
+      {
+        "yearMonth": "2025-11",
+        "total": 23
+      },
+      {
+        "yearMonth": "2025-12",
+        "total": 20
+      },
+      {
+        "yearMonth": "2026-01",
+        "total": 37
+      },
+      {
+        "yearMonth": "2026-02",
+        "total": 35
+      },
+      {
+        "yearMonth": "2026-03",
+        "total": 21
+      },
+      {
+        "yearMonth": "2026-04",
+        "total": 31
+      },
+      {
+        "yearMonth": "2026-05",
+        "total": 29
+      },
+      {
+        "yearMonth": "2026-06",
+        "total": 33
+      },
+      {
+        "yearMonth": "2026-07",
+        "total": 36
+      },
+      {
+        "yearMonth": "2026-08",
+        "total": 75
+      },
+      {
+        "yearMonth": "2026-09",
+        "total": 38
+      },
+      {
+        "yearMonth": "2026-10",
+        "total": 20
+      },
+      {
+        "yearMonth": "2026-11",
+        "total": 55
+      },
+      {
+        "yearMonth": "2026-12",
+        "total": 12
+      }
+    ],
+    "downloadCount": 42,
+    "downloadsOverTime": [
+      {
+        "yearMonth": "2026-01",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-04",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-06",
+        "total": 3
+      },
+      {
+        "yearMonth": "2026-08",
+        "total": 2
+      },
+      {
+        "yearMonth": "2026-09",
+        "total": 3
+      },
+      {
+        "yearMonth": "2026-10",
+        "total": 7
+      },
+      {
+        "yearMonth": "2026-11",
+        "total": 20
+      },
+      {
+        "yearMonth": "2026-12",
+        "total": 5
+      }
+    ],
+    "referenceCount": 0,
+    "citationCount": 1,
+    "citationsOverTime": [
+      {
+        "year": "2025",
+        "total": 1
+      }
+    ],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2024-02-19T12:19:30.000Z",
+    "registered": "2024-02-21T08:01:00.000Z",
+    "published": "2024",
+    "updated": "2025-06-10T23:18:49.000Z"
+  }
+}

@@ -1,0 +1,942 @@
+{
+  "doi": "10.1007/s00253-025-13675-z",
+  "api_url": "https://api.crossref.org/works/10.1007%2Fs00253-025-13675-z",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ],
+      "date-time": "2026-12-02T10:31:00Z",
+      "timestamp": 1796207460036,
+      "version": "4.11.3"
+    },
+    "reference-count": 56,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              24
+            ]
+          ],
+          "date-time": "2025-12-24T00:00:00Z",
+          "timestamp": 1766534400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              25
+            ]
+          ],
+          "date-time": "2025-12-25T00:00:00Z",
+          "timestamp": 1766620800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 1,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100004115",
+        "name": "Gottfried Wilhelm Leibniz Universität Hannover",
+        "doi-asserted-by": "crossref",
+        "id": [
+          {
+            "id": "10.13039/501100004115",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Appl Microbiol Biotechnol"
+    ],
+    "abstract": "<jats:sec>\n                    <jats:title>Abstract</jats:title>\n                    <jats:p>\n                      The recombinant production of extracellular matrix proteins is a promising approach for replacing animal-derived materials in biomedical applications.\n                      <jats:italic>K. phaffii</jats:italic>\n                      represents a favorable expression host because it combines the ability of higher eukaryotes for secreted protein production with the ability to grow to high cell densities on simple, low-cost media. Additionally, this well-studied host allows for tight control of recombinant protein expression using the methanol-inducible AOX1 promoter. In this study, different methanol feeding strategies were evaluated to optimize the expression of a collagen-mimetic protein (ColMP-His). A methanol feed approach with carbon as a limiting nutrient resulted in the highest target protein production, whereas exponential feeding resulted in fast biomass accumulation with reduced protein expression. Moreover, the limited feeding strategy resulted in 25% lower oxygen consumption, despite the longer fermentation time, which has a positive impact on process cost efficiency. The application of a three-phases fermentation strategy with the addition of a preceding glycerol-fed batch phase to increase biomass did not improve product titers and was associated with reduced expression efficiency. A variation in the methanol feeding rate was also investigated for induction. A gradient-based methanol feed, which increased incrementally over time, achieved the highest final product concentration and sustained expression over extended fermentation periods. Compared with the initial process, the yield was increased by a factor of 11. Despite statistical limitations due to high variability, the results highlight the importance of adaptive process control in balancing cell growth and recombinant protein production. The presented gradient-based strategy provides a foundation for animal-free, scalable production of recombinant collagen materials.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Key points</jats:title>\n                    <jats:p>\n                      •\n                      <jats:italic>Methanol-limiting feed enhances collagen expression in Komagataella phaffii bioprocesses.</jats:italic>\n                    </jats:p>\n                    <jats:p>\n                      •\n                      <jats:italic>Exponential feeding favors biomass but lowers protein yield and process efficiency</jats:italic>\n                    </jats:p>\n                    <jats:p>\n                      •\n                      <jats:italic>Gradient feeding results in the highest collagen titers and sustained expression</jats:italic>\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Graphical abstract</jats:title>\n                  </jats:sec>",
+    "DOI": "10.1007/s00253-025-13675-z",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          24
+        ]
+      ],
+      "date-time": "2025-12-24T01:05:52Z",
+      "timestamp": 1766538352000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+      "Methanol feeding strategies for high-yield production of a collagen-based protein in Komagataella phaffii"
+    ],
+    "prefix": "10.1007",
+    "volume": "109",
+    "author": [
+      {
+        "given": "Jan Peter",
+        "family": "Ebbecke",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Domenic",
+        "family": "Schlauch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Charlotte",
+        "family": "Güler",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hamidreza",
+        "family": "Pirmahboub",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Selin",
+        "family": "Kara",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Iliyana",
+        "family": "Pepelanova",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          24
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "13675_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "1344",
+        "DOI": "10.1111/1751-7915.14264",
+        "volume": "16",
+        "author": "MA Boojari",
+        "year": "2023",
+        "unstructured": "Boojari MA, Rajabi Ghaledari F, Motamedian E, Soleimani M, Shojaosadati SA (2023) Developing a metabolic model-based fed-batch feeding strategy for Pichia pastoris fermentation through fine-tuning of the methanol utilization pathway. Microb Biotechnol 16:1344–1359. https://doi.org/10.1111/1751-7915.14264",
+        "journal-title": "Microb Biotechnol"
+      },
+      {
+        "key": "13675_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "149",
+        "DOI": "10.1385/0-89603-421-6:149",
+        "volume": "103",
+        "author": "RA Brierley",
+        "year": "1998",
+        "unstructured": "Brierley RA (1998) Secretion of recombinant human insulin-like growth factor I (IGF-I). Methods Mol Biol 103:149–177. https://doi.org/10.1385/0-89603-421-6:149",
+        "journal-title": "Methods Mol Biol"
+      },
+      {
+        "key": "13675_CR3",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Butkowski RJ, Noelken ME, Hudson BG (1982) Estimation of the size of collagenous proteins by electrophoresis and gel chromatography. Methods in Enzymology : Structural and Contractile Proteins Part A: Extracellular Matrix. Academic Press, pp 410–423",
+        "DOI": "10.1016/0076-6879(82)82076-4"
+      },
+      {
+        "key": "13675_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "1512",
+        "DOI": "10.1111/1751-7915.13811",
+        "volume": "14",
+        "author": "H-L Cai",
+        "year": "2021",
+        "unstructured": "Cai H-L, Doi R, Shimada M, Hayakawa T, Nakagawa T (2021) Metabolic regulation adapting to high methanol environment in the methylotrophic yeast Ogataea methanolica. Microb Biotechnol 14:1512–1524. https://doi.org/10.1111/1751-7915.13811",
+        "journal-title": "Microb Biotechnol"
+      },
+      {
+        "key": "13675_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "1358246",
+        "DOI": "10.3389/fbioe.2024.1358246",
+        "volume": "12",
+        "author": "L Cao",
+        "year": "2024",
+        "unstructured": "Cao L, Zhang Z, Yuan D, Yu M, Min J (2024) Tissue engineering applications of recombinant human collagen: a review of recent progress. Front Bioeng Biotechnol 12:1358246. https://doi.org/10.3389/fbioe.2024.1358246",
+        "journal-title": "Front Bioeng Biotechnol"
+      },
+      {
+        "key": "13675_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "2084",
+        "DOI": "10.1111/j.1365-2672.2007.03448.x",
+        "volume": "103",
+        "author": "E Celik",
+        "year": "2007",
+        "unstructured": "Celik E, Calik P, Halloran SM, Oliver SG (2007) Production of recombinant human erythropoietin from Pichia pastoris and its structural analysis. J Appl Microbiol 103:2084–2094. https://doi.org/10.1111/j.1365-2672.2007.03448.x",
+        "journal-title": "J Appl Microbiol"
+      },
+      {
+        "key": "13675_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "473",
+        "DOI": "10.1002/yea.1679",
+        "volume": "26",
+        "author": "E Celik",
+        "year": "2009",
+        "unstructured": "Celik E, Calik P, Oliver SG (2009) Fed-batch methanol feeding strategy for recombinant protein production by Pichia pastoris in the presence of co-substrate sorbitol. Yeast 26:473–484. https://doi.org/10.1002/yea.1679",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "13675_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "317",
+        "DOI": "10.1002/bit.22543",
+        "volume": "105",
+        "author": "E Celik",
+        "year": "2010",
+        "unstructured": "Celik E, Calik P, Oliver SG (2010) Metabolic flux analysis for recombinant protein production by Pichia pastoris using dual carbon sources: effects of methanol feeding rate. Biotechnol Bioeng 105:317–329. https://doi.org/10.1002/bit.22543",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "13675_CR9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1748-605X/aba6fa",
+        "volume": "16",
+        "author": "Z Chen",
+        "year": "2020",
+        "unstructured": "Chen Z, Fan D, Shang L (2020) Exploring the potential of the recombinant human collagens for biomedical and clinical applications: a short review. Biomed Mater 16:12001. https://doi.org/10.1088/1748-605X/aba6fa",
+        "journal-title": "Biomed Mater"
+      },
+      {
+        "key": "13675_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "3051",
+        "DOI": "10.1039/d3bm00046j",
+        "volume": "11",
+        "author": "J Chen",
+        "year": "2023",
+        "unstructured": "Chen J, Fan Y, Dong G, Zhou H, Du R, Tang X, Ying Y, Li J (2023) Designing biomimetic scaffolds for skin tissue engineering. Biomater Sci 11:3051–3076. https://doi.org/10.1039/d3bm00046j",
+        "journal-title": "Biomater Sci"
+      },
+      {
+        "key": "13675_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "277",
+        "DOI": "10.1016/S0141-0229(97)00042-2",
+        "volume": "21",
+        "author": "V Chiruvolu",
+        "year": "1997",
+        "unstructured": "Chiruvolu V, Cregg JM, Meagher MM (1997) Recombinant protein production in an alcohol oxidase-defective strain of Pichia pastoris in fedbatch fermentations. Enzyme Microb Technol 21:277–283. https://doi.org/10.1016/S0141-0229(97)00042-2",
+        "journal-title": "Enzyme Microb Technol"
+      },
+      {
+        "key": "13675_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "23",
+        "DOI": "10.1385/MB:16:1:23",
+        "volume": "16",
+        "author": "JM Cregg",
+        "year": "2000",
+        "unstructured": "Cregg JM, Cereghino JL, Shi J, Higgins DR (2000) Recombinant protein expression in Pichia pastoris. Mol Biotechnol 16:23–52. https://doi.org/10.1385/MB:16:1:23",
+        "journal-title": "Mol Biotechnol"
+      },
+      {
+        "key": "13675_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "293",
+        "DOI": "10.1042/EBC20200138",
+        "volume": "65",
+        "author": "S De",
+        "year": "2021",
+        "unstructured": "De S, Mattanovich D, Ferrer P, Gasser B (2021) Established tools and emerging trends for the production of recombinant proteins and metabolites in Pichia pastoris. Essays Biochem 65:293–307. https://doi.org/10.1042/EBC20200138",
+        "journal-title": "Essays Biochem"
+      },
+      {
+        "key": "13675_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "14",
+        "DOI": "10.1186/1475-2859-10-14",
+        "volume": "10",
+        "author": "C Dietzsch",
+        "year": "2011",
+        "unstructured": "Dietzsch C, Spadiut O, Herwig C (2011) A dynamic method based on the specific substrate uptake rate to set up a feeding strategy for Pichia pastoris. Microb Cell Fact 10:14. https://doi.org/10.1186/1475-2859-10-14",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "13675_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "113",
+        "DOI": "10.1016/S0939-6411(98)00017-4",
+        "volume": "45",
+        "author": "W Friess",
+        "year": "1998",
+        "unstructured": "Friess W (1998) Collagen—biomaterial for drug delivery. Eur J Pharm Biopharm 45:113–136. https://doi.org/10.1016/S0939-6411(98)00017-4",
+        "journal-title": "Eur J Pharm Biopharm"
+      },
+      {
+        "key": "13675_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "178",
+        "DOI": "10.1006/bbrc.1997.6069",
+        "volume": "231",
+        "author": "K Fukuda",
+        "year": "1997",
+        "unstructured": "Fukuda K, Hori H, Utani A, Burbelo PD, Yamada Y (1997) Formation of recombinant triple-helical alpha 1(IV)2 alpha 2(IV) collagen molecules in CHO cells. Biochem Biophys Res Commun 231:178–182. https://doi.org/10.1006/bbrc.1997.6069",
+        "journal-title": "Biochem Biophys Res Commun"
+      },
+      {
+        "key": "13675_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "510",
+        "DOI": "10.1016/0003-2697(71)90173-4",
+        "volume": "41",
+        "author": "H Furthmayr",
+        "year": "1971",
+        "unstructured": "Furthmayr H, Timpl R (1971) Characterization of collagen peptides by sodium dodecylsulfate-polyacrylamide electrophoresis. Anal Biochem 41:510–516. https://doi.org/10.1016/0003-2697(71)90173-4",
+        "journal-title": "Anal Biochem"
+      },
+      {
+        "key": "13675_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "74",
+        "DOI": "10.1186/s12934-021-01564-9",
+        "volume": "20",
+        "author": "J Garrigós-Martínez",
+        "year": "2021",
+        "unstructured": "Garrigós-Martínez J, Vuoristo K, Nieto-Taype MA, Tähtiharju J, Uusitalo J, Tukiainen P, Schmid C, Tolstorukov I, Madden K, Penttilä M, Montesinos-Seguí JL, Valero F, Glieder A, Garcia-Ortega X (2021) Bioprocess performance analysis of novel methanol-independent promoters for recombinant protein production with Pichia pastoris. Microb Cell Fact 20:74. https://doi.org/10.1186/s12934-021-01564-9",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "13675_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "399",
+        "DOI": "10.1016/S0934-8832(11)80045-4",
+        "volume": "13",
+        "author": "AE Geddis",
+        "year": "1993",
+        "unstructured": "Geddis AE, Prockop DJ (1993) Expression of human COL1A1 gene in stably transfected HT1080 cells: the production of a thermostable homotrimer of type I collagen in a recombinant system. Matrix 13:399–405. https://doi.org/10.1016/S0934-8832(11)80045-4",
+        "journal-title": "Matrix"
+      },
+      {
+        "key": "13675_CR20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/jfb10030039",
+        "volume": "10",
+        "author": "P Gellermann",
+        "year": "2019",
+        "unstructured": "Gellermann P, Schneider-Barthold C, Bolten SN, Overfelt E, Scheper T, Pepelanova I (2019) Production of a recombinant non-hydroxylated gelatin mimetic in Pichia pastoris for biomedical applications. J Funct Biomater 10:39. https://doi.org/10.3390/jfb10030039",
+        "journal-title": "J Funct Biomater"
+      },
+      {
+        "key": "13675_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "269",
+        "DOI": "10.1007/s40883-021-00220-3",
+        "volume": "8",
+        "author": "M Haagdorens",
+        "year": "2022",
+        "unstructured": "Haagdorens M, Edin E, Fagerholm P, Groleau M, Shtein Z, Ulčinas A, Yaari A, Samanta A, Cepla V, Liszka A, Tassignon M-J, Simpson F, Shoseyov O, Valiokas R, Pintelon I, Ljunggren MK, Griffith M (2022) Plant recombinant human collagen type I hydrogels for corneal regeneration. Regen Eng Transl Med 8:269–283. https://doi.org/10.1007/s40883-021-00220-3",
+        "journal-title": "Regen Eng Transl Med"
+      },
+      {
+        "key": "13675_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "803",
+        "DOI": "10.1093/oxfordjournals.jbchem.a132809",
+        "volume": "87",
+        "author": "T Hayashi",
+        "year": "1980",
+        "unstructured": "Hayashi T, Nagai Y (1980) The anomalous behavior of collagen peptides on sodium dodecyl sulfate-polyacrylamide gel electrophoresis is due to the low content of hydrophobic amino acid residues. J Biochem 87:803–808",
+        "journal-title": "J Biochem"
+      },
+      {
+        "key": "13675_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "1942",
+        "DOI": "10.1002/bit.23114",
+        "volume": "108",
+        "author": "J Heyland",
+        "year": "2011",
+        "unstructured": "Heyland J, Fu J, Blank LM, Schmid A (2011) Carbon metabolism limits recombinant protein production in Pichia pastoris. Biotechnol Bioeng 108:1942–1953. https://doi.org/10.1002/bit.23114",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "13675_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "1095",
+        "DOI": "10.1007/s00449-012-0863-5",
+        "volume": "36",
+        "author": "D Jia",
+        "year": "2013",
+        "unstructured": "Jia D, Liu L, Wang H, Zhang D, Li J, Du G, Chen J (2013) Overproduction of a truncated poly (vinyl alcohol) dehydrogenase in recombinant Pichia pastoris by low-temperature induction strategy and related mechanism analysis. Bioprocess Biosyst Eng 36:1095–1103. https://doi.org/10.1007/s00449-012-0863-5",
+        "journal-title": "Bioprocess Biosyst Eng"
+      },
+      {
+        "key": "13675_CR25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pone.0184602",
+        "volume": "12",
+        "author": "L Jia",
+        "year": "2017",
+        "unstructured": "Jia L, Tu T, Huai Q, Sun J, Chen S, Li X, Shi Z, Ding J (2017) Enhancing monellin production by Pichia pastoris at low cell induction concentration via effectively regulating methanol metabolism patterns and energy utilization efficiency. PLoS ONE 12:e0184602. https://doi.org/10.1371/journal.pone.0184602",
+        "journal-title": "PLoS ONE"
+      },
+      {
+        "key": "13675_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "57",
+        "DOI": "10.1186/1475-2859-11-57",
+        "volume": "11",
+        "author": "J Jordà",
+        "year": "2012",
+        "unstructured": "Jordà J, Jouhten P, Cámara E, Maaheimo H, Albiol J, Ferrer P (2012) Metabolic flux profiling of recombinant protein secreting Pichia pastoris growing on glucose:methanol mixtures. Microb Cell Fact 11:57. https://doi.org/10.1186/1475-2859-11-57",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "13675_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "5867",
+        "DOI": "10.1002/jcp.29583",
+        "volume": "235",
+        "author": "M Karbalaei",
+        "year": "2020",
+        "unstructured": "Karbalaei M, Rezaee SA, Farsiani H (2020) Pichia pastoris: a highly successful expression system for optimal synthesis of heterologous proteins. J Cell Physiol 235:5867–5881. https://doi.org/10.1002/jcp.29583",
+        "journal-title": "J Cell Physiol"
+      },
+      {
+        "key": "13675_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "2905",
+        "DOI": "10.4028/www.scientific.net/AMR.236-238.2905",
+        "volume": "236",
+        "author": "B Liu",
+        "year": "2011",
+        "unstructured": "Liu B, Lei YT, Zhang J, Hu L, Yang SL (2011) Expression, purification and characterization of recombinant human gelatin in Pichia pastoris. Antimicrob Agents Chemother 236:2905–2912. https://doi.org/10.4028/www.scientific.net/AMR.236-238.2905",
+        "journal-title": "Antimicrob Agents Chemother"
+      },
+      {
+        "key": "13675_CR29",
+        "first-page": "1802",
+        "volume": "6",
+        "author": "XX Ma",
+        "year": "2014",
+        "unstructured": "Ma XX, Fan DD, Zhu CH, Shang ZF, Mi Y (2014) Optimization of fermentation medium for collagen production of recombinant Pichia pastoris during induction phase. J Chem Pharm Res 6:1802–1809",
+        "journal-title": "J Chem Pharm Res"
+      },
+      {
+        "key": "13675_CR30",
+        "doi-asserted-by": "publisher",
+        "first-page": "119",
+        "DOI": "10.1186/s40643-022-00606-3",
+        "volume": "9",
+        "author": "L Ma",
+        "year": "2022",
+        "unstructured": "Ma L, Liang X, Yu S, Zhou J (2022) Expression, characterization, and application potentiality evaluation of recombinant human-like collagen in Pichia pastoris. Bioresour Bioprocess 9:119. https://doi.org/10.1186/s40643-022-00606-3",
+        "journal-title": "Bioresour Bioprocess"
+      },
+      {
+        "key": "13675_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "1414",
+        "DOI": "10.1021/acsbiomaterials.1c00069",
+        "volume": "7",
+        "author": "K Merrett",
+        "year": "2021",
+        "unstructured": "Merrett K, Wan F, Lee C-J, Harden JL (2021) Enhanced collagen-like protein for facile biomaterial fabrication. ACS Biomater Sci Eng 7:1414–1427. https://doi.org/10.1021/acsbiomaterials.1c00069",
+        "journal-title": "ACS Biomater Sci Eng"
+      },
+      {
+        "key": "13675_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "49",
+        "DOI": "10.1186/s12934-017-0661-5",
+        "volume": "16",
+        "author": "JW Moser",
+        "year": "2017",
+        "unstructured": "Moser JW, Prielhofer R, Gerner SM, Graf AB, Wilson IBH, Mattanovich D, Dragosits M (2017) Implications of evolutionary engineering for growth and recombinant protein production in methanol-based growth media in the yeast Pichia pastoris. Microb Cell Fact 16:49. https://doi.org/10.1186/s12934-017-0661-5",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "13675_CR33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11274-025-04276-z",
+        "volume": "41",
+        "author": "S Moura Campos",
+        "year": "2025",
+        "unstructured": "Moura Campos S, dos Santos Costa G, Karp SG, Thomaz-Soccol V, Soccol CR (2025) Innovations and challenges in collagen and gelatin production through precision fermentation. World J Microbiol Biotechnol 41:63. https://doi.org/10.1007/s11274-025-04276-z",
+        "journal-title": "World J Microbiol Biotechnol"
+      },
+      {
+        "key": "13675_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "21824",
+        "DOI": "10.1074/jbc.272.35.21824",
+        "volume": "272",
+        "author": "J Myllyharju",
+        "year": "1997",
+        "unstructured": "Myllyharju J, Lamberg A, Notbohm H, Fietzek PP, Pihlajaniemi T, Kivirikko KI (1997) Expression of wild-type and modified proalpha chains of human type I procollagen in insect cells leads to the formation of stable alpha1(I)2alpha2(I) collagen heterotrimers and alpha1(I)3 homotrimers but not alpha2(I)3 homotrimers. J Biol Chem 272:21824–21830. https://doi.org/10.1074/jbc.272.35.21824",
+        "journal-title": "J Biol Chem"
+      },
+      {
+        "key": "13675_CR35",
+        "doi-asserted-by": "publisher",
+        "first-page": "353",
+        "DOI": "10.1042/bst0280353",
+        "volume": "28",
+        "author": "J Myllyharju",
+        "year": "2000",
+        "unstructured": "Myllyharju J, Nokelainen M, Vuorela A, Kivirikko KI (2000) Expression of recombinant human type I-III collagens in the yeast Pichia pastoris. Biochem Soc Trans 28:353–357. https://doi.org/10.1042/bst0280353",
+        "journal-title": "Biochem Soc Trans"
+      },
+      {
+        "key": "13675_CR36",
+        "unstructured": "Nokelainen M (2000) Recombinant human collagens: characterization of type II collagen expressed in insect cells and production of types I-III collagen in the yeast Pichia pastoris. Dissertation, University of Oulu"
+      },
+      {
+        "key": "13675_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "797",
+        "DOI": "10.1002/yea.730",
+        "volume": "18",
+        "author": "M Nokelainen",
+        "year": "2001",
+        "unstructured": "Nokelainen M, Tu H, Vuorela A, Notbohm H, Kivirikko KI, Myllyharju J (2001) High-level production of human type I collagen in the yeast Pichia pastoris. Yeast 18:797–806. https://doi.org/10.1002/yea.730",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "13675_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "2189",
+        "DOI": "10.1007/s00438-016-1251-7",
+        "volume": "291",
+        "author": "Q Qi",
+        "year": "2016",
+        "unstructured": "Qi Q, Yao L, Liang Z, Yan D, Li Z, Huang Y, Sun J (2016) Production of human type II collagen using an efficient baculovirus-silkworm multigene expression system. Mol Genet Genomics 291:2189–2198. https://doi.org/10.1007/s00438-016-1251-7",
+        "journal-title": "Mol Genet Genomics"
+      },
+      {
+        "key": "13675_CR39",
+        "doi-asserted-by": "publisher",
+        "first-page": "4445",
+        "DOI": "10.1007/s00253-013-5447-z",
+        "volume": "98",
+        "author": "C Rutschmann",
+        "year": "2014",
+        "unstructured": "Rutschmann C, Baumann S, Cabalzar J, Luther KB, Hennet T (2014) Recombinant expression of hydroxylated human collagen in Escherichia coli. Appl Microbiol Biotechnol 98:4445–4455. https://doi.org/10.1007/s00253-013-5447-z",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "13675_CR40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.202400393",
+        "volume": "19",
+        "author": "D Schlauch",
+        "year": "2024",
+        "unstructured": "Schlauch D, Ebbecke JP, Meyer J, Fleischhammer TM, Pirmahboub H, Kloke L, Kara S, Lavrentieva A, Pepelanova I (2024) Development of a human recombinant collagen for vat polymerization-based bioprinting. Biotechnol J 19:e202400393. https://doi.org/10.1002/biot.202400393",
+        "journal-title": "Biotechnol J"
+      },
+      {
+        "key": "13675_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "49",
+        "DOI": "10.4161/bioe.26002",
+        "volume": "5",
+        "author": "O Shoseyov",
+        "year": "2014",
+        "unstructured": "Shoseyov O, Posen Y, Grynspan F (2014) Human collagen produced in plants: more than just another molecule. Bioengineered 5:49–52. https://doi.org/10.4161/bioe.26002",
+        "journal-title": "Bioengineered"
+      },
+      {
+        "key": "13675_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "2640",
+        "DOI": "10.1021/bm900571b",
+        "volume": "10",
+        "author": "H Stein",
+        "year": "2009",
+        "unstructured": "Stein H, Wilensky M, Tsafrir Y, Rosenthal M, Amir R, Avraham T, Ofir K, Dgany O, Yayon A, Shoseyov O (2009) Production of bioactive, post-translationally modified, heterotrimeric, human recombinant type-I collagen in transgenic tobacco. Biomacromol 10:2640–2645. https://doi.org/10.1021/bm900571b",
+        "journal-title": "Biomacromol"
+      },
+      {
+        "key": "13675_CR43",
+        "doi-asserted-by": "publisher",
+        "first-page": "107",
+        "DOI": "10.1385/0-89603-421-6:107",
+        "volume": "103",
+        "author": "J Stratton",
+        "year": "1998",
+        "unstructured": "Stratton J, Chiruvolu V, Meagher M (1998) High cell-density fermentation. Methods Mol Biol 103:107–120. https://doi.org/10.1385/0-89603-421-6:107",
+        "journal-title": "Methods Mol Biol"
+      },
+      {
+        "key": "13675_CR44",
+        "doi-asserted-by": "publisher",
+        "first-page": "545",
+        "DOI": "10.1016/j.jbiosc.2016.03.022",
+        "volume": "122",
+        "author": "K Wakayama",
+        "year": "2016",
+        "unstructured": "Wakayama K, Yamaguchi S, Takeuchi A, Mizumura T, Ozawa S, Tomizuka N, Hayakawa T, Nakagawa T (2016) Regulation of intracellular formaldehyde toxicity during methanol metabolism of the methylotrophic yeast Pichia methanolica. J Biosci Bioeng 122:545–549. https://doi.org/10.1016/j.jbiosc.2016.03.022",
+        "journal-title": "J Biosci Bioeng"
+      },
+      {
+        "key": "13675_CR45",
+        "doi-asserted-by": "publisher",
+        "first-page": "338",
+        "DOI": "10.1016/j.biortech.2012.08.027",
+        "volume": "124",
+        "author": "H Wang",
+        "year": "2012",
+        "unstructured": "Wang H, Li J, Liu L, Li X, Jia D, Du G, Chen J, Song J (2012) Increased production of alkaline polygalacturonate lyase in the recombinant Pichia pastoris by controlling cell concentration during continuous culture. Bioresour Technol 124:338–346. https://doi.org/10.1016/j.biortech.2012.08.027",
+        "journal-title": "Bioresour Technol"
+      },
+      {
+        "key": "13675_CR46",
+        "doi-asserted-by": "publisher",
+        "first-page": "8845",
+        "DOI": "10.1039/D3GC02874G",
+        "volume": "25",
+        "author": "S Wang",
+        "year": "2023",
+        "unstructured": "Wang S, Wang Y, Yuan Q, Yang L, Zhao F, Lin Y, Han S (2023) Development of high methanol-tolerance Pichia pastoris based on iterative adaptive laboratory evolution. Green Chem 25:8845–8857. https://doi.org/10.1039/D3GC02874G",
+        "journal-title": "Green Chem"
+      },
+      {
+        "key": "13675_CR47",
+        "doi-asserted-by": "publisher",
+        "first-page": "149",
+        "DOI": "10.1016/j.jbiotec.2024.09.011",
+        "volume": "395",
+        "author": "C Wang",
+        "year": "2024",
+        "unstructured": "Wang C, Guo X, Fan M, Yue L, Wang H, Wang J, Zha Z, Yin H (2024) Production of recombinant human type I collagen homotrimers in CHO cells and their physicochemical and functional properties. J Biotechnol 395:149–160. https://doi.org/10.1016/j.jbiotec.2024.09.011",
+        "journal-title": "J Biotechnol"
+      },
+      {
+        "key": "13675_CR48",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Werten MWT, van den Bosch TJ, Wind RD, Mooibroek H, de Wolf FA (1999) High-yield secretion of recombinant gelatins by Pichia pastoris. Yeast 15:1087–1096. https://doi.org/10.1002/(SICI)1097-0061(199908)15:11%3c1087:AID-YEA436%3e3.0.CO;2-F",
+        "DOI": "10.1002/(SICI)1097-0061(199908)15:11%3c1087:AID-YEA436%3e3.0.CO;2-F"
+      },
+      {
+        "key": "13675_CR49",
+        "doi-asserted-by": "publisher",
+        "first-page": "447",
+        "DOI": "10.1093/protein/14.6.447",
+        "volume": "14",
+        "author": "MW Werten",
+        "year": "2001",
+        "unstructured": "Werten MW, Wisselink WH, van den Jansen- Bosch TJ, de Bruin EC, de Wolf FA (2001) Secreted production of a custom-designed, highly hydrophilic gelatin in Pichia pastoris. Protein Eng 14:447–454. https://doi.org/10.1093/protein/14.6.447",
+        "journal-title": "Protein Eng"
+      },
+      {
+        "key": "13675_CR50",
+        "doi-asserted-by": "publisher",
+        "first-page": "382",
+        "DOI": "10.1002/yea.3554",
+        "volume": "38",
+        "author": "KE Williams",
+        "year": "2021",
+        "unstructured": "Williams KE, Olsen DR (2021) Gelatin expression from an engineered Saccharomyces cerevisiae CUP1 promoter in Pichia pastoris. Yeast 38:382–387. https://doi.org/10.1002/yea.3554",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "13675_CR51",
+        "doi-asserted-by": "publisher",
+        "first-page": "117",
+        "DOI": "10.1186/s40643-022-00605-4",
+        "volume": "9",
+        "author": "Z-X Xiang",
+        "year": "2022",
+        "unstructured": "Xiang Z-X, Gong J-S, Shi J-H, Liu C-F, Li H, Su C, Jiang M, Xu Z-H, Shi J-S (2022) High-efficiency secretory expression and characterization of the recombinant type III human-like collagen in Pichia pastoris. Bioresour Bioprocess 9:117. https://doi.org/10.1186/s40643-022-00605-4",
+        "journal-title": "Bioresour Bioprocess"
+      },
+      {
+        "key": "13675_CR52",
+        "doi-asserted-by": "publisher",
+        "first-page": "926",
+        "DOI": "10.3390/bioengineering10080926",
+        "volume": "10",
+        "author": "W Xie",
+        "year": "2023",
+        "unstructured": "Xie W, Wu Q, Kuang Z, Cong J, Zhang Q, Huang Y, Su Z, Xiang Q (2023) Temperature-controlled expression of a recombinant human-like collagen I peptide in Escherichia coli. Bioengineering 10:926. https://doi.org/10.3390/bioengineering10080926",
+        "journal-title": "Bioengineering"
+      },
+      {
+        "key": "13675_CR53",
+        "doi-asserted-by": "publisher",
+        "first-page": "69",
+        "DOI": "10.1186/1472-6750-11-69",
+        "volume": "11",
+        "author": "X Xu",
+        "year": "2011",
+        "unstructured": "Xu X, Gan Q, Clough RC, Pappu KM, Howard JA, Baez JA, Wang K (2011) Hydroxylation of recombinant human collagen type I alpha 1 in transgenic maize co-expressed with a recombinant human prolyl 4-hydroxylase. BMC Biotechnol 11:69. https://doi.org/10.1186/1472-6750-11-69",
+        "journal-title": "BMC Biotechnol"
+      },
+      {
+        "key": "13675_CR54",
+        "doi-asserted-by": "publisher",
+        "first-page": "366",
+        "DOI": "10.1186/s12864-022-08592-8",
+        "volume": "23",
+        "author": "Y-F Yu",
+        "year": "2022",
+        "unstructured": "Yu Y-F, Yang J, Zhao F, Lin Y, Han S (2022) Comparative transcriptome and metabolome analyses reveal the methanol dissimilation pathway of Pichia pastoris. BMC Genomics 23:366. https://doi.org/10.1186/s12864-022-08592-8",
+        "journal-title": "BMC Genomics"
+      },
+      {
+        "key": "13675_CR55",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Zahrl RJ, Peña DA, Mattanovich D, Gasser B (2017) Systems biotechnology for protein production in Pichia pastoris. FEMS Yeast Res 17(7). https://doi.org/10.1093/femsyr/fox068",
+        "DOI": "10.1093/femsyr/fox068"
+      },
+      {
+        "key": "13675_CR56",
+        "doi-asserted-by": "publisher",
+        "first-page": "275",
+        "DOI": "10.1007/BF02942184",
+        "volume": "5",
+        "author": "W Zhang",
+        "year": "2000",
+        "unstructured": "Zhang W, Inan M, Meagher MM (2000) Fermentation strategies for recombinant protein expression in the methylotrophic yeast Pichia pastoris. Biotechnol Bioprocess Eng 5:275–287. https://doi.org/10.1007/BF02942184",
+        "journal-title": "Biotechnol Bioprocess Eng"
+      }
+    ],
+    "container-title": [
+      "Applied Microbiology and Biotechnology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.springer.com/article/10.1007/s00253-025-13675-z",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1007/s00253-025-13675-z.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1007/s00253-025-13675-z.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          5
+        ]
+      ],
+      "date-time": "2026-02-05T12:32:14Z",
+      "timestamp": 1770294734000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://link.springer.com/10.1007/s00253-025-13675-z"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          24
+        ]
+      ]
+    },
+    "references-count": 56,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "13675"
+    ],
+    "URL": "https://doi.org/10.1007/s00253-025-13675-z",
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.21203/rs.3.rs-6985224/v1",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "1432-0614"
+    ],
+    "issn-type": [
+      {
+        "value": "1432-0614",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          24
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "26 June 2025",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "7 December 2025",
+        "order": 2,
+        "name": "revised",
+        "label": "Revised",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "10 December 2025",
+        "order": 3,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "24 December 2025",
+        "order": 4,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Declarations"
+        }
+      },
+      {
+        "value": "Not applicable. No studies have been conducted on humans or animals.",
+        "order": 2,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Ethical approval"
+        }
+      },
+      {
+        "value": "The authors declare no competing interests.",
+        "order": 3,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "284"
+  }
+}

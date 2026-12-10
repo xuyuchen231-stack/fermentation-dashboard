@@ -1,0 +1,130 @@
+{
+  "doi": "10.5281/zenodo.17908125",
+  "api_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.17908125",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.5281/zenodo.17908125",
+    "prefix": "10.5281",
+    "suffix": "zenodo.17908125",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "danilodurs",
+        "nameType": "Personal",
+        "familyName": "danilodurs",
+        "nameIdentifiers": [],
+        "affiliation": []
+      },
+      {
+        "name": "Jean-Loup Faulon",
+        "nameType": "Personal",
+        "familyName": "Jean-Loup Faulon",
+        "affiliation": [
+          "INRAE"
+        ],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "title": "brsynth/dAMN-main-release: dAMN benchmarks v1.0 – dFBA and MLP baselines"
+      }
+    ],
+    "publisher": "Zenodo",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2026-11-02",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "COMP",
+      "bibtex": "misc",
+      "citeproc": "article",
+      "schemaOrg": "SoftwareSourceCode",
+      "resourceType": "",
+      "resourceTypeGeneral": "Software"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "https://github.com/brsynth/dAMN-main-release/tree/benchmarks-v1.0",
+        "resourceTypeGeneral": "Software",
+        "relatedIdentifierType": "URL"
+      },
+      {
+        "relationType": "HasVersion",
+        "relatedIdentifier": "10.5281/zenodo.17908126",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "HasVersion",
+        "relatedIdentifier": "10.5281/zenodo.23883733",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "HasVersion",
+        "relatedIdentifier": "10.5281/zenodo.23883554",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": "benchmarks-v1.0",
+    "rightsList": [
+      {
+        "rights": "MIT License",
+        "rightsUri": "https://opensource.org/licenses/MIT",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "mit",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Gene-knockout support, generic time-series format and benchmarks of dAMN against\ndynamic FBA and a pure MLP (folder benchmarks/): scripts, results and the\npublished-dAMN reference curves. Data, including the Millard acetate-overflow\ndataset, are in data/. See benchmarks/README.md for usage.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTI4MS9aRU5PRE8uMTc5MDgxMjU8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPmRhbmlsb2R1cnM8L2NyZWF0b3JOYW1lPgogICAgICA8ZmFtaWx5TmFtZT5kYW5pbG9kdXJzPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkplYW4tTG91cCBGYXVsb248L2NyZWF0b3JOYW1lPgogICAgICA8ZmFtaWx5TmFtZT5KZWFuLUxvdXAgRmF1bG9uPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+SU5SQUU8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5icnN5bnRoL2RBTU4tbWFpbi1yZWxlYXNlOiBkQU1OIGJlbmNobWFya3MgdjEuMCDigJMgZEZCQSBhbmQgTUxQIGJhc2VsaW5lczwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5aZW5vZG88L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjY8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlNvZnR3YXJlIi8+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAyNi0xMS0wMjwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJVUkwiIHJlbGF0aW9uVHlwZT0iSXNTdXBwbGVtZW50VG8iIHJlc291cmNlVHlwZUdlbmVyYWw9IlNvZnR3YXJlIj5odHRwczovL2dpdGh1Yi5jb20vYnJzeW50aC9kQU1OLW1haW4tcmVsZWFzZS90cmVlL2JlbmNobWFya3MtdjEuMDwvcmVsYXRlZElkZW50aWZpZXI+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSGFzVmVyc2lvbiI+MTAuNTI4MS96ZW5vZG8uMTc5MDgxMjY8L3JlbGF0ZWRJZGVudGlmaWVyPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9Ikhhc1ZlcnNpb24iPjEwLjUyODEvemVub2RvLjIzODgzNzMzPC9yZWxhdGVkSWRlbnRpZmllcj4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJIYXNWZXJzaW9uIj4xMC41MjgxL3plbm9kby4yMzg4MzU1NDwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHNpemVzLz4KICA8Zm9ybWF0cy8+CiAgPHZlcnNpb24+YmVuY2htYXJrcy12MS4wPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vb3BlbnNvdXJjZS5vcmcvbGljZW5zZXMvTUlUIiByaWdodHNJZGVudGlmaWVyPSJtaXQiIHJpZ2h0c0lkZW50aWZpZXJTY2hlbWU9IlNQRFgiIHNjaGVtZVVSST0iaHR0cHM6Ly9zcGR4Lm9yZy9saWNlbnNlcy8iPk1JVCBMaWNlbnNlPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+R2VuZS1rbm9ja291dCBzdXBwb3J0LCBnZW5lcmljIHRpbWUtc2VyaWVzIGZvcm1hdCBhbmQgYmVuY2htYXJrcyBvZiBkQU1OIGFnYWluc3QKZHluYW1pYyBGQkEgYW5kIGEgcHVyZSBNTFAgKGZvbGRlciBiZW5jaG1hcmtzLyk6IHNjcmlwdHMsIHJlc3VsdHMgYW5kIHRoZQpwdWJsaXNoZWQtZEFNTiByZWZlcmVuY2UgY3VydmVzLiBEYXRhLCBpbmNsdWRpbmcgdGhlIE1pbGxhcmQgYWNldGF0ZS1vdmVyZmxvdwpkYXRhc2V0LCBhcmUgaW4gZGF0YS8uIFNlZSBiZW5jaG1hcmtzL1JFQURNRS5tZCBmb3IgdXNhZ2UuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4K",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.17908125",
+    "contentUrl": null,
+    "metadataVersion": 2,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "api",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "viewsOverTime": [],
+    "downloadCount": 0,
+    "downloadsOverTime": [],
+    "referenceCount": 0,
+    "citationCount": 0,
+    "citationsOverTime": [
+      {
+        "year": "2025",
+        "total": 1
+      }
+    ],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 3,
+    "versionOfCount": 0,
+    "created": "2025-12-12T08:08:19.000Z",
+    "registered": "2025-12-12T08:08:20.000Z",
+    "published": "2026",
+    "updated": "2026-11-02T11:35:18.000Z"
+  }
+}

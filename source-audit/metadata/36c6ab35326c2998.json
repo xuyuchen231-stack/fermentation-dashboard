@@ -1,0 +1,93 @@
+{
+  "doi": "10.1371/journal.pone.0262450.s009",
+  "api_url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0262450.s009",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          19
+        ]
+      ],
+      "date-time": "2026-11-19T04:33:36Z",
+      "timestamp": 1795062816098,
+      "version": "4.10.2"
+    },
+    "reference-count": 0,
+    "publisher": "Public Library of Science (PLoS)",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "DOI": "10.1371/journal.pone.0262450.s009",
+    "type": "component",
+    "created": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          27
+        ]
+      ],
+      "date-time": "2022-01-27T13:38:57Z",
+      "timestamp": 1643290737000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [],
+    "prefix": "10.1371",
+    "member": "340",
+    "container-title": [],
+    "original-title": [],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          27
+        ]
+      ],
+      "date-time": "2022-01-27T13:39:08Z",
+      "timestamp": 1643290748000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://dx.plos.org/10.1371/journal.pone.0262450.s009"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          null
+        ]
+      ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.1371/journal.pone.0262450.s009",
+    "relation": {
+      "is-part-of": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450",
+          "asserted-by": "object"
+        }
+      ],
+      "is-component-of": [
+        {
+          "id-type": "doi",
+          "id": "10.1371/journal.pone.0262450",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "subject": []
+  }
+}

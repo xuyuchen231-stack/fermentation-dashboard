@@ -1,0 +1,418 @@
+{
+  "doi": "10.34810/data2945",
+  "api_url": "https://api.datacite.org/dois/10.34810%2Fdata2945",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.34810/data2945",
+    "prefix": "10.34810",
+    "suffix": "data2945",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "Covaleda Cortes, Giovanni",
+        "nameType": "Personal",
+        "givenName": "Giovanni",
+        "familyName": "Covaleda Cortes",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-7621-852X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Àvila-Cabré, Sílvia",
+        "nameType": "Personal",
+        "givenName": "Sílvia",
+        "familyName": "Àvila-Cabré",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-6179-4877",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Gasset, Arnau",
+        "nameType": "Personal",
+        "givenName": "Arnau",
+        "familyName": "Gasset",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-2583-6416",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Garcia-Ortega, Xavier",
+        "nameType": "Personal",
+        "givenName": "Xavier",
+        "familyName": "Garcia-Ortega",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-7833-3655",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "MONTESINOS SEGUÍ, JOSÉ LUIS",
+        "nameType": "Personal",
+        "givenName": "JOSÉ LUIS",
+        "familyName": "MONTESINOS SEGUÍ",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-9941-0832",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Ferrer, Pau",
+        "nameType": "Personal",
+        "givenName": "Pau",
+        "familyName": "Ferrer",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-5287-4127",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Valero, Francisco",
+        "nameType": "Personal",
+        "givenName": "Francisco",
+        "familyName": "Valero",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0003-0429-9620",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "titles": [
+      {
+        "title": "Replication Data for: Bioprocess intensification for 3-hydroxypropionic acid production from methanol using engineered Komagataella phaffii"
+      }
+    ],
+    "publisher": "CORA.Repositori de Dades de Recerca",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [
+      {
+        "subject": "Chemistry"
+      },
+      {
+        "subject": "Engineering"
+      },
+      {
+        "subject": "Komagataella phaffii"
+      },
+      {
+        "subject": "Bioprocess intensification"
+      },
+      {
+        "subject": "Fed-batch"
+      },
+      {
+        "subject": "Methanol"
+      },
+      {
+        "subject": "Formate"
+      },
+      {
+        "subject": "3- hydroxypropionic acid"
+      },
+      {
+        "subject": "One-carbon feedstock"
+      },
+      {
+        "subject": "Methanol",
+        "schemeUri": "http://id.loc.gov/authorities/subjects/sh85084383",
+        "subjectScheme": "LCSH"
+      },
+      {
+        "subject": "Bioreactors",
+        "schemeUri": "http://id.loc.gov/authorities/subjects/sh87005835",
+        "subjectScheme": "LCSH"
+      },
+      {
+        "subject": "Fermentation",
+        "schemeUri": "http://id.loc.gov/authorities/subjects/sh85047829",
+        "subjectScheme": "LCSH"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Universitat Autònoma Barcelona",
+        "nameType": "Personal",
+        "affiliation": [],
+        "contributorType": "Producer",
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Universitat Autònoma Barcelona",
+        "nameType": "Personal",
+        "affiliation": [],
+        "contributorType": "Distributor",
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Covaleda Cortés, Giovanni",
+        "nameType": "Personal",
+        "givenName": "Giovanni",
+        "familyName": "Covaleda Cortés",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "contributorType": "ContactPerson",
+        "nameIdentifiers": []
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026-01-24",
+        "dateType": "Submitted"
+      },
+      {
+        "date": "2026-02-10",
+        "dateType": "Available"
+      },
+      {
+        "date": "2026-02-10",
+        "dateType": "Updated"
+      },
+      {
+        "date": "2023-03-01/2025-10-31",
+        "dateType": "Collected"
+      },
+      {
+        "date": "2026",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Experimental data;Measurement and test data;Recorded data",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [],
+    "relatedItems": [],
+    "sizes": [
+      "2078",
+      "2270",
+      "2055",
+      "1933",
+      "2203",
+      "10430"
+    ],
+    "formats": [
+      "text/tab-separated-values",
+      "text/tab-separated-values",
+      "text/tab-separated-values",
+      "text/tab-separated-values",
+      "text/tab-separated-values",
+      "text/plain"
+    ],
+    "version": "1.0",
+    "rightsList": [
+      {
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      },
+      {
+        "rights": "Creative Commons Zero v1.0 Universal",
+        "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc0-1.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Raw and processed data obtained from the bioreactor-scale experiments. Including: Specifications volumes (bioreactor inlets and outlets); Raw_DCW (measurements for dry cell weight calculations); Raw_OD600 (measurement of optical density at 600 nm); Raw_NH4+ quantification (absorbance measurements at 595 nm for the quantification of ammonium ion in the bioreactor culture); IR_Raw_Data_HPLC (measurements with refractive index detector); IR-calibration plots; IR-peaks Integration; IR-HPLC results processing; Overview offline data (Summary of processed offline measurements: 3-HP and metanol concentration, DCW, optical density at 600 nm; ammonium quantification); overview online data (measurements of different process variables: air and pure oxygen flow rates, base addition, pH control, temperature control, methanol, exhaust gases, dissolved oxygen control); BlueSens_Off-Gas Analysis (measurements of exhaust gases concentrations).",
+        "descriptionType": "Abstract"
+      },
+      {
+        "description": "METHODOLOGICAL INFORMATION\n\nBiomass determination\nOD600 measurements were performed using a Lange DR 3900 spectrophotometer (Hach, Loveland, CO, USA). Additionally, biomass concentration was measured by determining the dry cell weight (DCW). 10 mL of distilled water with 9 g/L NaCl were used to wet the pre-weighted glass microfiber filters (APFF04700, Merck Millipore) before filtering 2 mL of culture for each triplicate. After that, the filters were washed using the same volume of the NaCl solution, dried for 24 h at 105ºC and subsequently weighed to calculate the DCW. Both biomass determinations were performed in triplicate. The relative standard deviation (RSD) was always below 5%.\n\nSubstrate and product quantification\nCulture samples (2 mL) were centrifuged for 5 min at 13,400 rpm using a MiniSpin centrifuge (Eppendorf, Germany). The supernatant was filtered through a 0.2 µm single‑use syringe filter (SLLGX13NK, Merck Millipore, CA, USA) and stored at −20 °C until HPLC analysis. Methanol, formate, and 3‑HP were quantified using a Dionex Ultimate 3000 HPLC system (Thermo Fisher Scientific). Separation was performed with an ICSep ICE‑COREGEL 87H3 ion‑exchange column (Transgenomic, Omaha, NE, USA) using 6 mM sulfuric acid as the mobile phase at 0.6 mL/min. Metabolites were detected via refractive index (RI), with an RSD below 2%.\n\nAmmonium determination\nAmmonium concentration was measured by spectrophotometry. Ammonium sulfate served as the standard, and absorbance was recorded at 595 nm using a microplate reader. All measurements were performed in triplicate, with an RSD below 10%.\nReference: JM. Robert, FS. Lattari, AC. Machado, AM. de Castro, RV. Almeida, FAG. Torres, F. Valero, DMG. Freire. Production of recombinant lipase B from Candida antarctica in Pichia pastoris under control of the promoter PGK using crude glycerol from biodiesel production as carbon source. Biochem. Eng. J. 118, pp.123-131 (2017). https://doi.org/10.1016/j.bej.2016.11.018.\n\nIntracellular NADP⁺ and NADPH quantification\nIntracellular NADP⁺ and NADPH levels were measured using the NADP⁺/NADPH Assay Kit (Abcam, ab65349) following the manufacturer’s instructions. Approximately 1 mL of culture was rapidly quenched by mixing with an equal volume of −20 °C methanol and centrifuged at 2,000 rpm for 5 min at −9 °C. The pellet was washed with ice‑cold PBS, diluted to an OD600 of 0.5–2.0, and centrifuged again. Cell pellets were resuspended in extraction buffer and lysed using a FastPrep‑24 homogenizer with glass beads. Lysates were clarified and deproteinized using 3‑kDa MWCO centrifugal filters, and the extracts were stored at −80 °C until analysis. Absorbance at 450 nm was recorded in a 96‑well plate, and data were processed according to the kit protocol. All measurements were performed in triplicate, with RSD &lt; 10%.\n\nMethanol on‑line analysis\nOn‑line methanol concentration was monitored using an immersion methanol sensor (Raven Biotech, Vancouver, BC, Canada), as previously described [21]. Briefly, the probe contains a semi‑permeable membrane that selectively allows volatile compounds to diffuse into a carrier airflow. This airflow continuously transports the volatiles—primarily methanol—to a Figaro TGS‑822 gas sensor (Figaro USA Inc., Glenview, USA) for real‑time detection.\n\nOnline CO2 measurement of the bioreactor exhaust gas\nCO2 concentration from the bioreactor exhaust gas was monitored on-line using a BlueInOne gas analyzer (BlueSens, Herten, Germany).\n\nCalculation of process parameters\nMean specific rates, yields, productivities, and their time‑dependent profiles were calculated following approaches adapted from the literature. In this study, time derivatives of the main state variables—biomass, substrates, products, and CO₂—were obtained using a moving linear regression (MLR) method, which estimates local slopes by incorporating adjacent time points to reduce noise and improve robustness. The mean biomass within each MLR interval was calculated as the logarithmic mean. Because biomass concentration (X) is measured in the total fermentation broth, whereas substrate (S), product (P), and by‑product (BP) concentrations are measured in the clarified supernatant after centrifugation, their actual concentrations in the bioreactor were corrected using: C=C′⋅(1−Xσ⋅ρ), where C and C′ represent the concentrations in the culture broth and supernatant, respectively; σ is the biomass dry‑matter fraction; and ρ is the biomass density. The values σ=0.304 g/g and ρ=1068 g/L were taken from the literature.\nReference: X. Ponte, JL. Montesinos-Seguí, F. Valero. Bioprocess efficiency in Rhizopus oryzae lipase production by Pichia pastoris under the control of PAOX1 is oxygen tensión dependent. Proc. Biochem. 51: 1954-1963 (2016). https://doi.org/10.1016/j.procbio.2016.08.030.",
+        "descriptionType": "Other"
+      },
+      {
+        "description": "MS Excel, null",
+        "descriptionType": "TechnicalInfo"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [
+      {
+        "funderName": "https://ror.org/003x0zc53",
+        "awardNumber": "PID2019-104666GB-I00"
+      },
+      {
+        "funderName": "https://ror.org/003x0zc53",
+        "awardNumber": "PID2022-136936OB-I00"
+      },
+      {
+        "schemeUri": "https://ror.org",
+        "funderName": "Government of Catalonia",
+        "awardNumber": "2021/SGR-00143",
+        "funderIdentifier": "https://ror.org/01bg62x04",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "schemeUri": "https://ror.org",
+        "funderName": "Government of Catalonia",
+        "awardNumber": "2022FI_B1_00173",
+        "funderIdentifier": "https://ror.org/01bg62x04",
+        "funderIdentifierType": "ROR"
+      }
+    ],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4zNDgxMC9EQVRBMjk0NTwvaWRlbnRpZmllcj4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+Q292YWxlZGEgQ29ydGVzLCBHaW92YW5uaTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+R2lvdmFubmk8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+Q292YWxlZGEgQ29ydGVzPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDItNzYyMS04NTJYPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA1Mmc4anE5NCIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgZGUgQmFyY2Vsb25hPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj7DgHZpbGEtQ2FicsOpLCBTw61sdmlhPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Tw61sdmlhPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPsOAdmlsYS1DYWJyw6k8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPmh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMS02MTc5LTQ4Nzc8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDUyZzhqcTk0IiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiPlVuaXZlcnNpdGF0IEF1dMOybm9tYSBkZSBCYXJjZWxvbmE8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkdhc3NldCwgQXJuYXU8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkFybmF1PC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkdhc3NldDwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAyLTI1ODMtNjQxNjwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNTJnOGpxOTQiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiI+VW5pdmVyc2l0YXQgQXV0w7Jub21hIGRlIEJhcmNlbG9uYTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+R2FyY2lhLU9ydGVnYSwgWGF2aWVyPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5YYXZpZXI8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+R2FyY2lhLU9ydGVnYTwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAxLTc4MzMtMzY1NTwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNTJnOGpxOTQiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiI+VW5pdmVyc2l0YXQgQXV0w7Jub21hIGRlIEJhcmNlbG9uYTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+TU9OVEVTSU5PUyBTRUdVw40sIEpPU8OJIExVSVM8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkpPU8OJIExVSVM8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TU9OVEVTSU5PUyBTRUdVw408L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPmh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMS05OTQxLTA4MzI8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDUyZzhqcTk0IiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiPlVuaXZlcnNpdGF0IEF1dMOybm9tYSBkZSBCYXJjZWxvbmE8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkZlcnJlciwgUGF1PC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5QYXU8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+RmVycmVyPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDItNTI4Ny00MTI3PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA1Mmc4anE5NCIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgZGUgQmFyY2Vsb25hPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5WYWxlcm8sIEZyYW5jaXNjbzwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+RnJhbmNpc2NvPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlZhbGVybzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAzLTA0MjktOTYyMDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNTJnOGpxOTQiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiI+VW5pdmVyc2l0YXQgQXV0w7Jub21hIGRlIEJhcmNlbG9uYTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPlJlcGxpY2F0aW9uIERhdGEgZm9yOiBCaW9wcm9jZXNzIGludGVuc2lmaWNhdGlvbiBmb3IgMy1oeWRyb3h5cHJvcGlvbmljIGFjaWQgcHJvZHVjdGlvbiBmcm9tIG1ldGhhbm9sIHVzaW5nIGVuZ2luZWVyZWQgS29tYWdhdGFlbGxhIHBoYWZmaWk8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+Q09SQS5SZXBvc2l0b3JpIGRlIERhZGVzIGRlIFJlY2VyY2E8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjY8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdD5DaGVtaXN0cnk8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5FbmdpbmVlcmluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0PktvbWFnYXRhZWxsYSBwaGFmZmlpPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+QmlvcHJvY2VzcyBpbnRlbnNpZmljYXRpb248L3N1YmplY3Q+CiAgICA8c3ViamVjdD5GZWQtYmF0Y2g8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5NZXRoYW5vbDwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkZvcm1hdGU8L3N1YmplY3Q+CiAgICA8c3ViamVjdD4zLSBoeWRyb3h5cHJvcGlvbmljIGFjaWQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5PbmUtY2FyYm9uIGZlZWRzdG9jazwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHNjaGVtZVVSST0iaHR0cDovL2lkLmxvYy5nb3YvYXV0aG9yaXRpZXMvc3ViamVjdHMvc2g4NTA4NDM4MyIgc3ViamVjdFNjaGVtZT0iTENTSCI+TWV0aGFub2w8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzY2hlbWVVUkk9Imh0dHA6Ly9pZC5sb2MuZ292L2F1dGhvcml0aWVzL3N1YmplY3RzL3NoODcwMDU4MzUiIHN1YmplY3RTY2hlbWU9IkxDU0giPkJpb3JlYWN0b3JzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc2NoZW1lVVJJPSJodHRwOi8vaWQubG9jLmdvdi9hdXRob3JpdGllcy9zdWJqZWN0cy9zaDg1MDQ3ODI5IiBzdWJqZWN0U2NoZW1lPSJMQ1NIIj5GZXJtZW50YXRpb248L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8Y29udHJpYnV0b3JzPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iUHJvZHVjZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+VW5pdmVyc2l0YXQgQXV0w7Jub21hIEJhcmNlbG9uYTwvY29udHJpYnV0b3JOYW1lPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IkRpc3RyaWJ1dG9yIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlVuaXZlcnNpdGF0IEF1dMOybm9tYSBCYXJjZWxvbmE8L2NvbnRyaWJ1dG9yTmFtZT4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJDb250YWN0UGVyc29uIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkNvdmFsZWRhIENvcnTDqXMsIEdpb3Zhbm5pPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+R2lvdmFubmk8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+Q292YWxlZGEgQ29ydMOpczwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uPlVuaXZlcnNpdGF0IEF1dMOybm9tYSBkZSBCYXJjZWxvbmE8L2FmZmlsaWF0aW9uPgogICAgPC9jb250cmlidXRvcj4KICA8L2NvbnRyaWJ1dG9ycz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIj4yMDI2LTAxLTI0PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSI+MjAyNi0wMi0xMDwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIj4yMDI2LTAyLTEwPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkNvbGxlY3RlZCI+MjAyMy0wMy0wMS8yMDI1LTEwLTMxPC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ij5FeHBlcmltZW50YWwgZGF0YTtNZWFzdXJlbWVudCBhbmQgdGVzdCBkYXRhO1JlY29yZGVkIGRhdGE8L3Jlc291cmNlVHlwZT4KICA8c2l6ZXM+CiAgICA8c2l6ZT4yMDc4PC9zaXplPgogICAgPHNpemU+MjI3MDwvc2l6ZT4KICAgIDxzaXplPjIwNTU8L3NpemU+CiAgICA8c2l6ZT4xOTMzPC9zaXplPgogICAgPHNpemU+MjIwMzwvc2l6ZT4KICAgIDxzaXplPjEwNDMwPC9zaXplPgogIDwvc2l6ZXM+CiAgPGZvcm1hdHM+CiAgICA8Zm9ybWF0PnRleHQvdGFiLXNlcGFyYXRlZC12YWx1ZXM8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+dGV4dC90YWItc2VwYXJhdGVkLXZhbHVlczwvZm9ybWF0PgogICAgPGZvcm1hdD50ZXh0L3RhYi1zZXBhcmF0ZWQtdmFsdWVzPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQvdGFiLXNlcGFyYXRlZC12YWx1ZXM8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+dGV4dC90YWItc2VwYXJhdGVkLXZhbHVlczwvZm9ybWF0PgogICAgPGZvcm1hdD50ZXh0L3BsYWluPC9mb3JtYXQ+CiAgPC9mb3JtYXRzPgogIDx2ZXJzaW9uPjEuMDwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJpbmZvOmV1LXJlcG8vc2VtYW50aWNzL29wZW5BY2Nlc3MiLz4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwOi8vY3JlYXRpdmVjb21tb25zLm9yZy9wdWJsaWNkb21haW4vemVyby8xLjAiPkNDMCAxLjA8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5SYXcgYW5kIHByb2Nlc3NlZCBkYXRhIG9idGFpbmVkIGZyb20gdGhlIGJpb3JlYWN0b3Itc2NhbGUgZXhwZXJpbWVudHMuIEluY2x1ZGluZzogU3BlY2lmaWNhdGlvbnMgdm9sdW1lcyAoYmlvcmVhY3RvciBpbmxldHMgYW5kIG91dGxldHMpOyBSYXdfRENXIChtZWFzdXJlbWVudHMgZm9yIGRyeSBjZWxsIHdlaWdodCBjYWxjdWxhdGlvbnMpOyBSYXdfT0Q2MDAgKG1lYXN1cmVtZW50IG9mIG9wdGljYWwgZGVuc2l0eSBhdCA2MDAgbm0pOyBSYXdfTkg0KyBxdWFudGlmaWNhdGlvbiAoYWJzb3JiYW5jZSBtZWFzdXJlbWVudHMgYXQgNTk1IG5tIGZvciB0aGUgcXVhbnRpZmljYXRpb24gb2YgYW1tb25pdW0gaW9uIGluIHRoZSBiaW9yZWFjdG9yIGN1bHR1cmUpOyBJUl9SYXdfRGF0YV9IUExDIChtZWFzdXJlbWVudHMgd2l0aCByZWZyYWN0aXZlIGluZGV4IGRldGVjdG9yKTsgSVItY2FsaWJyYXRpb24gcGxvdHM7IElSLXBlYWtzIEludGVncmF0aW9uOyBJUi1IUExDIHJlc3VsdHMgcHJvY2Vzc2luZzsgT3ZlcnZpZXcgb2ZmbGluZSBkYXRhIChTdW1tYXJ5IG9mIHByb2Nlc3NlZCBvZmZsaW5lIG1lYXN1cmVtZW50czogMy1IUCBhbmQgbWV0YW5vbCBjb25jZW50cmF0aW9uLCBEQ1csIG9wdGljYWwgZGVuc2l0eSBhdCA2MDAgbm07IGFtbW9uaXVtIHF1YW50aWZpY2F0aW9uKTsgb3ZlcnZpZXcgb25saW5lIGRhdGEgKG1lYXN1cmVtZW50cyBvZiBkaWZmZXJlbnQgcHJvY2VzcyB2YXJpYWJsZXM6IGFpciBhbmQgcHVyZSBveHlnZW4gZmxvdyByYXRlcywgYmFzZSBhZGRpdGlvbiwgcEggY29udHJvbCwgdGVtcGVyYXR1cmUgY29udHJvbCwgbWV0aGFub2wsIGV4aGF1c3QgZ2FzZXMsIGRpc3NvbHZlZCBveHlnZW4gY29udHJvbCk7IEJsdWVTZW5zX09mZi1HYXMgQW5hbHlzaXMgKG1lYXN1cmVtZW50cyBvZiBleGhhdXN0IGdhc2VzIGNvbmNlbnRyYXRpb25zKS48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPk1FVEhPRE9MT0dJQ0FMIElORk9STUFUSU9OCgpCaW9tYXNzIGRldGVybWluYXRpb24KT0Q2MDAgbWVhc3VyZW1lbnRzIHdlcmUgcGVyZm9ybWVkIHVzaW5nIGEgTGFuZ2UgRFIgMzkwMCBzcGVjdHJvcGhvdG9tZXRlciAoSGFjaCwgTG92ZWxhbmQsIENPLCBVU0EpLiBBZGRpdGlvbmFsbHksIGJpb21hc3MgY29uY2VudHJhdGlvbiB3YXMgbWVhc3VyZWQgYnkgZGV0ZXJtaW5pbmcgdGhlIGRyeSBjZWxsIHdlaWdodCAoRENXKS4gMTAgbUwgb2YgZGlzdGlsbGVkIHdhdGVyIHdpdGggOSBnL0wgTmFDbCB3ZXJlIHVzZWQgdG8gd2V0IHRoZSBwcmUtd2VpZ2h0ZWQgZ2xhc3MgbWljcm9maWJlciBmaWx0ZXJzIChBUEZGMDQ3MDAsIE1lcmNrIE1pbGxpcG9yZSkgYmVmb3JlIGZpbHRlcmluZyAyIG1MIG9mIGN1bHR1cmUgZm9yIGVhY2ggdHJpcGxpY2F0ZS4gQWZ0ZXIgdGhhdCwgdGhlIGZpbHRlcnMgd2VyZSB3YXNoZWQgdXNpbmcgdGhlIHNhbWUgdm9sdW1lIG9mIHRoZSBOYUNsIHNvbHV0aW9uLCBkcmllZCBmb3IgMjQgaCBhdCAxMDXCukMgYW5kIHN1YnNlcXVlbnRseSB3ZWlnaGVkIHRvIGNhbGN1bGF0ZSB0aGUgRENXLiBCb3RoIGJpb21hc3MgZGV0ZXJtaW5hdGlvbnMgd2VyZSBwZXJmb3JtZWQgaW4gdHJpcGxpY2F0ZS4gVGhlIHJlbGF0aXZlIHN0YW5kYXJkIGRldmlhdGlvbiAoUlNEKSB3YXMgYWx3YXlzIGJlbG93IDUlLgoKU3Vic3RyYXRlIGFuZCBwcm9kdWN0IHF1YW50aWZpY2F0aW9uCkN1bHR1cmUgc2FtcGxlcyAoMiBtTCkgd2VyZSBjZW50cmlmdWdlZCBmb3IgNSBtaW4gYXQgMTMsNDAwIHJwbSB1c2luZyBhIE1pbmlTcGluIGNlbnRyaWZ1Z2UgKEVwcGVuZG9yZiwgR2VybWFueSkuIFRoZSBzdXBlcm5hdGFudCB3YXMgZmlsdGVyZWQgdGhyb3VnaCBhIDAuMiDCtW0gc2luZ2xl4oCRdXNlIHN5cmluZ2UgZmlsdGVyIChTTExHWDEzTkssIE1lcmNrIE1pbGxpcG9yZSwgQ0EsIFVTQSkgYW5kIHN0b3JlZCBhdCDiiJIyMOKAr8KwQyB1bnRpbCBIUExDIGFuYWx5c2lzLiBNZXRoYW5vbCwgZm9ybWF0ZSwgYW5kIDPigJFIUCB3ZXJlIHF1YW50aWZpZWQgdXNpbmcgYSBEaW9uZXggVWx0aW1hdGUgMzAwMCBIUExDIHN5c3RlbSAoVGhlcm1vIEZpc2hlciBTY2llbnRpZmljKS4gU2VwYXJhdGlvbiB3YXMgcGVyZm9ybWVkIHdpdGggYW4gSUNTZXAgSUNF4oCRQ09SRUdFTCA4N0gzIGlvbuKAkWV4Y2hhbmdlIGNvbHVtbiAoVHJhbnNnZW5vbWljLCBPbWFoYSwgTkUsIFVTQSkgdXNpbmcgNiBtTSBzdWxmdXJpYyBhY2lkIGFzIHRoZSBtb2JpbGUgcGhhc2UgYXQgMC42IG1ML21pbi4gTWV0YWJvbGl0ZXMgd2VyZSBkZXRlY3RlZCB2aWEgcmVmcmFjdGl2ZSBpbmRleCAoUkkpLCB3aXRoIGFuIFJTRCBiZWxvdyAyJS4KCkFtbW9uaXVtIGRldGVybWluYXRpb24KQW1tb25pdW0gY29uY2VudHJhdGlvbiB3YXMgbWVhc3VyZWQgYnkgc3BlY3Ryb3Bob3RvbWV0cnkuIEFtbW9uaXVtIHN1bGZhdGUgc2VydmVkIGFzIHRoZSBzdGFuZGFyZCwgYW5kIGFic29yYmFuY2Ugd2FzIHJlY29yZGVkIGF0IDU5NSBubSB1c2luZyBhIG1pY3JvcGxhdGUgcmVhZGVyLiBBbGwgbWVhc3VyZW1lbnRzIHdlcmUgcGVyZm9ybWVkIGluIHRyaXBsaWNhdGUsIHdpdGggYW4gUlNEIGJlbG93IDEwJS4KUmVmZXJlbmNlOiBKTS4gUm9iZXJ0LCBGUy4gTGF0dGFyaSwgQUMuIE1hY2hhZG8sIEFNLiBkZSBDYXN0cm8sIFJWLiBBbG1laWRhLCBGQUcuIFRvcnJlcywgRi4gVmFsZXJvLCBETUcuIEZyZWlyZS4gUHJvZHVjdGlvbiBvZiByZWNvbWJpbmFudCBsaXBhc2UgQiBmcm9tIENhbmRpZGEgYW50YXJjdGljYSBpbiBQaWNoaWEgcGFzdG9yaXMgdW5kZXIgY29udHJvbCBvZiB0aGUgcHJvbW90ZXIgUEdLIHVzaW5nIGNydWRlIGdseWNlcm9sIGZyb20gYmlvZGllc2VsIHByb2R1Y3Rpb24gYXMgY2FyYm9uIHNvdXJjZS4gQmlvY2hlbS4gRW5nLiBKLiAxMTgsIHBwLjEyMy0xMzEgKDIwMTcpLiBodHRwczovL2RvaS5vcmcvMTAuMTAxNi9qLmJlai4yMDE2LjExLjAxOC4KCkludHJhY2VsbHVsYXIgTkFEUOKBuiBhbmQgTkFEUEggcXVhbnRpZmljYXRpb24KSW50cmFjZWxsdWxhciBOQURQ4oG6IGFuZCBOQURQSCBsZXZlbHMgd2VyZSBtZWFzdXJlZCB1c2luZyB0aGUgTkFEUOKBui9OQURQSCBBc3NheSBLaXQgKEFiY2FtLCBhYjY1MzQ5KSBmb2xsb3dpbmcgdGhlIG1hbnVmYWN0dXJlcuKAmXMgaW5zdHJ1Y3Rpb25zLiBBcHByb3hpbWF0ZWx5IDEgbUwgb2YgY3VsdHVyZSB3YXMgcmFwaWRseSBxdWVuY2hlZCBieSBtaXhpbmcgd2l0aCBhbiBlcXVhbCB2b2x1bWUgb2Yg4oiSMjDigK/CsEMgbWV0aGFub2wgYW5kIGNlbnRyaWZ1Z2VkIGF0IDIsMDAwIHJwbSBmb3IgNSBtaW4gYXQg4oiSOeKAr8KwQy4gVGhlIHBlbGxldCB3YXMgd2FzaGVkIHdpdGggaWNl4oCRY29sZCBQQlMsIGRpbHV0ZWQgdG8gYW4gT0Q2MDAgb2YgMC414oCTMi4wLCBhbmQgY2VudHJpZnVnZWQgYWdhaW4uIENlbGwgcGVsbGV0cyB3ZXJlIHJlc3VzcGVuZGVkIGluIGV4dHJhY3Rpb24gYnVmZmVyIGFuZCBseXNlZCB1c2luZyBhIEZhc3RQcmVw4oCRMjQgaG9tb2dlbml6ZXIgd2l0aCBnbGFzcyBiZWFkcy4gTHlzYXRlcyB3ZXJlIGNsYXJpZmllZCBhbmQgZGVwcm90ZWluaXplZCB1c2luZyAz4oCRa0RhIE1XQ08gY2VudHJpZnVnYWwgZmlsdGVycywgYW5kIHRoZSBleHRyYWN0cyB3ZXJlIHN0b3JlZCBhdCDiiJI4MOKAr8KwQyB1bnRpbCBhbmFseXNpcy4gQWJzb3JiYW5jZSBhdCA0NTAgbm0gd2FzIHJlY29yZGVkIGluIGEgOTbigJF3ZWxsIHBsYXRlLCBhbmQgZGF0YSB3ZXJlIHByb2Nlc3NlZCBhY2NvcmRpbmcgdG8gdGhlIGtpdCBwcm90b2NvbC4gQWxsIG1lYXN1cmVtZW50cyB3ZXJlIHBlcmZvcm1lZCBpbiB0cmlwbGljYXRlLCB3aXRoIFJTRCAmbHQ7IDEwJS4KCk1ldGhhbm9sIG9u4oCRbGluZSBhbmFseXNpcwpPbuKAkWxpbmUgbWV0aGFub2wgY29uY2VudHJhdGlvbiB3YXMgbW9uaXRvcmVkIHVzaW5nIGFuIGltbWVyc2lvbiBtZXRoYW5vbCBzZW5zb3IgKFJhdmVuIEJpb3RlY2gsIFZhbmNvdXZlciwgQkMsIENhbmFkYSksIGFzIHByZXZpb3VzbHkgZGVzY3JpYmVkIFsyMV0uIEJyaWVmbHksIHRoZSBwcm9iZSBjb250YWlucyBhIHNlbWnigJFwZXJtZWFibGUgbWVtYnJhbmUgdGhhdCBzZWxlY3RpdmVseSBhbGxvd3Mgdm9sYXRpbGUgY29tcG91bmRzIHRvIGRpZmZ1c2UgaW50byBhIGNhcnJpZXIgYWlyZmxvdy4gVGhpcyBhaXJmbG93IGNvbnRpbnVvdXNseSB0cmFuc3BvcnRzIHRoZSB2b2xhdGlsZXPigJRwcmltYXJpbHkgbWV0aGFub2zigJR0byBhIEZpZ2FybyBUR1PigJE4MjIgZ2FzIHNlbnNvciAoRmlnYXJvIFVTQSBJbmMuLCBHbGVudmlldywgVVNBKSBmb3IgcmVhbOKAkXRpbWUgZGV0ZWN0aW9uLgoKT25saW5lIENPMiBtZWFzdXJlbWVudCBvZiB0aGUgYmlvcmVhY3RvciBleGhhdXN0IGdhcwpDTzIgY29uY2VudHJhdGlvbiBmcm9tIHRoZSBiaW9yZWFjdG9yIGV4aGF1c3QgZ2FzIHdhcyBtb25pdG9yZWQgb24tbGluZSB1c2luZyBhIEJsdWVJbk9uZSBnYXMgYW5hbHl6ZXIgKEJsdWVTZW5zLCBIZXJ0ZW4sIEdlcm1hbnkpLgoKQ2FsY3VsYXRpb24gb2YgcHJvY2VzcyBwYXJhbWV0ZXJzCk1lYW4gc3BlY2lmaWMgcmF0ZXMsIHlpZWxkcywgcHJvZHVjdGl2aXRpZXMsIGFuZCB0aGVpciB0aW1l4oCRZGVwZW5kZW50IHByb2ZpbGVzIHdlcmUgY2FsY3VsYXRlZCBmb2xsb3dpbmcgYXBwcm9hY2hlcyBhZGFwdGVkIGZyb20gdGhlIGxpdGVyYXR1cmUuIEluIHRoaXMgc3R1ZHksIHRpbWUgZGVyaXZhdGl2ZXMgb2YgdGhlIG1haW4gc3RhdGUgdmFyaWFibGVz4oCUYmlvbWFzcywgc3Vic3RyYXRlcywgcHJvZHVjdHMsIGFuZCBDT+KCguKAlHdlcmUgb2J0YWluZWQgdXNpbmcgYSBtb3ZpbmcgbGluZWFyIHJlZ3Jlc3Npb24gKE1MUikgbWV0aG9kLCB3aGljaCBlc3RpbWF0ZXMgbG9jYWwgc2xvcGVzIGJ5IGluY29ycG9yYXRpbmcgYWRqYWNlbnQgdGltZSBwb2ludHMgdG8gcmVkdWNlIG5vaXNlIGFuZCBpbXByb3ZlIHJvYnVzdG5lc3MuIFRoZSBtZWFuIGJpb21hc3Mgd2l0aGluIGVhY2ggTUxSIGludGVydmFsIHdhcyBjYWxjdWxhdGVkIGFzIHRoZSBsb2dhcml0aG1pYyBtZWFuLiBCZWNhdXNlIGJpb21hc3MgY29uY2VudHJhdGlvbiAoWCkgaXMgbWVhc3VyZWQgaW4gdGhlIHRvdGFsIGZlcm1lbnRhdGlvbiBicm90aCwgd2hlcmVhcyBzdWJzdHJhdGUgKFMpLCBwcm9kdWN0IChQKSwgYW5kIGJ54oCRcHJvZHVjdCAoQlApIGNvbmNlbnRyYXRpb25zIGFyZSBtZWFzdXJlZCBpbiB0aGUgY2xhcmlmaWVkIHN1cGVybmF0YW50IGFmdGVyIGNlbnRyaWZ1Z2F0aW9uLCB0aGVpciBhY3R1YWwgY29uY2VudHJhdGlvbnMgaW4gdGhlIGJpb3JlYWN0b3Igd2VyZSBjb3JyZWN0ZWQgdXNpbmc6IEM9Q+KAsuKLhSgx4oiSWM+D4ouFz4EpLCB3aGVyZSBDIGFuZCBD4oCyIHJlcHJlc2VudCB0aGUgY29uY2VudHJhdGlvbnMgaW4gdGhlIGN1bHR1cmUgYnJvdGggYW5kIHN1cGVybmF0YW50LCByZXNwZWN0aXZlbHk7IM+DIGlzIHRoZSBiaW9tYXNzIGRyeeKAkW1hdHRlciBmcmFjdGlvbjsgYW5kIM+BIGlzIHRoZSBiaW9tYXNzIGRlbnNpdHkuIFRoZSB2YWx1ZXMgz4M9MC4zMDTCoGcvZyBhbmQgz4E9MTA2OMKgZy9MIHdlcmUgdGFrZW4gZnJvbSB0aGUgbGl0ZXJhdHVyZS4KUmVmZXJlbmNlOiBYLiBQb250ZSwgSkwuIE1vbnRlc2lub3MtU2VndcOtLCBGLiBWYWxlcm8uIEJpb3Byb2Nlc3MgZWZmaWNpZW5jeSBpbiBSaGl6b3B1cyBvcnl6YWUgbGlwYXNlIHByb2R1Y3Rpb24gYnkgUGljaGlhIHBhc3RvcmlzIHVuZGVyIHRoZSBjb250cm9sIG9mIFBBT1gxIGlzIG94eWdlbiB0ZW5zacOzbiBkZXBlbmRlbnQuIFByb2MuIEJpb2NoZW0uIDUxOiAxOTU0LTE5NjMgKDIwMTYpLiBodHRwczovL2RvaS5vcmcvMTAuMTAxNi9qLnByb2NiaW8uMjAxNi4wOC4wMzAuPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IlRlY2huaWNhbEluZm8iPk1TIEV4Y2VsLCBudWxsPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8Z2VvTG9jYXRpb25zPgogICAgPGdlb0xvY2F0aW9uLz4KICA8L2dlb0xvY2F0aW9ucz4KICA8ZnVuZGluZ1JlZmVyZW5jZXM+CiAgICA8ZnVuZGluZ1JlZmVyZW5jZT4KICAgICAgPGZ1bmRlck5hbWU+aHR0cHM6Ly9yb3Iub3JnLzAwM3gwemM1MzwvZnVuZGVyTmFtZT4KICAgICAgPGF3YXJkTnVtYmVyPlBJRDIwMTktMTA0NjY2R0ItSTAwPC9hd2FyZE51bWJlcj4KICAgIDwvZnVuZGluZ1JlZmVyZW5jZT4KICAgIDxmdW5kaW5nUmVmZXJlbmNlPgogICAgICA8ZnVuZGVyTmFtZT5odHRwczovL3Jvci5vcmcvMDAzeDB6YzUzPC9mdW5kZXJOYW1lPgogICAgICA8YXdhcmROdW1iZXI+UElEMjAyMi0xMzY5MzZPQi1JMDA8L2F3YXJkTnVtYmVyPgogICAgPC9mdW5kaW5nUmVmZXJlbmNlPgogICAgPGZ1bmRpbmdSZWZlcmVuY2U+CiAgICAgIDxmdW5kZXJOYW1lPkdvdmVybm1lbnQgb2YgQ2F0YWxvbmlhPC9mdW5kZXJOYW1lPgogICAgICA8ZnVuZGVySWRlbnRpZmllciBmdW5kZXJJZGVudGlmaWVyVHlwZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+aHR0cHM6Ly9yb3Iub3JnLzAxYmc2MngwNDwvZnVuZGVySWRlbnRpZmllcj4KICAgICAgPGF3YXJkTnVtYmVyPjIwMjEvU0dSLTAwMTQzPC9hd2FyZE51bWJlcj4KICAgIDwvZnVuZGluZ1JlZmVyZW5jZT4KICAgIDxmdW5kaW5nUmVmZXJlbmNlPgogICAgICA8ZnVuZGVyTmFtZT5Hb3Zlcm5tZW50IG9mIENhdGFsb25pYTwvZnVuZGVyTmFtZT4KICAgICAgPGZ1bmRlcklkZW50aWZpZXIgZnVuZGVySWRlbnRpZmllclR5cGU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPmh0dHBzOi8vcm9yLm9yZy8wMWJnNjJ4MDQ8L2Z1bmRlcklkZW50aWZpZXI+CiAgICAgIDxhd2FyZE51bWJlcj4yMDIyRklfQjFfMDAxNzM8L2F3YXJkTnVtYmVyPgogICAgPC9mdW5kaW5nUmVmZXJlbmNlPgogIDwvZnVuZGluZ1JlZmVyZW5jZXM+CjwvcmVzb3VyY2U+",
+    "url": "https://dataverse.csuc.cat/citation?persistentId=doi:10.34810/data2945",
+    "contentUrl": null,
+    "metadataVersion": 1,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 527,
+    "viewsOverTime": [
+      {
+        "yearMonth": "2026-02",
+        "total": 35
+      },
+      {
+        "yearMonth": "2026-03",
+        "total": 21
+      },
+      {
+        "yearMonth": "2026-04",
+        "total": 29
+      },
+      {
+        "yearMonth": "2026-05",
+        "total": 65
+      },
+      {
+        "yearMonth": "2026-06",
+        "total": 76
+      },
+      {
+        "yearMonth": "2026-07",
+        "total": 69
+      },
+      {
+        "yearMonth": "2026-08",
+        "total": 52
+      },
+      {
+        "yearMonth": "2026-09",
+        "total": 51
+      },
+      {
+        "yearMonth": "2026-10",
+        "total": 30
+      },
+      {
+        "yearMonth": "2026-11",
+        "total": 79
+      },
+      {
+        "yearMonth": "2026-12",
+        "total": 20
+      }
+    ],
+    "downloadCount": 59,
+    "downloadsOverTime": [
+      {
+        "yearMonth": "2026-02",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-04",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-05",
+        "total": 2
+      },
+      {
+        "yearMonth": "2026-06",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-07",
+        "total": 2
+      },
+      {
+        "yearMonth": "2026-08",
+        "total": 2
+      },
+      {
+        "yearMonth": "2026-09",
+        "total": 3
+      },
+      {
+        "yearMonth": "2026-10",
+        "total": 11
+      },
+      {
+        "yearMonth": "2026-11",
+        "total": 29
+      },
+      {
+        "yearMonth": "2026-12",
+        "total": 7
+      }
+    ],
+    "referenceCount": 0,
+    "citationCount": 0,
+    "citationsOverTime": [],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2026-01-24T13:59:30.000Z",
+    "registered": "2026-02-10T12:40:44.000Z",
+    "published": "2026",
+    "updated": "2026-02-10T12:40:44.000Z"
+  }
+}

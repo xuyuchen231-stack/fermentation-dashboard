@@ -1,0 +1,247 @@
+{
+  "doi": "10.6084/m9.figshare.c.3699916_D4.v1",
+  "api_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.c.3699916_D4.v1",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.6084/m9.figshare.c.3699916_d4.v1",
+    "prefix": "10.6084",
+    "suffix": "m9.figshare.c.3699916_d4.v1",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "Saitua, Francisco",
+        "nameType": "Personal",
+        "givenName": "Francisco",
+        "familyName": "Saitua",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Torres, Paulina",
+        "nameType": "Personal",
+        "givenName": "Paulina",
+        "familyName": "Torres",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Pérez-Correa, José",
+        "nameType": "Personal",
+        "givenName": "José",
+        "familyName": "Pérez-Correa",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Agosin, Eduardo",
+        "nameType": "Personal",
+        "givenName": "Eduardo",
+        "familyName": "Agosin",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "title": "Additional file 6: of Dynamic genome-scale metabolic modeling of the yeast Pichia pastoris"
+      }
+    ],
+    "publisher": "Figshare",
+    "container": {},
+    "publicationYear": 2017,
+    "subjects": [
+      {
+        "subject": "Biochemistry"
+      },
+      {
+        "subject": "Cell Biology"
+      },
+      {
+        "subject": "Genetics"
+      },
+      {
+        "subject": "FOS: Biological sciences",
+        "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "FOS: Biological sciences",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "Molecular Biology"
+      },
+      {
+        "subject": "Pharmacology"
+      },
+      {
+        "subject": "Biotechnology"
+      },
+      {
+        "subject": "69999 Biological Sciences not elsewhere classified",
+        "subjectScheme": "FOR"
+      },
+      {
+        "subject": "80699 Information Systems not elsewhere classified",
+        "subjectScheme": "FOR"
+      },
+      {
+        "subject": "FOS: Computer and information sciences",
+        "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "FOS: Computer and information sciences",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "19999 Mathematical Sciences not elsewhere classified",
+        "subjectScheme": "FOR"
+      },
+      {
+        "subject": "FOS: Mathematics",
+        "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "FOS: Mathematics",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "Developmental Biology"
+      },
+      {
+        "subject": "Marine Biology"
+      },
+      {
+        "subject": "Inorganic Chemistry"
+      },
+      {
+        "subject": "FOS: Chemical sciences",
+        "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "FOS: Chemical sciences",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "Science Policy"
+      },
+      {
+        "subject": "110309 Infectious Diseases",
+        "subjectScheme": "FOR"
+      },
+      {
+        "subject": "FOS: Health sciences",
+        "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "FOS: Health sciences",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2017-02-22",
+        "dateType": "Created"
+      },
+      {
+        "date": "2017-03-10",
+        "dateType": "Updated"
+      },
+      {
+        "date": "2017",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "10.1186/s12918-017-0408-2",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsIdenticalTo",
+        "relatedIdentifier": "10.6084/m9.figshare.c.3699916_d4",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [
+      "25281 Bytes"
+    ],
+    "formats": [],
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "CC BY + CC0",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Fed-Batch cultivation data used for model calibration, cross calibration, robustness check and validation. (XLSX 25 kb)",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNjA4NC9NOS5GSUdTSEFSRS5DLjM2OTk5MTZfRDQuVjE8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlNhaXR1YSwgRnJhbmNpc2NvPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5GcmFuY2lzY288L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+U2FpdHVhPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlRvcnJlcywgUGF1bGluYTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+UGF1bGluYTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5Ub3JyZXM8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+UMOpcmV6LUNvcnJlYSwgSm9zw6k8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkpvc8OpPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlDDqXJlei1Db3JyZWE8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+QWdvc2luLCBFZHVhcmRvPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5FZHVhcmRvPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkFnb3NpbjwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+QWRkaXRpb25hbCBmaWxlIDY6IG9mIER5bmFtaWMgZ2Vub21lLXNjYWxlIG1ldGFib2xpYyBtb2RlbGluZyBvZiB0aGUgeWVhc3QgUGljaGlhIHBhc3RvcmlzPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPkZpZ3NoYXJlPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDE3PC9wdWJsaWNhdGlvblllYXI+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ij5EYXRhc2V0PC9yZXNvdXJjZVR5cGU+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Q+QmlvY2hlbWlzdHJ5PC9zdWJqZWN0PgogICAgPHN1YmplY3Q+Q2VsbCBCaW9sb2d5PC9zdWJqZWN0PgogICAgPHN1YmplY3Q+R2VuZXRpY3M8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSIgc2NoZW1lVVJJPSJodHRwOi8vd3d3Lm9lY2Qub3JnL3NjaWVuY2UvaW5uby8zODIzNTE0Ny5wZGYiPkZPUzogQmlvbG9naWNhbCBzY2llbmNlczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIj5GT1M6IEJpb2xvZ2ljYWwgc2NpZW5jZXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5Nb2xlY3VsYXIgQmlvbG9neTwvc3ViamVjdD4KICAgIDxzdWJqZWN0PlBoYXJtYWNvbG9neTwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkJpb3RlY2hub2xvZ3k8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGT1IiPjY5OTk5IEJpb2xvZ2ljYWwgU2NpZW5jZXMgbm90IGVsc2V3aGVyZSBjbGFzc2lmaWVkPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRk9SIj44MDY5OSBJbmZvcm1hdGlvbiBTeXN0ZW1zIG5vdCBlbHNld2hlcmUgY2xhc3NpZmllZDwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIiBzY2hlbWVVUkk9Imh0dHA6Ly93d3cub2VjZC5vcmcvc2NpZW5jZS9pbm5vLzM4MjM1MTQ3LnBkZiI+Rk9TOiBDb21wdXRlciBhbmQgaW5mb3JtYXRpb24gc2NpZW5jZXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSI+Rk9TOiBDb21wdXRlciBhbmQgaW5mb3JtYXRpb24gc2NpZW5jZXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGT1IiPjE5OTk5IE1hdGhlbWF0aWNhbCBTY2llbmNlcyBub3QgZWxzZXdoZXJlIGNsYXNzaWZpZWQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSIgc2NoZW1lVVJJPSJodHRwOi8vd3d3Lm9lY2Qub3JnL3NjaWVuY2UvaW5uby8zODIzNTE0Ny5wZGYiPkZPUzogTWF0aGVtYXRpY3M8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSI+Rk9TOiBNYXRoZW1hdGljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkRldmVsb3BtZW50YWwgQmlvbG9neTwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pk1hcmluZSBCaW9sb2d5PC9zdWJqZWN0PgogICAgPHN1YmplY3Q+SW5vcmdhbmljIENoZW1pc3RyeTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIiBzY2hlbWVVUkk9Imh0dHA6Ly93d3cub2VjZC5vcmcvc2NpZW5jZS9pbm5vLzM4MjM1MTQ3LnBkZiI+Rk9TOiBDaGVtaWNhbCBzY2llbmNlczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIj5GT1M6IENoZW1pY2FsIHNjaWVuY2VzPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+U2NpZW5jZSBQb2xpY3k8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGT1IiPjExMDMwOSBJbmZlY3Rpb3VzIERpc2Vhc2VzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmllbGRzIG9mIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3kgKEZPUykiIHNjaGVtZVVSST0iaHR0cDovL3d3dy5vZWNkLm9yZy9zY2llbmNlL2lubm8vMzgyMzUxNDcucGRmIj5GT1M6IEhlYWx0aCBzY2llbmNlczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIj5GT1M6IEhlYWx0aCBzY2llbmNlczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJDcmVhdGVkIj4yMDE3LTAyLTIyPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiPjIwMTctMDMtMTA8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iSXNzdWVkIj4yMDE3PC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1N1cHBsZW1lbnRUbyI+MTAuMTE4Ni9zMTI5MTgtMDE3LTA0MDgtMjwvcmVsYXRlZElkZW50aWZpZXI+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNJZGVudGljYWxUbyI+MTAuNjA4NC9tOS5maWdzaGFyZS5jLjM2OTk5MTZfZDQ8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxzaXplcz4KICAgIDxzaXplPjI1MjgxIEJ5dGVzPC9zaXplPgogIDwvc2l6ZXM+CiAgPGZvcm1hdHMvPgogIDx2ZXJzaW9uLz4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wIj5DQyBCWSArIENDMDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPkZlZC1CYXRjaCBjdWx0aXZhdGlvbiBkYXRhIHVzZWQgZm9yIG1vZGVsIGNhbGlicmF0aW9uLCBjcm9zcyBjYWxpYnJhdGlvbiwgcm9idXN0bmVzcyBjaGVjayBhbmQgdmFsaWRhdGlvbi4gKFhMU1ggMjUga2IpPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4K",
+    "url": "https://springernature.figshare.com/articles/dataset/Additional_file_6_of_Dynamic_genome-scale_metabolic_modeling_of_the_yeast_Pichia_pastoris/4680340/1",
+    "contentUrl": null,
+    "metadataVersion": 1,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 3,
+    "viewsOverTime": [
+      {
+        "yearMonth": "2026-06",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-11",
+        "total": 2
+      }
+    ],
+    "downloadCount": 0,
+    "downloadsOverTime": [
+      {
+        "yearMonth": "2026-06",
+        "total": 0
+      },
+      {
+        "yearMonth": "2026-11",
+        "total": 0
+      }
+    ],
+    "referenceCount": 1,
+    "citationCount": 0,
+    "citationsOverTime": [],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2017-12-18T16:44:32.000Z",
+    "registered": "2017-12-18T16:44:32.000Z",
+    "published": "2017",
+    "updated": "2024-12-17T23:47:54.000Z"
+  }
+}

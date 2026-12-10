@@ -1,0 +1,1134 @@
+{
+  "doi": "10.7554/eLife.63661",
+  "api_url": "https://api.crossref.org/works/10.7554%2FeLife.63661",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2026-12-09T09:01:57Z",
+      "timestamp": 1796806917358,
+      "version": "4.11.3"
+    },
+    "reference-count": 74,
+    "publisher": "eLife Sciences Publications, Ltd",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              3,
+              15
+            ]
+          ],
+          "date-time": "2021-03-15T00:00:00Z",
+          "timestamp": 1615766400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              3,
+              15
+            ]
+          ],
+          "date-time": "2021-03-15T00:00:00Z",
+          "timestamp": 1615766400000
+        },
+        "content-version": "am",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              3,
+              15
+            ]
+          ],
+          "date-time": "2021-03-15T00:00:00Z",
+          "timestamp": 1615766400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "award": [
+          "MICA-JC"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "MICA-JC"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elifesciences.org"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "abstract": "<jats:p>\n                    Overflow metabolism refers to the production of seemingly wasteful by-products by cells during growth on glucose even when oxygen is abundant. Two theories have been proposed to explain acetate overflow in\n                    <jats:italic>Escherichia coli</jats:italic>\n                    – global control of the central metabolism and local control of the acetate pathway – but neither accounts for all observations. Here, we develop a kinetic model of\n                    <jats:italic>E. coli</jats:italic>\n                    metabolism that quantitatively accounts for observed behaviours and successfully predicts the response of\n                    <jats:italic>E. coli</jats:italic>\n                    to new perturbations. We reconcile these theories and clarify the origin, control, and regulation of the acetate flux. We also find that, in turns, acetate regulates glucose metabolism by coordinating the expression of glycolytic and TCA genes. Acetate should not be considered a wasteful end-product since it is also a co-substrate and a global regulator of glucose metabolism in\n                    <jats:italic>E. coli</jats:italic>\n                    . This has broad implications for our understanding of overflow metabolism.\n                  </jats:p>",
+    "DOI": "10.7554/elife.63661",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2021,
+          3,
+          15
+        ]
+      ],
+      "date-time": "2021-03-15T09:01:50Z",
+      "timestamp": 1615798910000
+    },
+    "update-policy": "https://doi.org/10.7554/elife.63661",
+    "source": "Crossref",
+    "is-referenced-by-count": 112,
+    "title": [
+      "Control and regulation of acetate overflow in Escherichia coli"
+    ],
+    "prefix": "10.7554",
+    "volume": "10",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-8136-9963",
+        "authenticated-orcid": true,
+        "given": "Pierre",
+        "family": "Millard",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France"
+          },
+          {
+            "name": "MetaToul-MetaboHUB, National Infrastructure of Metabolomics and Fluxomics, Toulouse, France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1291-1373",
+        "authenticated-orcid": true,
+        "given": "Brice",
+        "family": "Enjalbert",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9019-4766",
+        "authenticated-orcid": true,
+        "given": "Sandrine",
+        "family": "Uttenweiler-Joseph",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3480-0933",
+        "authenticated-orcid": true,
+        "given": "Jean-Charles",
+        "family": "Portais",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France"
+          },
+          {
+            "name": "MetaToul-MetaboHUB, National Infrastructure of Metabolomics and Fluxomics, Toulouse, France"
+          },
+          {
+            "name": "RESTORE, Université de Toulouse, INSERM U1031, CNRS 5070, Université Toulouse III - Paul Sabatier, EFS, Toulouse, France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1490-0152",
+        "authenticated-orcid": true,
+        "given": "Fabien",
+        "family": "Létisse",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France"
+          },
+          {
+            "name": "Université Toulouse III - Paul Sabatier, Toulouse, France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "4374",
+    "published-online": {
+      "date-parts": [
+        [
+          2021,
+          3,
+          15
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "bib1",
+        "doi-asserted-by": "publisher",
+        "first-page": "99",
+        "DOI": "10.1038/nature15765",
+        "article-title": "Overflow metabolism in Escherichia coli results from efficient proteome allocation",
+        "volume": "528",
+        "author": "Basan",
+        "year": "2015",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "bib2",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1007/978-3-7643-7439-6_1",
+        "article-title": "Introduction to systems biology",
+        "volume": "97",
+        "author": "Bruggeman",
+        "year": "2007",
+        "journal-title": "Exs"
+      },
+      {
+        "key": "bib3",
+        "doi-asserted-by": "publisher",
+        "first-page": "1957",
+        "DOI": "10.1111/j.1742-4658.2010.07617.x",
+        "article-title": "Functional dissection of Escherichia coli phosphotransacetylase structural domains and analysis of key compounds involved in activity regulation",
+        "volume": "277",
+        "author": "Campos-Bermudez",
+        "year": "2010",
+        "journal-title": "FEBS Journal"
+      },
+      {
+        "key": "bib4",
+        "doi-asserted-by": "publisher",
+        "first-page": "53",
+        "DOI": "10.1002/bit.10288",
+        "article-title": "Dynamic modeling of the central carbon metabolism of Escherichia coli",
+        "volume": "79",
+        "author": "Chassagnole",
+        "year": "2002",
+        "journal-title": "Biotechnology and Bioengineering"
+      },
+      {
+        "key": "bib5",
+        "doi-asserted-by": "publisher",
+        "first-page": "2009",
+        "DOI": "10.1128/JB.01685-09",
+        "article-title": "The physiological stimulus for the BarA sensor kinase",
+        "volume": "192",
+        "author": "Chavez",
+        "year": "2010",
+        "journal-title": "Journal of Bacteriology"
+      },
+      {
+        "key": "bib6",
+        "doi-asserted-by": "publisher",
+        "first-page": "D542",
+        "DOI": "10.1093/nar/gku1181",
+        "article-title": "BioModels: ten-year anniversary",
+        "volume": "43",
+        "author": "Chelliah",
+        "year": "2015",
+        "journal-title": "Nucleic Acids Research"
+      },
+      {
+        "key": "bib7",
+        "doi-asserted-by": "publisher",
+        "first-page": "327",
+        "DOI": "10.1038/nrmicro3238",
+        "article-title": "Coordination of microbial metabolism",
+        "volume": "12",
+        "author": "Chubukov",
+        "year": "2014",
+        "journal-title": "Nature Reviews Microbiology"
+      },
+      {
+        "key": "bib8",
+        "doi-asserted-by": "crossref",
+        "first-page": "21",
+        "DOI": "10.1016/S1569-2558(08)60247-7",
+        "article-title": "Metabolic control analysis in theory and practice",
+        "volume": "11",
+        "author": "Cornish-Bowden",
+        "year": "1995",
+        "journal-title": "Advances in Molecular and Cell Biology"
+      },
+      {
+        "key": "bib9",
+        "doi-asserted-by": "publisher",
+        "first-page": "536",
+        "DOI": "10.1042/bj0230536",
+        "article-title": "Observations on the carbohydrate metabolism of tumours",
+        "volume": "23",
+        "author": "Crabtree",
+        "year": "1929",
+        "journal-title": "Biochemical Journal"
+      },
+      {
+        "key": "bib10",
+        "doi-asserted-by": "publisher",
+        "first-page": "415s",
+        "DOI": "10.1093/ajcn/73.2.415s",
+        "article-title": "Prebiotic digestion and fermentation",
+        "volume": "73",
+        "author": "Cummings",
+        "year": "2001",
+        "journal-title": "The American Journal of Clinical Nutrition"
+      },
+      {
+        "key": "bib11",
+        "doi-asserted-by": "publisher",
+        "first-page": "1243",
+        "DOI": "10.1093/ajcn/45.5.1243",
+        "article-title": "Fermentation in the human large intestine and the available substrates",
+        "volume": "45",
+        "author": "Cummings",
+        "year": "1987",
+        "journal-title": "The American Journal of Clinical Nutrition"
+      },
+      {
+        "key": "bib12",
+        "doi-asserted-by": "publisher",
+        "first-page": "373",
+        "DOI": "10.1111/j.1432-1033.1982.tb06790.x",
+        "article-title": "An alteration in phosphofructokinase 2 of Escherichia coli which impairs gluconeogenic growth and improves growth on sugars",
+        "volume": "126",
+        "author": "Daldal",
+        "year": "1982",
+        "journal-title": "European Journal of Biochemistry"
+      },
+      {
+        "key": "bib13",
+        "doi-asserted-by": "publisher",
+        "first-page": "2",
+        "DOI": "10.1002/nbm.1418",
+        "article-title": "Profiling human gut bacterial metabolism and its kinetics using [U-13C]glucose and NMR",
+        "volume": "23",
+        "author": "de Graaf",
+        "year": "2010",
+        "journal-title": "NMR in Biomedicine"
+      },
+      {
+        "key": "bib14",
+        "doi-asserted-by": "publisher",
+        "first-page": "441",
+        "DOI": "10.1007/s00018-019-03380-2",
+        "article-title": "The common message of constraint-based optimization approaches: overflow metabolism is caused by two growth-limiting constraints",
+        "volume": "77",
+        "author": "de Groot",
+        "year": "2020",
+        "journal-title": "Cellular and Molecular Life Sciences"
+      },
+      {
+        "key": "bib15",
+        "doi-asserted-by": "publisher",
+        "first-page": "1062",
+        "DOI": "10.1021/bp050073s",
+        "article-title": "Characterization of the acetate-producing pathways in Escherichia coli",
+        "volume": "21",
+        "author": "Dittrich",
+        "year": "2005",
+        "journal-title": "Biotechnology Progress"
+      },
+      {
+        "key": "bib16",
+        "doi-asserted-by": "publisher",
+        "first-page": "894",
+        "DOI": "10.1038/nchembio.685",
+        "article-title": "α-Ketoglutarate coordinates carbon and nitrogen utilization via enzyme I inhibition",
+        "volume": "7",
+        "author": "Doucette",
+        "year": "2011",
+        "journal-title": "Nature Chemical Biology"
+      },
+      {
+        "key": "bib17",
+        "doi-asserted-by": "publisher",
+        "first-page": "2875",
+        "DOI": "10.1099/00221287-135-11-2875",
+        "article-title": "Control of carbon flux to acetate excretion during growth of Escherichia coli in batch and continuous cultures",
+        "volume": "135",
+        "author": "El-Mansi",
+        "year": "1989",
+        "journal-title": "Microbiology"
+      },
+      {
+        "key": "bib18",
+        "doi-asserted-by": "publisher",
+        "first-page": "820",
+        "DOI": "10.3390/metabo3030820",
+        "article-title": "Physiological and molecular timing of the glucose to acetate transition in Escherichia coli",
+        "volume": "3",
+        "author": "Enjalbert",
+        "year": "2013",
+        "journal-title": "Metabolites"
+      },
+      {
+        "key": "bib19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/srep42135",
+        "article-title": "Acetate fluxes in Escherichia coli are determined by the thermodynamic control of the Pta-AckA pathway",
+        "volume": "7",
+        "author": "Enjalbert",
+        "year": "2017",
+        "journal-title": "Scientific Reports"
+      },
+      {
+        "key": "bib20",
+        "doi-asserted-by": "publisher",
+        "first-page": "2460",
+        "DOI": "10.1093/nar/gkt1150",
+        "article-title": "Dual role of transcription and transcript stability in the regulation of gene expression in Escherichia coli cells cultured on glucose at different growth rates",
+        "volume": "42",
+        "author": "Esquerré",
+        "year": "2014",
+        "journal-title": "Nucleic Acids Research"
+      },
+      {
+        "key": "bib21",
+        "doi-asserted-by": "publisher",
+        "first-page": "1143",
+        "DOI": "10.1128/IAI.01386-07",
+        "article-title": "Comparison of carbon nutrition for pathogenic and commensal Escherichia coli strains in the mouse intestine",
+        "volume": "76",
+        "author": "Fabich",
+        "year": "2008",
+        "journal-title": "Infection and Immunity"
+      },
+      {
+        "key": "bib22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/bioinformatics/btab033",
+        "article-title": "CoRC: the COPASI R connector",
+        "volume": "20",
+        "author": "Förster",
+        "year": "2021",
+        "journal-title": "Bioinformatics"
+      },
+      {
+        "key": "bib23",
+        "doi-asserted-by": "publisher",
+        "first-page": "13487",
+        "DOI": "10.1016/S0021-9258(18)67045-0",
+        "article-title": "Isolation and characterization of homogeneous acetate kinase from Salmonella typhimurium and Escherichia coli",
+        "volume": "261",
+        "author": "Fox",
+        "year": "1986",
+        "journal-title": "Journal of Biological Chemistry"
+      },
+      {
+        "key": "bib24",
+        "doi-asserted-by": "publisher",
+        "first-page": "317",
+        "DOI": "10.1146/annurev.bi.55.070186.001533",
+        "article-title": "Mutants in glucose metabolism",
+        "volume": "55",
+        "author": "Fraenkel",
+        "year": "1986",
+        "journal-title": "Annual Review of Biochemistry"
+      },
+      {
+        "key": "bib25",
+        "doi-asserted-by": "publisher",
+        "first-page": "566",
+        "DOI": "10.1016/j.copbio.2011.04.016",
+        "article-title": "Regulation and control of metabolic fluxes in microbes",
+        "volume": "22",
+        "author": "Gerosa",
+        "year": "2011",
+        "journal-title": "Current Opinion in Biotechnology"
+      },
+      {
+        "key": "bib26",
+        "doi-asserted-by": "publisher",
+        "first-page": "610",
+        "DOI": "10.1039/CT9017900610",
+        "article-title": "LXIV.—The chemical action of Bacillus coli communis and similar organisms on carbohydrates and allied compounds",
+        "volume": "79",
+        "author": "Harden",
+        "year": "1901",
+        "journal-title": "J. Chem. Soc., Trans."
+      },
+      {
+        "key": "bib27",
+        "doi-asserted-by": "publisher",
+        "first-page": "89",
+        "DOI": "10.1111/j.1432-1033.1974.tb03318.x",
+        "article-title": "A linear steady-state treatment of enzymatic chains. general properties, control and effector strength",
+        "volume": "42",
+        "author": "Heinrich",
+        "year": "1974",
+        "journal-title": "European Journal of Biochemistry"
+      },
+      {
+        "key": "bib28",
+        "doi-asserted-by": "publisher",
+        "first-page": "3067",
+        "DOI": "10.1093/bioinformatics/btl485",
+        "article-title": "COPASI--a COmplex PAthway SImulator",
+        "volume": "22",
+        "author": "Hoops",
+        "year": "2006",
+        "journal-title": "Bioinformatics"
+      },
+      {
+        "key": "bib29",
+        "doi-asserted-by": "publisher",
+        "first-page": "115",
+        "DOI": "10.1038/nature24057",
+        "article-title": "Glucose feeds the TCA cycle via circulating lactate",
+        "volume": "551",
+        "author": "Hui",
+        "year": "2017",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "bib30",
+        "doi-asserted-by": "publisher",
+        "first-page": "676",
+        "DOI": "10.1016/j.cmet.2020.07.013",
+        "article-title": "Quantitative fluxomics of circulating metabolites",
+        "volume": "32",
+        "author": "Hui",
+        "year": "2020",
+        "journal-title": "Cell Metabolism"
+      },
+      {
+        "key": "bib31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12934-016-0511-x",
+        "article-title": "Development of an accurate kinetic model for the central carbon metabolism of Escherichia coli",
+        "volume": "15",
+        "author": "Jahan",
+        "year": "2016",
+        "journal-title": "Microbial Cell Factories"
+      },
+      {
+        "key": "bib32",
+        "doi-asserted-by": "publisher",
+        "first-page": "891",
+        "DOI": "10.1111/j.1574-6976.2008.00125.x",
+        "article-title": "Ins and outs of glucose transport systems in eubacteria",
+        "volume": "32",
+        "author": "Jahreis",
+        "year": "2008",
+        "journal-title": "FEMS Microbiology Reviews"
+      },
+      {
+        "key": "bib33",
+        "doi-asserted-by": "publisher",
+        "first-page": "4891",
+        "DOI": "10.1128/IAI.00484-07",
+        "article-title": "Respiration of Escherichia coli in the mouse intestine",
+        "volume": "75",
+        "author": "Jones",
+        "year": "2007",
+        "journal-title": "Infection and Immunity"
+      },
+      {
+        "key": "bib34",
+        "article-title": "The control of flux",
+        "author": "Kacser",
+        "year": "1973",
+        "unstructured": "Kacser H, Burns JA. 1973. The control of flux. Symposia of the Society for Experimental Biology."
+      },
+      {
+        "key": "bib35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1475-2859-9-88",
+        "article-title": "Modeling and simulation of the main metabolism in Escherichia coli and its several single-gene knockout mutants with experimental verification",
+        "volume": "9",
+        "author": "Kadir",
+        "year": "2010",
+        "journal-title": "Microbial Cell Factories"
+      },
+      {
+        "key": "bib36",
+        "doi-asserted-by": "publisher",
+        "first-page": "3952",
+        "DOI": "10.1128/AEM.60.11.3952-3958.1994",
+        "article-title": "Acetate metabolism by Escherichia coli in high-cell-density fermentation",
+        "volume": "60",
+        "author": "Kleman",
+        "year": "1994",
+        "journal-title": "Applied and Environmental Microbiology"
+      },
+      {
+        "key": "bib37",
+        "doi-asserted-by": "publisher",
+        "first-page": "3909",
+        "DOI": "10.1128/JB.184.14.3909-3916.2002",
+        "article-title": "The glycolytic flux in Escherichia coli is controlled by the demand for ATP",
+        "volume": "184",
+        "author": "Koebmann",
+        "year": "2002",
+        "journal-title": "Journal of Bacteriology"
+      },
+      {
+        "key": "bib38",
+        "doi-asserted-by": "publisher",
+        "first-page": "735",
+        "DOI": "10.1038/nbt.1558",
+        "article-title": "The systems biology graphical notation",
+        "volume": "27",
+        "author": "Le Novère",
+        "year": "2009",
+        "journal-title": "Nature Biotechnology"
+      },
+      {
+        "key": "bib39",
+        "first-page": "334",
+        "article-title": "Control of acetate production rate in Escherichia coli by regulating expression of single-copy pta using lacI(Q) in multicopy plasmid",
+        "volume": "18",
+        "author": "Lee",
+        "year": "2008",
+        "journal-title": "Journal of Microbiology and Biotechnology"
+      },
+      {
+        "key": "bib40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-019-12474-1",
+        "article-title": "Systematic identification of metabolites controlling gene expression in E. coli",
+        "volume": "10",
+        "author": "Lempp",
+        "year": "2019",
+        "journal-title": "Nature Communications"
+      },
+      {
+        "key": "bib41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s13068-017-0847-4",
+        "article-title": "A simple method to control glycolytic flux for the design of an optimal cell factory",
+        "volume": "10",
+        "author": "Lim",
+        "year": "2017",
+        "journal-title": "Biotechnology for Biofuels"
+      },
+      {
+        "key": "bib42",
+        "doi-asserted-by": "publisher",
+        "first-page": "249",
+        "DOI": "10.1016/j.ymben.2019.08.003",
+        "article-title": "Metabolic flux responses to deletion of 20 core enzymes reveal flexibility and limits of E. coli metabolism",
+        "volume": "55",
+        "author": "Long",
+        "year": "2019",
+        "journal-title": "Metabolic Engineering"
+      },
+      {
+        "key": "bib43",
+        "doi-asserted-by": "publisher",
+        "first-page": "1004",
+        "DOI": "10.1128/AEM.56.4.1004-1011.1990",
+        "article-title": "Comparison of growth, acetate production, and acetate inhibition of Escherichia coli strains in batch and fed-batch fermentations",
+        "volume": "56",
+        "author": "Luli",
+        "year": "1990",
+        "journal-title": "Applied and Environmental Microbiology"
+      },
+      {
+        "key": "bib44",
+        "doi-asserted-by": "publisher",
+        "first-page": "57",
+        "DOI": "10.1111/j.1365-2672.1992.tb04882.x",
+        "article-title": "Comparison of fermentation reactions in different regions of the human colon",
+        "volume": "72",
+        "author": "Macfarlane",
+        "year": "1992",
+        "journal-title": "The Journal of Applied Bacteriology"
+      },
+      {
+        "key": "bib45",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1475-2859-11-46",
+        "article-title": "New insights into Escherichia coli metabolism: carbon scavenging, acetate metabolism and carbon recycling responses during growth on glycerol",
+        "volume": "11",
+        "author": "Martínez-Gómez",
+        "year": "2012",
+        "journal-title": "Microbial Cell Factories"
+      },
+      {
+        "key": "bib46",
+        "doi-asserted-by": "publisher",
+        "first-page": "38",
+        "DOI": "10.1016/j.ab.2014.07.026",
+        "article-title": "Sampling of intracellular metabolites for stationary and non-stationary 13C metabolic flux analysis in Escherichia coli",
+        "volume": "465",
+        "author": "Millard",
+        "year": "2014",
+        "journal-title": "Analytical Biochemistry"
+      },
+      {
+        "key": "bib47",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12918-015-0213-8",
+        "article-title": "Impact of kinetic isotope effects in isotopic studies of metabolic systems",
+        "volume": "9",
+        "author": "Millard",
+        "year": "2015",
+        "journal-title": "BMC Systems Biology"
+      },
+      {
+        "key": "bib48",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pcbi.1005396",
+        "article-title": "Metabolic regulation is sufficient for global and robust coordination of glucose uptake, catabolism, energy production and growth in Escherichia coli",
+        "volume": "13",
+        "author": "Millard",
+        "year": "2017",
+        "journal-title": "PLOS Computational Biology"
+      },
+      {
+        "key": "bib49",
+        "article-title": "acetate_regulation",
+        "volume-title": "Software Heritage",
+        "author": "Millard",
+        "year": "2021",
+        "unstructured": "Millard P. 2021. acetate_regulation. Software Heritage. swh:1:rev:c8bcf8fad3459269df30dba7e52c81e62ca181d0. https://archive.softwareheritage.org/swh:1:dir:f954fe9d800dd716ee03578f5bd9b438b8540c91;origin=https://github.com/MetaSys-LISBP/acetate_regulation;visit=swh:1:snp:456c93eec42c5729379a0c83bab79ac1927e2a46;anchor=swh:1:rev:c8bcf8fad3459269df30dba7e52c81e62ca181d0/."
+      },
+      {
+        "key": "bib50",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1155/2008/597913",
+        "article-title": "Metabolic control analysis: a tool for designing strategies to manipulate metabolic pathways",
+        "volume": "2008",
+        "author": "Moreno-Sánchez",
+        "year": "2008",
+        "journal-title": "Journal of Biomedicine and Biotechnology"
+      },
+      {
+        "key": "bib51",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1128/mSphere.00276-20",
+        "article-title": "Genomewide stabilization of mRNA during a “Feast-to-Famine” growth transition in Escherichia coli",
+        "volume": "5",
+        "author": "Morin",
+        "year": "2020",
+        "journal-title": "mSphere"
+      },
+      {
+        "key": "bib52",
+        "doi-asserted-by": "publisher",
+        "first-page": "3771",
+        "DOI": "10.1016/j.febslet.2007.06.066",
+        "article-title": "Response of the central metabolism of Escherichia coli to modified expression of the gene encoding the glucose-6-phosphate dehydrogenase",
+        "volume": "581",
+        "author": "Nicolas",
+        "year": "2007",
+        "journal-title": "FEBS Letters"
+      },
+      {
+        "key": "bib53",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1128/JB.00147-19",
+        "article-title": "Acetate metabolism and the inhibition of bacterial growth by acetate",
+        "volume": "201",
+        "author": "Pinhal",
+        "year": "2019",
+        "journal-title": "Journal of Bacteriology"
+      },
+      {
+        "key": "bib54",
+        "doi-asserted-by": "publisher",
+        "first-page": "1023",
+        "DOI": "10.1002/yea.746",
+        "article-title": "Co-consumption of sugars or ethanol and glucose in a Saccharomyces cerevisiae strain deleted in the HXK2 gene",
+        "volume": "18",
+        "author": "Raamsdonk",
+        "year": "2001",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "bib55",
+        "doi-asserted-by": "publisher",
+        "first-page": "566",
+        "DOI": "10.1038/s42255-020-0243-4",
+        "article-title": "Lactate: the ugly duckling of energy metabolism",
+        "volume": "2",
+        "author": "Rabinowitz",
+        "year": "2020",
+        "journal-title": "Nature Metabolism"
+      },
+      {
+        "key": "bib56",
+        "doi-asserted-by": "publisher",
+        "first-page": "55",
+        "DOI": "10.1080/22221751.2018.1558963",
+        "article-title": "Metabolic intermediate acetyl phosphate modulates bacterial virulence via acetylation",
+        "volume": "8",
+        "author": "Ren",
+        "year": "2019",
+        "journal-title": "Emerging Microbes & Infections"
+      },
+      {
+        "key": "bib57",
+        "doi-asserted-by": "publisher",
+        "first-page": "2109",
+        "DOI": "10.1007/s00253-011-3536-4",
+        "article-title": "Acetate scavenging activity in Escherichia coli: interplay of acetyl-CoA synthetase and the PEP-glyoxylate cycle in chemostat cultures",
+        "volume": "93",
+        "author": "Renilla",
+        "year": "2012",
+        "journal-title": "Applied Microbiology and Biotechnology"
+      },
+      {
+        "key": "bib58",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pone.0066386",
+        "article-title": "The carbon storage regulator (Csr) system exerts a nutrient-specific control over central metabolism in Escherichia coli strain Nissle 1917",
+        "volume": "8",
+        "author": "Revelles",
+        "year": "2013",
+        "journal-title": "PLOS ONE"
+      },
+      {
+        "key": "bib59",
+        "doi-asserted-by": "publisher",
+        "first-page": "6184",
+        "DOI": "10.1128/JB.173.19.6184-6191.1991",
+        "article-title": "Control of glucose metabolism by enzyme IIGlc of the phosphoenolpyruvate-dependent phosphotransferase system in Escherichia coli",
+        "volume": "173",
+        "author": "Ruyter",
+        "year": "1991",
+        "journal-title": "Journal of Bacteriology"
+      },
+      {
+        "key": "bib60",
+        "doi-asserted-by": "publisher",
+        "first-page": "981",
+        "DOI": "10.1016/j.biotechadv.2017.09.005",
+        "article-title": "Formulation, construction and analysis of kinetic models of metabolism: a review of modelling frameworks",
+        "volume": "35",
+        "author": "Saa",
+        "year": "2017",
+        "journal-title": "Biotechnology Advances"
+      },
+      {
+        "key": "bib61",
+        "doi-asserted-by": "publisher",
+        "first-page": "583",
+        "DOI": "10.1016/0005-2744(80)90247-8",
+        "article-title": "Comparison of the mechanisms of two distinct aldolases from Escherichia coli grown on gluconeogenic substrates",
+        "volume": "614",
+        "author": "Scamuffa",
+        "year": "1980",
+        "journal-title": "Biochimica Et Biophysica Acta (BBA) - Enzymology"
+      },
+      {
+        "key": "bib62",
+        "doi-asserted-by": "publisher",
+        "first-page": "693",
+        "DOI": "10.1007/s00394-011-0248-6",
+        "article-title": "High-level dietary fibre up-regulates colonic fermentation and relative abundance of saccharolytic bacteria within the human faecal microbiota in vitro",
+        "volume": "51",
+        "author": "Shen",
+        "year": "2012",
+        "journal-title": "European Journal of Nutrition"
+      },
+      {
+        "key": "bib63",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.7554/eLife.07158",
+        "article-title": "Theory, models and biology",
+        "volume": "4",
+        "author": "Shou",
+        "year": "2015",
+        "journal-title": "eLife"
+      },
+      {
+        "key": "bib64",
+        "doi-asserted-by": "publisher",
+        "first-page": "95",
+        "DOI": "10.1016/j.cels.2017.06.005",
+        "article-title": "Why do fast-growing bacteria enter overflow metabolism? testing the membrane real estate hypothesis",
+        "volume": "5",
+        "author": "Szenk",
+        "year": "2017",
+        "journal-title": "Cell Systems"
+      },
+      {
+        "key": "bib65",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1752-0509-4-166",
+        "article-title": "Systems biology approach reveals that overflow metabolism of acetate in Escherichia coli is triggered by carbon catabolite repression of acetyl-CoA synthetase",
+        "volume": "4",
+        "author": "Valgepea",
+        "year": "2010",
+        "journal-title": "BMC Systems Biology"
+      },
+      {
+        "key": "bib66",
+        "doi-asserted-by": "publisher",
+        "first-page": "3653",
+        "DOI": "10.1128/AEM.72.5.3653-3661.2006",
+        "article-title": "Overflow metabolism in Escherichia coli during steady-state growth: transcriptional regulation and effect of the redox ratio",
+        "volume": "72",
+        "author": "Vemuri",
+        "year": "2006",
+        "journal-title": "Applied and Environmental Microbiology"
+      },
+      {
+        "key": "bib67",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/genes8030090",
+        "article-title": "Rapid sampling of Escherichia coli after changing oxygen conditions reveals transcriptional dynamics",
+        "volume": "8",
+        "author": "von Wulffen",
+        "year": "2017",
+        "journal-title": "Genes"
+      },
+      {
+        "key": "bib68",
+        "doi-asserted-by": "crossref",
+        "first-page": "269",
+        "DOI": "10.1126/science.124.3215.269",
+        "article-title": "On respiratory impairment in cancer cells",
+        "volume": "124",
+        "author": "Warburg",
+        "year": "1956",
+        "journal-title": "Science"
+      },
+      {
+        "key": "bib69",
+        "doi-asserted-by": "publisher",
+        "first-page": "16",
+        "DOI": "10.1016/j.copbio.2014.11.008",
+        "article-title": "How metabolites modulate metabolic flux",
+        "volume": "34",
+        "author": "Wegner",
+        "year": "2015",
+        "journal-title": "Current Opinion in Biotechnology"
+      },
+      {
+        "key": "bib70",
+        "doi-asserted-by": "publisher",
+        "first-page": "265",
+        "DOI": "10.1016/j.molcel.2013.06.003",
+        "article-title": "Acetyl-phosphate is a critical determinant of lysine acetylation in E. coli",
+        "volume": "51",
+        "author": "Weinert",
+        "year": "2013",
+        "journal-title": "Molecular Cell"
+      },
+      {
+        "key": "bib71",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s13068-017-0952-4",
+        "article-title": "Comprehensive characterization of toxicity of fermentative metabolites on microbial growth",
+        "volume": "10",
+        "author": "Wilbanks",
+        "year": "2017",
+        "journal-title": "Biotechnology for Biofuels"
+      },
+      {
+        "key": "bib72",
+        "doi-asserted-by": "publisher",
+        "first-page": "12",
+        "DOI": "10.1128/MMBR.69.1.12-50.2005",
+        "article-title": "The acetate switch",
+        "volume": "69",
+        "author": "Wolfe",
+        "year": "2005",
+        "journal-title": "Microbiology and Molecular Biology Reviews"
+      },
+      {
+        "key": "bib73",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12918-018-0677-4",
+        "article-title": "Modelling overflow metabolism in Escherichia coli with flux balance analysis incorporating differential proteomic efficiencies of energy pathways",
+        "volume": "13",
+        "author": "Zeng",
+        "year": "2019",
+        "journal-title": "BMC Systems Biology"
+      },
+      {
+        "key": "bib74",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/msb.2011.34",
+        "article-title": "Economics of membrane occupancy and respiro-fermentation",
+        "volume": "7",
+        "author": "Zhuang",
+        "year": "2011",
+        "journal-title": "Molecular Systems Biology"
+      }
+    ],
+    "container-title": [
+      "eLife"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://cdn.elifesciences.org/articles/63661/elife-63661-v2.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://cdn.elifesciences.org/articles/63661/elife-63661-v2.xml",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://elifesciences.org/articles/63661",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          11
+        ]
+      ],
+      "date-time": "2023-10-11T21:05:10Z",
+      "timestamp": 1697058310000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://elifesciences.org/articles/63661"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          3,
+          15
+        ]
+      ]
+    },
+    "references-count": 74,
+    "alternative-id": [
+      "10.7554/eLife.63661"
+    ],
+    "URL": "https://doi.org/10.7554/elife.63661",
+    "archive": [
+      "CLOCKSS"
+    ],
+    "relation": {
+      "is-supplemented-by": [
+        {
+          "id-type": "accession",
+          "id": "E-MTAB-9086",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "accession",
+          "id": "MODEL2005050001",
+          "asserted-by": "subject"
+        }
+      ],
+      "has-review": [
+        {
+          "id-type": "doi",
+          "id": "10.7554/eLife.63661.sa2",
+          "asserted-by": "object"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.7554/eLife.63661.sa1",
+          "asserted-by": "object"
+        }
+      ],
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.1101/2020.08.18.255356",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "2050-084X"
+    ],
+    "issn-type": [
+      {
+        "value": "2050-084X",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          3,
+          15
+        ]
+      ]
+    },
+    "article-number": "e63661"
+  }
+}

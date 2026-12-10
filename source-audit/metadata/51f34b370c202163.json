@@ -1,0 +1,1191 @@
+{
+  "doi": "10.1038/s41467-025-65793-x",
+  "api_url": "https://api.crossref.org/works/10.1038%2Fs41467-025-65793-x",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T05:09:30Z",
+      "timestamp": 1796447370116,
+      "version": "4.11.3"
+    },
+    "reference-count": 78,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              28
+            ]
+          ],
+          "date-time": "2025-11-28T00:00:00Z",
+          "timestamp": 1764288000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              28
+            ]
+          ],
+          "date-time": "2025-11-28T00:00:00Z",
+          "timestamp": 1764288000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Nat Commun"
+    ],
+    "DOI": "10.1038/s41467-025-65793-x",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          28
+        ]
+      ],
+      "date-time": "2025-11-28T15:43:15Z",
+      "timestamp": 1764344595000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 24,
+    "title": [
+      "Methanol biotransformation for the production of biodegradable plastic monomer L-lactate in yeast"
+    ],
+    "prefix": "10.1038",
+    "volume": "16",
+    "author": [
+      {
+        "given": "Wei",
+        "family": "Yu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5376-0949",
+        "authenticated-orcid": false,
+        "given": "Chenyue",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yunxia",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9129-2656",
+        "authenticated-orcid": false,
+        "given": "Qing-An",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6716-649X",
+        "authenticated-orcid": false,
+        "given": "Qiang",
+        "family": "Fei",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7099-7422",
+        "authenticated-orcid": false,
+        "given": "Jiaoqi",
+        "family": "Gao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2369-3079",
+        "authenticated-orcid": false,
+        "given": "Yongjin J.",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          28
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "65793_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "2253",
+        "DOI": "10.1038/s41564-023-01529-1",
+        "volume": "8",
+        "author": "SY Choi",
+        "year": "2023",
+        "unstructured": "Choi, S. Y. et al. Sustainable production and degradation of plastics using microbes. Nat. Microbiol. 8, 2253–2276 (2023).",
+        "journal-title": "Nat. Microbiol."
+      },
+      {
+        "key": "65793_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "900",
+        "DOI": "10.1056/NEJMoa2309822",
+        "volume": "390",
+        "author": "R Marfella",
+        "year": "2024",
+        "unstructured": "Marfella, R. et al. Microplastics and nanoplastics in atheromas and cardiovascular events. N. Engl. J. Med. 390, 900–910 (2024).",
+        "journal-title": "N. Engl. J. Med."
+      },
+      {
+        "key": "65793_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "877",
+        "DOI": "10.1016/j.biotechadv.2013.04.002",
+        "volume": "31",
+        "author": "MA Abdel-Rahman",
+        "year": "2013",
+        "unstructured": "Abdel-Rahman, M. A., Tashiro, Y. & Sonomoto, K. Recent advances in lactic acid production by microbial fermentation processes. Biotechnol. Adv. 31, 877–902 (2013).",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "65793_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "101094",
+        "DOI": "10.1016/j.biteb.2022.101094",
+        "volume": "18",
+        "author": "P Zwiercheczewski de Oliveira",
+        "year": "2022",
+        "unstructured": "Zwiercheczewski de Oliveira, P., Porto de Souza Vandenberghe, L., de Mello, A. F. M. & Soccol, C. R. A concise update on major poly-lactic acid bioprocessing barriers. Bioresour. Technol. Rep. 18, 101094 (2022).",
+        "journal-title": "Bioresour. Technol. Rep."
+      },
+      {
+        "key": "65793_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "274",
+        "DOI": "10.1038/s41929-019-0421-5",
+        "volume": "3",
+        "author": "Z Liu",
+        "year": "2020",
+        "unstructured": "Liu, Z., Wang, K., Chen, Y., Tan, T. & Nielsen, J. Third-generation biorefineries as the means to produce fuels and chemicals from CO2. Nat. Catal. 3, 274–288 (2020).",
+        "journal-title": "Nat. Catal."
+      },
+      {
+        "key": "65793_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "155",
+        "DOI": "10.1016/j.jbiosc.2012.03.016",
+        "volume": "114",
+        "author": "SK Moon",
+        "year": "2012",
+        "unstructured": "Moon, S. K., Wee, Y. J. & Choi, G. W. A novel lactic acid bacterium for the production of high purity L-lactic acid, Lactobacillus paracasei subsp. paracasei CHB2121. J. Biosci. Bioeng. 114, 155–159 (2012).",
+        "journal-title": "J. Biosci. Bioeng."
+      },
+      {
+        "key": "65793_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "130788",
+        "DOI": "10.1016/j.biortech.2024.130788",
+        "volume": "402",
+        "author": "X Jin",
+        "year": "2024",
+        "unstructured": "Jin, X. et al. Sustainable wheat straw pretreatment process by self-produced and cyclical crude lactic acid. Bioresour. Technol. 402, 130788 (2024).",
+        "journal-title": "Bioresour. Technol."
+      },
+      {
+        "key": "65793_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "1523",
+        "DOI": "10.1126/science.abh4049",
+        "volume": "373",
+        "author": "T Cai",
+        "year": "2021",
+        "unstructured": "Cai, T. et al. Cell-free chemoenzymatic starch synthesis from carbon dioxide. Science 373, 1523–1527 (2021).",
+        "journal-title": "Science"
+      },
+      {
+        "key": "65793_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "7048",
+        "DOI": "10.1039/D3GC04674E",
+        "volume": "26",
+        "author": "Z Gao",
+        "year": "2024",
+        "unstructured": "Gao, Z. et al. A novel nutritional induction strategy flexibly switching the biosynthesis of food-like products from methane by a methanotrophic bacterium. Green. Chem. 26, 7048–7058 (2024).",
+        "journal-title": "Green. Chem."
+      },
+      {
+        "key": "65793_CR10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meng, J. et al. Economical production of Pichia pastoris single cell protein from methanol at industrial pilot scale. Microb. Cell Fact. 22, 198 (2023).",
+        "DOI": "10.1186/s12934-023-02198-9"
+      },
+      {
+        "key": "65793_CR11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1073/pnas.2201711119",
+        "volume": "119",
+        "author": "P Cai",
+        "year": "2022",
+        "unstructured": "Cai, P. et al. Methanol biotransformation toward high-level production of fatty acid derivatives by engineering the industrial yeast Pichia pastoris. Proc. Natl. Acad. Sci. USA. 119, e2201711119 (2022).",
+        "journal-title": "Proc. Natl. Acad. Sci. USA."
+      },
+      {
+        "key": "65793_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "932",
+        "DOI": "10.1038/s42255-022-00601-0",
+        "volume": "4",
+        "author": "J Gao",
+        "year": "2022",
+        "unstructured": "Gao, J., Li, Y., Yu, W. & Zhou, Y. J. Rescuing yeast from cell death enables overproduction of fatty acids from sole methanol. Nat. Metab. 4, 932–943 (2022).",
+        "journal-title": "Nat. Metab."
+      },
+      {
+        "key": "65793_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "84",
+        "DOI": "10.1016/S1872-2067(22)64195-0",
+        "volume": "46",
+        "author": "W Yu",
+        "year": "2023",
+        "unstructured": "Yu, W., Gao, J., Yao, L. & Zhou, Y. J. Bioconversion of methanol to 3-hydroxypropionate by engineering Ogataea polymorpha. Chin. J. Catal. 46, 84–90 (2023).",
+        "journal-title": "Chin. J. Catal."
+      },
+      {
+        "key": "65793_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "6445",
+        "DOI": "10.1021/acssuschemeng.3c00410",
+        "volume": "11",
+        "author": "X Wu",
+        "year": "2023",
+        "unstructured": "Wu, X. et al. Efficient bioproduction of 3-hydroxypropionic acid from methanol by a synthetic yeast cell factory. ACS Sustain. Chem. Eng. 11, 6445–6453 (2023).",
+        "journal-title": "ACS Sustain. Chem. Eng."
+      },
+      {
+        "key": "65793_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "e2220816120",
+        "DOI": "10.1073/pnas.2220816120",
+        "volume": "120",
+        "author": "X Zhai",
+        "year": "2023",
+        "unstructured": "Zhai, X., Gao, J., Li, Y., Grininger, M. & Zhou, Y. J. Peroxisomal metabolic coupling improves fatty alcohol production from sole methanol in yeast. Proc. Natl. Acad. Sci. USA. 120, e2220816120 (2023).",
+        "journal-title": "Proc. Natl. Acad. Sci. USA."
+      },
+      {
+        "key": "65793_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "925",
+        "DOI": "10.1038/s41560-018-0197-x",
+        "volume": "3",
+        "author": "YJ Zhou",
+        "year": "2018",
+        "unstructured": "Zhou, Y. J., Kerkhoven, E. J. & Nielsen, J. Barriers and opportunities in bio-based production of hydrocarbons. Nat. Energy 3, 925–935 (2018).",
+        "journal-title": "Nat. Energy"
+      },
+      {
+        "key": "65793_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "1925",
+        "DOI": "10.1016/j.joule.2018.08.016",
+        "volume": "2",
+        "author": "CF Shih",
+        "year": "2018",
+        "unstructured": "Shih, C. F., Zhang, T., Li, J. & Bai, C. Powering the future with liquid sunshine. Joule 2, 1925–1949 (2018).",
+        "journal-title": "Joule"
+      },
+      {
+        "key": "65793_CR18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.202400328",
+        "volume": "19",
+        "author": "CB Wang",
+        "year": "2024",
+        "unstructured": "Wang, C. B., Jiang, W., Yu, C. & Xia, J. Y. Transcriptional downregulation of methanol metabolism key genes during yeast death in engineered Pichia pastoris. Biotechnol. J. 19, e202400328 (2024).",
+        "journal-title": "Biotechnol. J."
+      },
+      {
+        "key": "65793_CR19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.202300483",
+        "volume": "19",
+        "author": "S Wei",
+        "year": "2024",
+        "unstructured": "Wei, S. et al. Application of adaptive laboratory evolution to improve the tolerance of Rhodotorula strain to methanol in crude glycerol and development of an effective method for cell lysis. Biotechnol. J. 19, e2300483 (2024).",
+        "journal-title": "Biotechnol. J."
+      },
+      {
+        "key": "65793_CR20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s13068-018-1203-z",
+        "volume": "11",
+        "author": "OO Kurylenko",
+        "year": "2018",
+        "unstructured": "Kurylenko, O. O. et al. Peroxisomes and peroxisomal transketolase and transaldolase enzymes are essential for xylose alcoholic fermentation by the methylotrophic thermotolerant yeast, Ogataea (Hansenula) polymorpha. Biotechnol. Biofuels 11, 197 (2018).",
+        "journal-title": "Biotechnol. Biofuels"
+      },
+      {
+        "key": "65793_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "1363",
+        "DOI": "10.1016/j.tibtech.2024.03.007",
+        "volume": "42",
+        "author": "L Xie",
+        "year": "2024",
+        "unstructured": "Xie, L., Yu, W., Gao, J., Wang, H. & Zhou, Y. J. Ogataea polymorpha as a next-generation chassis for industrial biotechnology. Trends Biotechnol. 42, 1363–1378 (2024).",
+        "journal-title": "Trends Biotechnol."
+      },
+      {
+        "key": "65793_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "63",
+        "DOI": "10.1016/j.synbio.2021.03.001",
+        "volume": "6",
+        "author": "W Yu",
+        "year": "2021",
+        "unstructured": "Yu, W., Gao, J., Zhai, X. & Zhou, Y. J. Screening neutral sites for metabolic engineering of methylotrophic yeast Ogataea polymorpha. Synth. Syst. Biotechnol. 6, 63–68 (2021).",
+        "journal-title": "Synth. Syst. Biotechnol."
+      },
+      {
+        "key": "65793_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "127690",
+        "DOI": "10.1016/j.biortech.2022.127690",
+        "volume": "361",
+        "author": "W Yu",
+        "year": "2022",
+        "unstructured": "Yu, W., Cao, X., Gao, J. & Zhou, Y. J. Overproduction of 3-hydroxypropionate in a super yeast chassis. Bioresour. Technol. 361, 127690 (2022).",
+        "journal-title": "Bioresour. Technol."
+      },
+      {
+        "key": "65793_CR24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.202200510",
+        "volume": "18",
+        "author": "C Yan",
+        "year": "2023",
+        "unstructured": "Yan, C. et al. Auxotrophs compromise cell growth and fatty acid production in Saccharomyces cerevisiae. Biotechnol. J. 18, e2200510 (2023).",
+        "journal-title": "Biotechnol. J."
+      },
+      {
+        "key": "65793_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "133",
+        "DOI": "10.1016/j.ymben.2024.07.013",
+        "volume": "85",
+        "author": "S Bachleitner",
+        "year": "2024",
+        "unstructured": "Bachleitner, S., Severinsen, M. M., Lutz, G. & Mattanovich, D. Overexpression of the transcriptional activators Mxr1 and Mit1 enhances lactic acid production on methanol in Komagataella phaffii. Metab. Eng. 85, 133–144 (2024).",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "65793_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "257",
+        "DOI": "10.1007/s10495-009-0453-4",
+        "volume": "15",
+        "author": "T Eisenberg",
+        "year": "2010",
+        "unstructured": "Eisenberg, T., Carmona-Gutierrez, D., Büttner, S., Tavernarakis, N. & Madeo, F. Necrosis in yeast. Apoptosis 15, 257–268 (2010).",
+        "journal-title": "Apoptosis"
+      },
+      {
+        "key": "65793_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "109",
+        "DOI": "10.1111/1567-1364.12112",
+        "volume": "14",
+        "author": "MG Mirisola",
+        "year": "2014",
+        "unstructured": "Mirisola, M. G., Braun, R. J. & Petranovic, D. Approaches to study yeast cell aging and death. FEMS Yeast Res. 14, 109–118 (2014).",
+        "journal-title": "FEMS Yeast Res."
+      },
+      {
+        "key": "65793_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "26",
+        "DOI": "10.1002/elsc.201000151",
+        "volume": "11",
+        "author": "N Richter",
+        "year": "2011",
+        "unstructured": "Richter, N., Zienert, A. & Hummel, W. A single-point mutation enables lactate dehydrogenase from Bacillus subtilis to utilize NAD+ and NADP+ as cofactor. Eng. Life Sci. 11, 26–36 (2011).",
+        "journal-title": "Eng. Life Sci."
+      },
+      {
+        "key": "65793_CR29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1754-6834-7-99",
+        "volume": "7",
+        "author": "SA Angermayr",
+        "year": "2014",
+        "unstructured": "Angermayr, S. A. et al. Exploring metabolic engineering design principles for the photosynthetic production of lactic acid by Synechocystis sp. PCC6803. Biotechnol. Biofuels 7, 99 (2014).",
+        "journal-title": "Biotechnol. Biofuels"
+      },
+      {
+        "key": "65793_CR30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/ncomms12851",
+        "volume": "7",
+        "author": "X Lv",
+        "year": "2016",
+        "unstructured": "Lv, X. et al. Dual regulation of cytoplasmic and mitochondrial acetyl-CoA utilization for improved isoprene production in Saccharomyces cerevisiae. Nat. Commun. 7, 12851 (2016).",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "65793_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "234",
+        "DOI": "10.1016/j.synbio.2024.02.001",
+        "volume": "9",
+        "author": "M Ye",
+        "year": "2024",
+        "unstructured": "Ye, M. et al. Promoter engineering enables precise metabolic regulation towards efficient β-elemene production in Ogataea polymorpha. Synth. Syst. Biotechnol. 9, 234–241 (2024).",
+        "journal-title": "Synth. Syst. Biotechnol."
+      },
+      {
+        "key": "65793_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "10253",
+        "DOI": "10.1021/acscatal.9b03449",
+        "volume": "9",
+        "author": "J Wang",
+        "year": "2019",
+        "unstructured": "Wang, J. et al. High-performance MaZrOx (Ma = Cd, Ga) solid-solution catalysts for CO2 hydrogenation to methanol. ACS Catal. 9, 10253–10259 (2019).",
+        "journal-title": "ACS Catal."
+      },
+      {
+        "key": "65793_CR33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1126/sciadv.1701290",
+        "volume": "3",
+        "author": "J Wang",
+        "year": "2017",
+        "unstructured": "Wang, J. et al. A highly selective and stable ZnO-ZrO2 solid solution catalyst for CO2 hydrogenation to methanol. Sci. Adv. 3, e1701290 (2017).",
+        "journal-title": "Sci. Adv."
+      },
+      {
+        "key": "65793_CR34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-024-54897-5",
+        "volume": "15",
+        "author": "X Yan",
+        "year": "2024",
+        "unstructured": "Yan, X. et al. Paradigm of engineering recalcitrant non-model microorganism with dominant metabolic pathway as a biorefinery chassis. Nat. Commun. 15, 10441 (2024).",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "65793_CR35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-025-60247-w",
+        "volume": "16",
+        "author": "C Zhang",
+        "year": "2025",
+        "unstructured": "Zhang, C. et al. Economic and sustainable revolution to facilitate one-carbon biomanufacturing. Nat. Commun. 16, 4896 (2025).",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "65793_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "258",
+        "DOI": "10.1002/bbb.1734",
+        "volume": "11",
+        "author": "FK Adom",
+        "year": "2016",
+        "unstructured": "Adom, F. K. & Dunn, J. B. Life cycle analysis of corn-stover-derived polymer-grade l-lactic acid and ethyl lactate: greenhouse gas emissions and fossil energy consumption. Biofuel. Bioprod. Bior. 11, 258–268 (2016).",
+        "journal-title": "Biofuel. Bioprod. Bior."
+      },
+      {
+        "key": "65793_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "142410",
+        "DOI": "10.1016/j.cej.2023.142410",
+        "volume": "463",
+        "author": "J Park",
+        "year": "2023",
+        "unstructured": "Park, J. et al. Merging biomass and CO2 utilization; process design and assessment on simultaneous production of lactic acid and formic acid from glycerol and CO2. Chem. Eng. J. 463, 142410 (2023).",
+        "journal-title": "Chem. Eng. J."
+      },
+      {
+        "key": "65793_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "107500",
+        "DOI": "10.1016/j.bej.2020.107500",
+        "volume": "158",
+        "author": "Q Fei",
+        "year": "2020",
+        "unstructured": "Fei, Q. et al. Biological valorization of natural gas for the production of lactic acid: Techno-economic analysis and life cycle assessment. Biochem. Eng. J. 158, 107500 (2020).",
+        "journal-title": "Biochem. Eng. J."
+      },
+      {
+        "key": "65793_CR39",
+        "doi-asserted-by": "publisher",
+        "first-page": "123954",
+        "DOI": "10.1016/j.jclepro.2020.123954",
+        "volume": "277",
+        "author": "R Kumar",
+        "year": "2020",
+        "unstructured": "Kumar, R., Basak, B. & Jeon, B.-H. Sustainable production and purification of succinic acid: A review of membrane-integrated green approach. J. Clean. Prod. 277, 123954 (2020).",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "65793_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "152",
+        "DOI": "10.1016/j.bej.2018.01.020",
+        "volume": "132",
+        "author": "HG Taleghani",
+        "year": "2018",
+        "unstructured": "Taleghani, H. G., Ghoreyshi, A. A. & Najafpour, G. D. Thin film composite nanofiltration membrane for lactic acid production in membrane bioreactor. Biochem. Eng. J. 132, 152–160 (2018).",
+        "journal-title": "Biochem. Eng. J."
+      },
+      {
+        "key": "65793_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "113743",
+        "DOI": "10.1016/j.rser.2023.113743",
+        "volume": "187",
+        "author": "K Vasilakou",
+        "year": "2023",
+        "unstructured": "Vasilakou, K., Nimmegeers, P., Billen, P. & Van Passel, S. Geospatial environmental techno-economic assessment of pretreatment technologies for bioethanol production. Renew. Sust. Energ. Rev. 187, 113743 (2023).",
+        "journal-title": "Renew. Sust. Energ. Rev."
+      },
+      {
+        "key": "65793_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "4482",
+        "DOI": "10.1039/D3GC00244F",
+        "volume": "25",
+        "author": "S-M Ioannidou",
+        "year": "2023",
+        "unstructured": "Ioannidou, S.-M. et al. Techno-economic evaluation and life cycle assessment for sustainable alternative biorefinery concepts using the organic fraction of municipal solid waste. Green. Chem. 25, 4482–4500 (2023).",
+        "journal-title": "Green. Chem."
+      },
+      {
+        "key": "65793_CR43",
+        "unstructured": "ISE, F. Levelized cost of electricity: renewable energy technologies. Fraunhofer Institute for Solar Energy Systems (2024)."
+      },
+      {
+        "key": "65793_CR44",
+        "doi-asserted-by": "publisher",
+        "first-page": "139687",
+        "DOI": "10.1016/j.cej.2022.139687",
+        "volume": "452",
+        "author": "Y Ding",
+        "year": "2023",
+        "unstructured": "Ding, Y. et al. Relay photo/thermal catalysis enables efficient cascade upgrading of sugars to lactic acid: mechanism study and life cycle assessment. Chem. Eng. J. 452, 139687 (2023).",
+        "journal-title": "Chem. Eng. J."
+      },
+      {
+        "key": "65793_CR45",
+        "doi-asserted-by": "publisher",
+        "first-page": "1341",
+        "DOI": "10.1021/acssuschemeng.0c08055",
+        "volume": "9",
+        "author": "Y Li",
+        "year": "2021",
+        "unstructured": "Li, Y. et al. Sustainable lactic acid production from lignocellulosic biomass. ACS Sust. Chem. Eng. 9, 1341–1351 (2021).",
+        "journal-title": "ACS Sust. Chem. Eng."
+      },
+      {
+        "key": "65793_CR46",
+        "doi-asserted-by": "publisher",
+        "first-page": "122946",
+        "DOI": "10.1016/j.biortech.2020.122946",
+        "volume": "303",
+        "author": "ER Pachón",
+        "year": "2020",
+        "unstructured": "Pachón, E. R., Mandade, P. & Gnansounou, E. Conversion of vine shoots into bioethanol and chemicals: prospective LCA of biorefinery concept. Bioresour. technol. 303, 122946 (2020).",
+        "journal-title": "Bioresour. technol."
+      },
+      {
+        "key": "65793_CR47",
+        "doi-asserted-by": "publisher",
+        "first-page": "396",
+        "DOI": "10.1016/j.synbio.2023.06.001",
+        "volume": "8",
+        "author": "A Sarwar",
+        "year": "2023",
+        "unstructured": "Sarwar, A. & Lee, E. Y. Methanol-based biomanufacturing of fuels and chemicals using native and synthetic methylotrophs. Synth. Syst. Biotechnol. 8, 396–415 (2023).",
+        "journal-title": "Synth. Syst. Biotechnol."
+      },
+      {
+        "key": "65793_CR48",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.202400261",
+        "volume": "19",
+        "author": "L Gao",
+        "year": "2024",
+        "unstructured": "Gao, L., Zhang, K., Shen, Y., Cai, P. & Zhou, Y. J. Engineering a versatile yeast platform for sesquiterpene production from glucose or methanol. Biotechnol. J. 19, e2400261 (2024).",
+        "journal-title": "Biotechnol. J."
+      },
+      {
+        "key": "65793_CR49",
+        "doi-asserted-by": "publisher",
+        "first-page": "102168",
+        "DOI": "10.1016/j.isci.2021.102168",
+        "volume": "24",
+        "author": "J Gao",
+        "year": "2021",
+        "unstructured": "Gao, J., Gao, N., Zhai, X. & Zhou, Y. J. Recombination machinery engineering for precise genome editing in methylotrophic yeast Ogataea polymorpha. iScience 24, 102168 (2021).",
+        "journal-title": "iScience"
+      },
+      {
+        "key": "65793_CR50",
+        "doi-asserted-by": "publisher",
+        "first-page": "7791",
+        "DOI": "10.1093/nar/gkab535",
+        "volume": "49",
+        "author": "P Cai",
+        "year": "2021",
+        "unstructured": "Cai, P. et al. Recombination machinery engineering facilitates metabolic engineering of the industrial yeast Pichia pastoris. Nucleic Acids Res 49, 7791–7805 (2021).",
+        "journal-title": "Nucleic Acids Res"
+      },
+      {
+        "key": "65793_CR51",
+        "first-page": "106",
+        "volume": "9",
+        "author": "C Yan",
+        "year": "2022",
+        "unstructured": "Yan, C. et al. Expanding the promoter toolbox for metabolic engineering of methylotrophic yeasts. Appl. Microbiol. Biotechnol. 9, 106 (2022).",
+        "journal-title": "Appl. Microbiol. Biotechnol."
+      },
+      {
+        "key": "65793_CR52",
+        "doi-asserted-by": "publisher",
+        "first-page": "e00340",
+        "DOI": "10.1128/AEM.00340-19",
+        "volume": "85",
+        "author": "T Tapscott",
+        "year": "2019",
+        "unstructured": "Tapscott, T., Guarnieri, M. T., Henard, C. A. & Kelly, R. M. Development of a CRISPR/Cas9 system for Methylococcus capsulatus in vivo gene editing. Appl. Environ. Microb. 85, e00340–00319 (2019).",
+        "journal-title": "Appl. Environ. Microb."
+      },
+      {
+        "key": "65793_CR53",
+        "doi-asserted-by": "publisher",
+        "first-page": "4515",
+        "DOI": "10.1007/s00253-020-10543-w",
+        "volume": "104",
+        "author": "XH Mo",
+        "year": "2020",
+        "unstructured": "Mo, X. H. et al. Establishment of CRISPR interference in Methylorubrum extorquens and application of rapidly mining a new phytoene desaturase involved in carotenoid biosynthesis. Appl. Microbiol. Biotechnol. 104, 4515–4532 (2020).",
+        "journal-title": "Appl. Microbiol. Biotechnol."
+      },
+      {
+        "key": "65793_CR54",
+        "doi-asserted-by": "publisher",
+        "first-page": "5879",
+        "DOI": "10.1007/s00253-019-09907-8",
+        "volume": "103",
+        "author": "K Schultenkämper",
+        "year": "2019",
+        "unstructured": "Schultenkämper, K., Brito, L. F., López, M. G., Brautaset, T. & Wendisch, V. F. Establishment and application of CRISPR interference to affect sporulation, hydrogen peroxide detoxification, and mannitol catabolism in the methylotrophic thermophile Bacillus methanolicus. Appl. Microbiol. Biotechnol. 103, 5879–5889 (2019).",
+        "journal-title": "Appl. Microbiol. Biotechnol."
+      },
+      {
+        "key": "65793_CR55",
+        "doi-asserted-by": "publisher",
+        "first-page": "933",
+        "DOI": "10.1016/j.cell.2020.07.010",
+        "volume": "182",
+        "author": "FY Chen",
+        "year": "2020",
+        "unstructured": "Chen, F. Y., Jung, H. W., Tsuei, C. Y. & Liao, J. C. Converting Escherichia coli to a synthetic methylotroph growing solely on methanol. Cell 182, 933–946 (2020).",
+        "journal-title": "Cell"
+      },
+      {
+        "key": "65793_CR56",
+        "doi-asserted-by": "publisher",
+        "first-page": "435",
+        "DOI": "10.1038/s41929-023-00957-w",
+        "volume": "6",
+        "author": "C Zhan",
+        "year": "2023",
+        "unstructured": "Zhan, C. et al. Reprogramming methanol utilization pathways to convert Saccharomyces cerevisiae to a synthetic methylotroph. Nat. Catal. 6, 435–450 (2023).",
+        "journal-title": "Nat. Catal."
+      },
+      {
+        "key": "65793_CR57",
+        "doi-asserted-by": "publisher",
+        "first-page": "560",
+        "DOI": "10.1038/s41929-024-01137-0",
+        "volume": "7",
+        "author": "MA Reiter",
+        "year": "2024",
+        "unstructured": "Reiter, M. A. et al. A synthetic methylotrophic Escherichia coli as a chassis for bioproduction from methanol. Nat. Catal. 7, 560–573 (2024).",
+        "journal-title": "Nat. Catal."
+      },
+      {
+        "key": "65793_CR58",
+        "doi-asserted-by": "publisher",
+        "first-page": "220",
+        "DOI": "10.1016/j.ymben.2018.07.011",
+        "volume": "49",
+        "author": "P Tuyishime",
+        "year": "2018",
+        "unstructured": "Tuyishime, P. et al. Engineering Corynebacterium glutamicum for methanol-dependent growth and glutamate production. Metab. Eng. 49, 220–231 (2018).",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "65793_CR59",
+        "doi-asserted-by": "publisher",
+        "first-page": "37",
+        "DOI": "10.1007/s11274-019-2610-4",
+        "volume": "35",
+        "author": "R Yamada",
+        "year": "2019",
+        "unstructured": "Yamada, R., Ogura, K., Kimoto, Y. & Ogino, H. Toward the construction of a technology platform for chemicals production from methanol: D-lactic acid production from methanol by an engineered yeast Pichia pastoris. World J. Microb. Biot. 35, 37 (2019).",
+        "journal-title": "World J. Microb. Biot."
+      },
+      {
+        "key": "65793_CR60",
+        "doi-asserted-by": "publisher",
+        "first-page": "1223726",
+        "DOI": "10.3389/fbioe.2023.1223726",
+        "volume": "11",
+        "author": "K Wefelmeier",
+        "year": "2023",
+        "unstructured": "Wefelmeier, K. et al. Engineering the methylotrophic yeast Ogataea polymorpha for lactate production from methanol. Front. Bioeng. Biotechnol. 11, 1223726 (2023).",
+        "journal-title": "Front. Bioeng. Biotechnol."
+      },
+      {
+        "key": "65793_CR61",
+        "doi-asserted-by": "publisher",
+        "first-page": "494",
+        "DOI": "10.1111/j.1365-2958.2007.05801.x",
+        "volume": "65",
+        "author": "CO Morton",
+        "year": "2007",
+        "unstructured": "Morton, C. O., Dos Santos, S. C. & Coote, P. An amphibian-derived, cationic, α-helical antimicrobial peptide kills yeast by caspase-independent but AIF-dependent programmed cell death. Mol. Microbiol. 65, 494–507 (2007).",
+        "journal-title": "Mol. Microbiol."
+      },
+      {
+        "key": "65793_CR62",
+        "doi-asserted-by": "publisher",
+        "first-page": "3009",
+        "DOI": "10.1093/jxb/ern157",
+        "volume": "59",
+        "author": "H Takahashi",
+        "year": "2008",
+        "unstructured": "Takahashi, H., Uchimiya, H. & Hihara, Y. Difference in metabolite levels between photoautotrophic and photomixotrophic cultures of Synechocystis sp. PCC 6803 examined by capillary electrophoresis electrospray ionization mass spectrometry. J. Exp. Bot. 59, 3009–3018 (2008).",
+        "journal-title": "J. Exp. Bot."
+      },
+      {
+        "key": "65793_CR63",
+        "doi-asserted-by": "publisher",
+        "first-page": "107841",
+        "DOI": "10.1016/j.biotechadv.2021.107841",
+        "volume": "53",
+        "author": "T Tong",
+        "year": "2021",
+        "unstructured": "Tong, T. et al. Engineering microbial metabolic energy homeostasis for improved bioproduction. Biotechnol. Adv. 53, 107841 (2021).",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "65793_CR64",
+        "doi-asserted-by": "publisher",
+        "first-page": "520",
+        "DOI": "10.1038/s41589-022-01014-6",
+        "volume": "18",
+        "author": "R Chen",
+        "year": "2022",
+        "unstructured": "Chen, R. et al. Engineering cofactor supply and recycling to drive phenolic acid biosynthesis in yeast. Nat. Chem. Biol. 18, 520–529 (2022).",
+        "journal-title": "Nat. Chem. Biol."
+      },
+      {
+        "key": "65793_CR65",
+        "doi-asserted-by": "publisher",
+        "first-page": "15368",
+        "DOI": "10.1021/jacs.6b07394",
+        "volume": "138",
+        "author": "YJ Zhou",
+        "year": "2016",
+        "unstructured": "Zhou, Y. J. et al. Harnessing yeast peroxisomes for biosynthesis of fatty-acid-derived biofuels and chemicals with relieved side-pathway competition. J. Am. Chem. Soc. 138, 15368–15377 (2016).",
+        "journal-title": "J. Am. Chem. Soc."
+      },
+      {
+        "key": "65793_CR66",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.202300710",
+        "volume": "19",
+        "author": "R Hou",
+        "year": "2024",
+        "unstructured": "Hou, R. et al. Proteomic analysis reveals that the co-ordination of cytosolic and mitochondrial pathways is beneficial for sabinene biosynthesis in engineered Saccharomyces cerevisiae. Biotechnol. J. 19, e2300710 (2024).",
+        "journal-title": "Biotechnol. J."
+      },
+      {
+        "key": "65793_CR67",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Li, Y. D., Yan, Y. L., Chen, J. H., Zhang, Z. & Hu, W. Enhancement effect of l-cysteine on lactic acid fermentation production. Biotechnol. J. 18, e2300110 (2023).",
+        "DOI": "10.1002/biot.202300110"
+      },
+      {
+        "key": "65793_CR68",
+        "doi-asserted-by": "publisher",
+        "first-page": "86",
+        "DOI": "10.1038/nature06450",
+        "volume": "451",
+        "author": "S Atsumi",
+        "year": "2008",
+        "unstructured": "Atsumi, S., Hanai, T. & Liao, J. C. Non-fermentative pathways for synthesis of branched-chain higher alcohols as biofuels. Nature 451, 86–89 (2008).",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "65793_CR69",
+        "doi-asserted-by": "publisher",
+        "first-page": "501",
+        "DOI": "10.1002/yea.320080703",
+        "volume": "8",
+        "author": "C Verduyn",
+        "year": "1992",
+        "unstructured": "Verduyn, C., Postma, E., Scheffers, W. & Dijken, J. Effect of benzoic acid on metabolic fluxes in yeasts: a continuous-culture study on the regulation of respiration and alcohol fermentation. Yeast 8, 501–517 (1992).",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "65793_CR70",
+        "doi-asserted-by": "publisher",
+        "first-page": "1246",
+        "DOI": "10.1021/acssuschemeng.1c07210",
+        "volume": "10",
+        "author": "A Kruschitz",
+        "year": "2022",
+        "unstructured": "Kruschitz, A. & Nidetzky, B. Biocatalytic Production of 2-α-d-glucosyl-glycerol for functional ingredient use: integrated process design and techno-economic assessment. ACS Sustain. Chem. Eng. 10, 1246–1255 (2022).",
+        "journal-title": "ACS Sustain. Chem. Eng."
+      },
+      {
+        "key": "65793_CR71",
+        "doi-asserted-by": "publisher",
+        "first-page": "119940",
+        "DOI": "10.1016/j.renene.2024.119940",
+        "volume": "222",
+        "author": "S Chong",
+        "year": "2024",
+        "unstructured": "Chong, S., Wu, J. & Chang, I. S. Cost accounting and economic competitiveness evaluation of photovoltaic power generation in China— based on the system levelized cost of electricity. Renew. Energ. 222, 119940 (2024).",
+        "journal-title": "Renew. Energ."
+      },
+      {
+        "key": "65793_CR72",
+        "doi-asserted-by": "publisher",
+        "first-page": "150242",
+        "DOI": "10.1016/j.cej.2024.150242",
+        "volume": "486",
+        "author": "C Zhang",
+        "year": "2024",
+        "unstructured": "Zhang, C. et al. An upcycling bioprocess for sustainable aviation fuel production from food waste-derived greenhouse gases: life cycle assessment and techno-economic analysis. Chem. Eng. J. 486, 150242 (2024).",
+        "journal-title": "Chem. Eng. J."
+      },
+      {
+        "key": "65793_CR73",
+        "doi-asserted-by": "publisher",
+        "first-page": "3347",
+        "DOI": "10.1016/j.joule.2024.09.007",
+        "volume": "8",
+        "author": "X Wei",
+        "year": "2024",
+        "unstructured": "Wei, X. et al. Comparative life cycle analysis of electrolyzer technologies for hydrogen production: Manufacturing and operations. Joule 8, 3347–3372 (2024).",
+        "journal-title": "Joule"
+      },
+      {
+        "key": "65793_CR74",
+        "doi-asserted-by": "publisher",
+        "first-page": "2199",
+        "DOI": "10.1007/s11367-021-01984-0",
+        "volume": "26",
+        "author": "W Ijassi",
+        "year": "2021",
+        "unstructured": "Ijassi, W., Ben Rejeb, H. & Zwolinski, P. Environmental impact evaluation of co-products: decision-aid tool for allocation in LCA. Int. J. Life Cycle Ass. 26, 2199–2214 (2021).",
+        "journal-title": "Int. J. Life Cycle Ass."
+      },
+      {
+        "key": "65793_CR75",
+        "doi-asserted-by": "publisher",
+        "first-page": "131",
+        "DOI": "10.1016/j.ymben.2021.09.010",
+        "volume": "68",
+        "author": "K Shabestary",
+        "year": "2021",
+        "unstructured": "Shabestary, K. et al. Cycling between growth and production phases increases cyanobacteria bioproduction of lactate. Metab. Eng. 68, 131–141 (2021).",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "65793_CR76",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/srep09777",
+        "volume": "5",
+        "author": "C Li",
+        "year": "2015",
+        "unstructured": "Li, C. et al. Enhancing the light-driven production of D-lactate by engineering cyanobacterium using a combinational strategy. Sci. Rep. 5, 9777 (2015).",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "65793_CR77",
+        "doi-asserted-by": "publisher",
+        "first-page": "379",
+        "DOI": "10.1007/s10295-018-2035-3",
+        "volume": "45",
+        "author": "S Garg",
+        "year": "2018",
+        "unstructured": "Garg, S., Clomburg, J. M. & Gonzalez, R. A modular approach for high-flux lactic acid production from methane in an industrial medium using engineered Methylomicrobium buryatense 5GB1. J. Ind. Microbiol. Biot. 45, 379–391 (2018).",
+        "journal-title": "J. Ind. Microbiol. Biot."
+      },
+      {
+        "key": "65793_CR78",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s13068-019-1574-9",
+        "volume": "12",
+        "author": "JK Lee",
+        "year": "2019",
+        "unstructured": "Lee, J. K. et al. Efficient production of d-lactate from methane in a lactate-tolerant strain of Methylomonas sp. DH-1 generated by adaptive laboratory evolution. Biotechnol. Biofuels 12, 234 (2019).",
+        "journal-title": "Biotechnol. Biofuels"
+      }
+    ],
+    "container-title": [
+      "Nature Communications"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41467-025-65793-x.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41467-025-65793-x",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41467-025-65793-x.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          14
+        ]
+      ],
+      "date-time": "2026-09-14T13:02:19Z",
+      "timestamp": 1789390939000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41467-025-65793-x"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          28
+        ]
+      ]
+    },
+    "references-count": 78,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "65793"
+    ],
+    "URL": "https://doi.org/10.1038/s41467-025-65793-x",
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.21203/rs.3.rs-6079167/v1",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "2041-1723"
+    ],
+    "issn-type": [
+      {
+        "value": "2041-1723",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          28
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "21 February 2025",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "22 October 2025",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "28 November 2025",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "14 September 2026",
+        "order": 5,
+        "name": "change_date",
+        "label": "Change Date",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "Update",
+        "order": 6,
+        "name": "change_type",
+        "label": "Change Type",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "In the version of Supplementary Fig. 3a initially published alongside this article, mean values (s.d.) were accidentally included as data points in the figure plot, and the figure legend originally stated the data were derived from 3, not 2, independent replicates. The figure, legend and Source Data are now amended in the HTML version of the article.",
+        "order": 7,
+        "name": "change_details",
+        "label": "Change Details",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "A patent application (2024118050174) to protect the production of L-lactate from methanol in\n                      O. polymorpha\n                      has been filed by the Dalian Institute of Chemical Physics, Chinese Academy of Sciences, with Y.J.Z., W.Y., and J.G. named as inventors. The remaining authors declare no competing interests.",
+        "order": 1,
+        "name": "Ethics",
+        "label": "Competing interests",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Ethics"
+        }
+      }
+    ],
+    "article-number": "10756"
+  }
+}

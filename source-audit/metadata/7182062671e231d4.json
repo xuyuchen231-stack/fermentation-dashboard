@@ -1,0 +1,562 @@
+{
+  "doi": "10.1093/bioinformatics/btag230",
+  "api_url": "https://api.crossref.org/works/10.1093%2Fbioinformatics%2Fbtag230",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2026-12-09T03:02:29Z",
+      "timestamp": 1796785349982,
+      "version": "4.11.3"
+    },
+    "reference-count": 23,
+    "publisher": "Oxford University Press (OUP)",
+    "issue": "5",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              9
+            ]
+          ],
+          "date-time": "2026-05-09T00:00:00Z",
+          "timestamp": 1778284800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 8,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "EU HORIZON BIOS program",
+        "award": [
+          "101070281"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "101070281"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          3
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:sec>\n                    <jats:title>Summary</jats:title>\n                    <jats:p>This study presents dAMN, a genome-scale neural–mechanistic hybrid model that combines neural networks with dynamic flux balance analysis to predict bacterial growth dynamics across diverse nutrient environments. Using a residual network architecture, dAMN predicts reaction fluxes and lag-phase parameters from initial medium composition, then integrates these predictions under stoichiometric constraints derived from genome-scale metabolic models. Trained on Escherichia coli and Pseudomonas putida growth datasets across combinatorial media, dAMN accurately forecasts temporal growth dynamics and generalizes to unseen media conditions, with mean R² ≥ 0.9. The model also reproduces biologically relevant behaviors including substrate depletion, acetate overflow, and diauxic shifts, while explicitly modeling lag phases usually absent from standard dFBA.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Availability and implementation</jats:title>\n                    <jats:p>The dAMN software, associated models, and datasets are available at https://github.com/brsynth/dAMN-main-release and via Zenodo DOI: 10.5281/zenodo.17908125.</jats:p>\n                  </jats:sec>",
+    "DOI": "10.1093/bioinformatics/btag230",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          6
+        ]
+      ],
+      "date-time": "2026-05-06T11:45:07Z",
+      "timestamp": 1778067907000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 5,
+    "title": [
+      "dAMN: a genome-scale neural-mechanistic hybrid model to predict bacterial growth dynamics"
+    ],
+    "prefix": "10.1093",
+    "volume": "42",
+    "author": [
+      {
+        "given": "Jean-Loup",
+        "family": "Faulon",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University Paris Saclay, INRAE, AgroParisTech, MICALIS Institute , Jouy-en-Josas, 78350,",
+            "place": [
+              "France"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Danilo",
+        "family": "Dursoniah",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University Paris Saclay, INRAE, AgroParisTech, MICALIS Institute , Jouy-en-Josas, 78350,",
+            "place": [
+              "France"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Paul",
+        "family": "Ahavi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University Paris Saclay, INRAE, AgroParisTech, MICALIS Institute , Jouy-en-Josas, 78350,",
+            "place": [
+              "France"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Antoine",
+        "family": "Raynal",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bioprocess Engineering Group, Wageningen University & Research , Wageningen, 6700 AA,",
+            "place": [
+              "The Netherlands"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5568-345X",
+        "authenticated-orcid": false,
+        "given": "Enrique",
+        "family": "Asin-Garcia",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bioprocess Engineering Group, Wageningen University & Research , Wageningen, 6700 AA,",
+            "place": [
+              "The Netherlands"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "286",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          8
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "2026052023565168500_btag230-B1",
+        "doi-asserted-by": "publisher",
+        "first-page": "108444",
+        "DOI": "10.1016/j.compchemeng.2023.108444",
+        "article-title": "Model predictive control of a fermenter using dynamic flux balance analysis coupled with convolutional neural networks",
+        "volume": "179",
+        "author": "Dehkordi",
+        "year": "2023",
+        "journal-title": "Comput Chem Eng"
+      },
+      {
+        "key": "2026052023565168500_btag230-B2",
+        "doi-asserted-by": "publisher",
+        "first-page": "4669",
+        "DOI": "10.1038/s41467-023-40380-0",
+        "article-title": "A neural-mechanistic hybrid approach improving the predictive power of genome-scale metabolic models",
+        "volume": "14",
+        "author": "Faure",
+        "year": "2023",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "2026052023565168500_btag230-B3",
+        "doi-asserted-by": "publisher",
+        "first-page": "165",
+        "DOI": "10.1186/s13068-016-0556-4",
+        "article-title": "Dynamic flux balance modeling to increase the production of high-value compounds in green microalgae",
+        "volume": "9",
+        "author": "Flassig",
+        "year": "2016",
+        "journal-title": "Biotechnol Biofuels"
+      },
+      {
+        "key": "2026052023565168500_btag230-B4",
+        "doi-asserted-by": "publisher",
+        "first-page": "183",
+        "DOI": "10.1016/j.ymben.2024.02.012",
+        "article-title": "COSMIC-dFBA: a novel multi-scale hybrid framework for bioprocess modeling",
+        "volume": "82",
+        "author": "Gopalakrishnan",
+        "year": "2024",
+        "journal-title": "Metab Eng"
+      },
+      {
+        "key": "2026052023565168500_btag230-B5",
+        "doi-asserted-by": "publisher",
+        "first-page": "770",
+        "DOI": "10.1109/CVPR.2016.90",
+        "author": "He",
+        "year": "2016"
+      },
+      {
+        "key": "2026052023565168500_btag230-B6",
+        "doi-asserted-by": "publisher",
+        "first-page": "e0280077",
+        "DOI": "10.1371/journal.pone.0280077",
+        "article-title": "A study of a diauxic growth experiment using an expanded dynamic flux balance framework",
+        "volume": "18",
+        "author": "Karlsen",
+        "year": "2023",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "2026052023565168500_btag230-B7",
+        "doi-asserted-by": "publisher",
+        "first-page": "1331",
+        "DOI": "10.1016/s0006-3495(02)73903-9",
+        "article-title": "Dynamic flux balance analysis of diauxic growth in Escherichia coli",
+        "volume": "83",
+        "author": "Mahadevan",
+        "year": "2002",
+        "journal-title": "Biophys J"
+      },
+      {
+        "key": "2026052023565168500_btag230-B8",
+        "doi-asserted-by": "publisher",
+        "first-page": "e63661",
+        "DOI": "10.7554/eLife.63661",
+        "article-title": "Control and regulation of acetate overflow in Escherichia coli",
+        "volume": "10",
+        "author": "Millard",
+        "year": "2021",
+        "journal-title": "eLife"
+      },
+      {
+        "key": "2026052023565168500_btag230-B9",
+        "doi-asserted-by": "publisher",
+        "first-page": "e0161524",
+        "DOI": "10.1128/msystems.01615-24",
+        "article-title": "An integrated multiphase dynamic genome-scale model explains batch fermentations led by species of the Saccharomyces genus",
+        "volume": "10",
+        "author": "Moimenta",
+        "year": "2025",
+        "journal-title": "mSystems"
+      },
+      {
+        "key": "2026052023565168500_btag230-B10",
+        "doi-asserted-by": "publisher",
+        "first-page": "904",
+        "DOI": "10.1038/nbt.3956",
+        "article-title": "iML1515, a knowledgebase that computes Escherichia coli traits",
+        "volume": "35",
+        "author": "Monk",
+        "year": "2017",
+        "journal-title": "Nat Biotechnol"
+      },
+      {
+        "key": "2026052023565168500_btag230-B11",
+        "doi-asserted-by": "publisher",
+        "first-page": "841",
+        "DOI": "10.1007/s00449-025-03147-z",
+        "article-title": "Hybrid dynamic flux balance modeling approach for bioprocesses: an E. coli case study",
+        "volume": "48",
+        "author": "Negahban",
+        "year": "2025",
+        "journal-title": "Bioprocess Biosyst Eng"
+      },
+      {
+        "key": "2026052023565168500_btag230-B12",
+        "doi-asserted-by": "publisher",
+        "first-page": "245",
+        "DOI": "10.1038/nbt.1614",
+        "article-title": "What is flux balance analysis?",
+        "volume": "28",
+        "author": "Orth",
+        "year": "2010",
+        "journal-title": "Nat Biotechnol"
+      },
+      {
+        "key": "2026052023565168500_btag230-B13",
+        "doi-asserted-by": "publisher",
+        "first-page": "686",
+        "DOI": "10.1016/j.jcp.2018.10.045",
+        "article-title": "Physics-informed neural networks: a deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+        "volume": "378",
+        "author": "Raissi",
+        "year": "2019",
+        "journal-title": "J Comput Phys"
+      },
+      {
+        "key": "2026052023565168500_btag230-B14",
+        "doi-asserted-by": "publisher",
+        "author": "Rathod",
+        "year": "2024",
+        "DOI": "10.48550/ARXIV.2410.14426"
+      },
+      {
+        "key": "2026052023565168500_btag230-B15",
+        "doi-asserted-by": "publisher",
+        "first-page": "935",
+        "DOI": "10.15252/msb.20167411",
+        "article-title": "Improving the phenotype predictions of a yeast genome-scale metabolic model by incorporating enzymatic constraints",
+        "volume": "13",
+        "author": "Sánchez",
+        "year": "2017",
+        "journal-title": "Mol Syst Biol"
+      },
+      {
+        "key": "2026052023565168500_btag230-B16",
+        "doi-asserted-by": "publisher",
+        "first-page": "6042",
+        "DOI": "10.1038/s41598-025-89997-9",
+        "article-title": "Coupling flux balance analysis with reactive transport modeling through machine learning for rapid and stable simulation of microbial metabolic switching",
+        "volume": "15",
+        "author": "Song",
+        "year": "2025",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "2026052023565168500_btag230-B17",
+        "doi-asserted-by": "publisher",
+        "first-page": "92",
+        "DOI": "10.1038/msb4100131",
+        "article-title": "Metabolic modeling of a mutualistic microbial community",
+        "volume": "3",
+        "author": "Stolyar",
+        "year": "2007",
+        "journal-title": "Mol Syst Biol"
+      },
+      {
+        "key": "2026052023565168500_btag230-B18",
+        "doi-asserted-by": "publisher",
+        "first-page": "167",
+        "DOI": "10.1186/1752-0509-5-167",
+        "article-title": "A computational exploration of bacterial metabolic diversity identifying metabolic interactions and growth-efficient strain communities",
+        "volume": "5",
+        "author": "Tzamali",
+        "year": "2011",
+        "journal-title": "BMC Syst Biol"
+      },
+      {
+        "key": "2026052023565168500_btag230-B19",
+        "doi-asserted-by": "publisher",
+        "first-page": "3724",
+        "DOI": "10.1128/aem.60.10.3724-3731.1994",
+        "article-title": "Stoichiometric flux balance models quantitatively predict growth and metabolic by-product secretion in wild-type Escherichia coli W3110",
+        "volume": "60",
+        "author": "Varma",
+        "year": "1994",
+        "journal-title": "Appl Environ Microbiol"
+      },
+      {
+        "key": "2026052023565168500_btag230-B20",
+        "doi-asserted-by": "publisher",
+        "first-page": "469",
+        "DOI": "10.1016/j.jtbi.2014.10.035",
+        "article-title": "Dynamic optimization of metabolic networks coupled with gene expression",
+        "volume": "365",
+        "author": "Waldherr",
+        "year": "2015",
+        "journal-title": "J Theor Biol"
+      },
+      {
+        "key": "2026052023565168500_btag230-B21",
+        "doi-asserted-by": "publisher",
+        "first-page": "347",
+        "DOI": "10.1038/s41564-022-01310-w",
+        "article-title": "Enzyme expression kinetics by Escherichia coli during transition from rich to minimal media depends on proteome reserves",
+        "volume": "8",
+        "author": "Wu",
+        "year": "2023",
+        "journal-title": "Nat Microbiol"
+      },
+      {
+        "key": "2026052023565168500_btag230-B22",
+        "doi-asserted-by": "publisher",
+        "first-page": "e1007575",
+        "DOI": "10.1371/journal.pcbi.1007575",
+        "article-title": "Systems biology informed deep learning for inferring parameters and hidden dynamics",
+        "volume": "16",
+        "author": "Yazdani",
+        "year": "2020",
+        "journal-title": "PLoS Comput Biol"
+      },
+      {
+        "key": "2026052023565168500_btag230-B23",
+        "doi-asserted-by": "publisher",
+        "first-page": "3354",
+        "DOI": "10.1038/s41467-019-11331-5",
+        "article-title": "Regulatory mechanisms underlying coordination of amino acid and glucose catabolism in Escherichia coli",
+        "volume": "10",
+        "author": "Zampieri",
+        "year": "2019",
+        "journal-title": "Nat Commun"
+      }
+    ],
+    "container-title": [
+      "Bioinformatics"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://academic.oup.com/bioinformatics/advance-article-pdf/doi/10.1093/bioinformatics/btag230/68257180/btag230.pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://academic.oup.com/bioinformatics/article-pdf/42/5/btag230/68257180/btag230.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://academic.oup.com/bioinformatics/article-pdf/42/5/btag230/68257180/btag230.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          21
+        ]
+      ],
+      "date-time": "2026-05-21T03:57:06Z",
+      "timestamp": 1779335826000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag230/8674704"
+      }
+    },
+    "subtitle": [],
+    "editor": [
+      {
+        "given": "Anthony",
+        "family": "Mathelier",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "editor"
+          }
+        ]
+      }
+    ],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5
+        ]
+      ]
+    },
+    "references-count": 23,
+    "journal-issue": {
+      "issue": "5",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1093/bioinformatics/btag230",
+    "relation": {},
+    "ISSN": [
+      "1367-4803",
+      "1367-4811"
+    ],
+    "issn-type": [
+      {
+        "value": "1367-4803",
+        "type": "print"
+      },
+      {
+        "value": "1367-4811",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published-other": {
+      "date-parts": [
+        [
+          2026,
+          5
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          5
+        ]
+      ]
+    },
+    "article-number": "btag230"
+  }
+}

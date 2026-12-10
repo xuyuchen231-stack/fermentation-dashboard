@@ -1,0 +1,1133 @@
+{
+  "doi": "10.1371/journal.pone.0262450",
+  "api_url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0262450",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          19
+        ]
+      ],
+      "date-time": "2026-11-19T04:33:34Z",
+      "timestamp": 1795062814629,
+      "version": "4.10.2"
+    },
+    "reference-count": 61,
+    "publisher": "Public Library of Science (PLoS)",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2022,
+              1,
+              27
+            ]
+          ],
+          "date-time": "2022-01-27T00:00:00Z",
+          "timestamp": 1643241600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100005416",
+        "name": "Norges Forskningsråd",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "294605"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "294605"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100005416",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100005416",
+        "name": "Norges Forskningsråd",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "269084"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "269084"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100005416",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100005416",
+        "name": "Norges Forskningsråd",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "269432"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "269432"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100005416",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "name": "European Research Area in Industrial Biotechnology 2",
+        "award": [
+          "271585"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "271585"
+            ]
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100009123",
+        "name": "Norges Teknisk-Naturvitenskapelige Universitet",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100009123",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100009123",
+        "name": "Norges Teknisk-Naturvitenskapelige Universitet",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100009123",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100009123",
+        "name": "Norges Teknisk-Naturvitenskapelige Universitet",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100009123",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "www.plosone.org"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "PLoS ONE"
+    ],
+    "abstract": "<jats:p>\n                    Genome-scale metabolic models (GEMs) are mathematical representations of metabolism that allow for\n                    <jats:italic>in silico</jats:italic>\n                    simulation of metabolic phenotypes and capabilities. A prerequisite for these predictions is an accurate representation of the biomolecular composition of the cell necessary for replication and growth, implemented in GEMs as the so-called biomass objective function (BOF). The BOF contains the metabolic precursors required for synthesis of the cellular macro- and micromolecular constituents (e.g. protein, RNA, DNA), and its composition is highly dependent on the particular organism, strain, and growth condition. Despite its critical role, the BOF is rarely constructed using specific measurements of the modeled organism, drawing the validity of this approach into question. Thus, there is a need to establish robust and reliable protocols for experimental condition-specific biomass determination. Here, we address this challenge by presenting a general pipeline for biomass quantification, evaluating its performance on\n                    <jats:italic>Escherichia coli</jats:italic>\n                    K-12 MG1655 sampled during balanced exponential growth under controlled conditions in a batch-fermentor set-up. We significantly improve both the coverage and molecular resolution compared to previously published workflows, quantifying 91.6% of the biomass. Our measurements display great correspondence with previously reported measurements, and we were also able to detect subtle characteristics specific to the particular\n                    <jats:italic>E. coli</jats:italic>\n                    strain. Using the modified\n                    <jats:italic>E. coli</jats:italic>\n                    GEM\n                    <jats:italic>i</jats:italic>\n                    ML1515a, we compare the feasible flux ranges of our experimentally determined BOF with the original BOF, finding that the changes in BOF coefficients considerably affect the attainable fluxes at the genome-scale.\n                  </jats:p>",
+    "DOI": "10.1371/journal.pone.0262450",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          27
+        ]
+      ],
+      "date-time": "2022-01-27T13:38:57Z",
+      "timestamp": 1643290737000
+    },
+    "page": "e0262450",
+    "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 35,
+    "title": [
+      "Experimental determination of Escherichia coli biomass composition for constraint-based metabolic modeling"
+    ],
+    "prefix": "10.1371",
+    "volume": "17",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-2511-1052",
+        "authenticated-orcid": true,
+        "given": "Vetle",
+        "family": "Simensen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6763-6551",
+        "authenticated-orcid": true,
+        "given": "Christian",
+        "family": "Schulz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emil",
+        "family": "Karlsen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Signe",
+        "family": "Bråtelund",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Idun",
+        "family": "Burgos",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lilja Brekke",
+        "family": "Thorfinnsdottir",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Laura",
+        "family": "García-Calvo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Per",
+        "family": "Bruheim",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Eivind",
+        "family": "Almaas",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "340",
+    "published-online": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          27
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "issue": "1",
+        "key": "pone.0262450.ref001",
+        "doi-asserted-by": "crossref",
+        "first-page": "721",
+        "DOI": "10.1146/annurev-cellbio-100109-104122",
+        "article-title": "A Decade of Systems Biology",
+        "volume": "26",
+        "author": "HY Chuang",
+        "year": "2010",
+        "journal-title": "Annual Review of Cell and Developmental Biology"
+      },
+      {
+        "issue": "5560",
+        "key": "pone.0262450.ref002",
+        "doi-asserted-by": "crossref",
+        "first-page": "1662",
+        "DOI": "10.1126/science.1069492",
+        "article-title": "Systems biology: A brief overview",
+        "volume": "295",
+        "author": "H Kitano",
+        "year": "2002",
+        "journal-title": "Science"
+      },
+      {
+        "issue": "2",
+        "key": "pone.0262450.ref003",
+        "doi-asserted-by": "crossref",
+        "first-page": "107",
+        "DOI": "10.1038/nrg3643",
+        "article-title": "Constraint-based models predict metabolic and associated cellular functions",
+        "volume": "15",
+        "author": "A Bordbar",
+        "year": "2014",
+        "journal-title": "Nature Reviews Genetics"
+      },
+      {
+        "issue": "11",
+        "key": "pone.0262450.ref004",
+        "doi-asserted-by": "crossref",
+        "first-page": "886",
+        "DOI": "10.1038/nrmicro1023",
+        "article-title": "Genome-scale models of microbial cells: Evaluating the consequences of constraints",
+        "volume": "2",
+        "author": "ND Price",
+        "year": "2004",
+        "journal-title": "Nature Reviews Microbiology"
+      },
+      {
+        "issue": "10",
+        "key": "pone.0262450.ref005",
+        "doi-asserted-by": "crossref",
+        "first-page": "994",
+        "DOI": "10.1038/nbt1094-994",
+        "article-title": "Metabolic flux balancing: Basic concepts, scientific and practical use",
+        "volume": "12",
+        "author": "A Varma",
+        "year": "1994",
+        "journal-title": "Bio/Technology"
+      },
+      {
+        "issue": "1",
+        "key": "pone.0262450.ref006",
+        "doi-asserted-by": "crossref",
+        "first-page": "320",
+        "DOI": "10.1038/msb.2009.77",
+        "article-title": "Applications of genome scale metabolic reconstructions",
+        "volume": "5",
+        "author": "MA Oberhardt",
+        "year": "2009",
+        "journal-title": "Molecular Systems Biology"
+      },
+      {
+        "issue": "3",
+        "key": "pone.0262450.ref007",
+        "doi-asserted-by": "crossref",
+        "first-page": "245",
+        "DOI": "10.1038/nbt.1614",
+        "article-title": "What is flux balance analysis?",
+        "volume": "28",
+        "author": "JD Orth",
+        "year": "2010",
+        "journal-title": "Nature Biotechnology"
+      },
+      {
+        "issue": "1",
+        "key": "pone.0262450.ref008",
+        "doi-asserted-by": "crossref",
+        "first-page": "119",
+        "DOI": "10.1038/msb4100162",
+        "article-title": "Systematic evaluation of objective functions for predicting intracellular fluxes in Escherichia coli",
+        "volume": "3",
+        "author": "R Schuetz",
+        "year": "2007",
+        "journal-title": "Molecular Systems Biology"
+      },
+      {
+        "issue": "3",
+        "key": "pone.0262450.ref009",
+        "doi-asserted-by": "crossref",
+        "first-page": "344",
+        "DOI": "10.1016/j.mib.2010.03.003",
+        "article-title": "The biomass objective function",
+        "volume": "13",
+        "author": "AM Feist",
+        "year": "2010",
+        "journal-title": "Current Opinion in Microbiology"
+      },
+      {
+        "issue": "22",
+        "key": "pone.0262450.ref010",
+        "doi-asserted-by": "crossref",
+        "first-page": "3603",
+        "DOI": "10.1093/bioinformatics/btx453",
+        "article-title": "Standardizing biomass reactions and ensuring complete mass balance in genome-scale metabolic models",
+        "volume": "33",
+        "author": "SHJ Chan",
+        "year": "2017",
+        "journal-title": "Bioinformatics"
+      },
+      {
+        "issue": "1",
+        "key": "pone.0262450.ref011",
+        "article-title": "Modulation of Chemical Composition and Other Parameters of the Cell at Different Exponential Growth Rates",
+        "volume": "3",
+        "author": "PP Dennis",
+        "year": "2008",
+        "journal-title": "EcoSal Plus"
+      },
+      {
+        "issue": "3",
+        "key": "pone.0262450.ref012",
+        "doi-asserted-by": "crossref",
+        "first-page": "592",
+        "DOI": "10.1099/00221287-19-3-592",
+        "article-title": "Dependency on Medium and Temperature of Cell Size and Chemical Composition during Balanced Growth of Salmonella typhimurium",
+        "volume": "19",
+        "author": "M Schaechter",
+        "year": "1958",
+        "journal-title": "Journal of General Microbiology"
+      },
+      {
+        "issue": "2",
+        "key": "pone.0262450.ref013",
+        "doi-asserted-by": "crossref",
+        "first-page": "369",
+        "DOI": "10.1002/bit.22802",
+        "article-title": "Genome-derived minimal metabolic models for Escherichia coli MG1655 with estimated in vivo respiratory ATP stoichiometry",
+        "volume": "107",
+        "author": "H Taymaz-Nikerel",
+        "year": "2010",
+        "journal-title": "Biotechnology and Bioengineering"
+      },
+      {
+        "key": "pone.0262450.ref014",
+        "article-title": "High quality genome scale metabolic model of Aurantiochytrium sp. T66",
+        "author": "V Simensen",
+        "year": "2021",
+        "journal-title": "Biotechnology and Bioengineering"
+      },
+      {
+        "issue": "5",
+        "key": "pone.0262450.ref015",
+        "doi-asserted-by": "crossref",
+        "first-page": "38",
+        "DOI": "10.3390/pr6050038",
+        "article-title": "Measuring Cellular Biomass Composition for Computational Biology Applications",
+        "volume": "6",
+        "author": "A Beck",
+        "year": "2018",
+        "journal-title": "Processes"
+      },
+      {
+        "key": "pone.0262450.ref016",
+        "doi-asserted-by": "crossref",
+        "first-page": "288",
+        "DOI": "10.1016/j.ymben.2020.06.002",
+        "article-title": "What CHO is made of: Variations in the biomass composition of Chinese hamster ovary cell lines",
+        "volume": "61",
+        "author": "D Széliová",
+        "year": "2020",
+        "journal-title": "Metabolic Engineering"
+      },
+      {
+        "key": "pone.0262450.ref017",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lakshmanan M, Long S, Ang KS, Lewis N, Lee DY. On the impact of biomass composition in constraint-based flux analysis; 2019. Available from: https://doi.org/10.1101/652040.",
+        "DOI": "10.1101/652040"
+      },
+      {
+        "issue": "6",
+        "key": "pone.0262450.ref018",
+        "doi-asserted-by": "crossref",
+        "first-page": "1690",
+        "DOI": "10.1007/s11306-015-0819-2",
+        "article-title": "Biomass composition: the “elephant in the room” of metabolic modelling",
+        "volume": "11",
+        "author": "D Dikicioglu",
+        "year": "2015",
+        "journal-title": "Metabolomics"
+      },
+      {
+        "issue": "19",
+        "key": "pone.0262450.ref019",
+        "doi-asserted-by": "crossref",
+        "first-page": "9423",
+        "DOI": "10.1021/ac502734e",
+        "article-title": "Quantifying Biomass Composition by Gas Chromatography/Mass Spectrometry",
+        "volume": "86",
+        "author": "CP Long",
+        "year": "2014",
+        "journal-title": "Analytical Chemistry"
+      },
+      {
+        "key": "pone.0262450.ref020",
+        "first-page": "119",
+        "volume-title": "Methods in Molecular Biology",
+        "author": "D Széliová",
+        "year": "2020"
+      },
+      {
+        "issue": "5",
+        "key": "pone.0262450.ref021",
+        "doi-asserted-by": "crossref",
+        "first-page": "e1008528",
+        "DOI": "10.1371/journal.pcbi.1008528",
+        "article-title": "Genome-scale metabolic modelling when changes in environmental conditions affect biomass composition",
+        "volume": "17",
+        "author": "C Schulz",
+        "year": "2021",
+        "journal-title": "PLoS Computational Biology"
+      },
+      {
+        "key": "pone.0262450.ref022",
+        "first-page": "1",
+        "article-title": "High Throughput Semiquantitative UHPSFC–MS/MS Lipid Profiling and Lipid Class Determination",
+        "volume": "2021",
+        "author": "Z Bartosova",
+        "year": "2021",
+        "journal-title": "Journal of Chromatographic Science"
+      },
+      {
+        "key": "pone.0262450.ref023",
+        "doi-asserted-by": "crossref",
+        "first-page": "44",
+        "DOI": "10.1016/j.chroma.2014.05.014",
+        "article-title": "Fast carbohydrate analysis via liquid chromatography coupled with ultra violet and electrospray ionization ion trap detection in 96-well format",
+        "volume": "1350",
+        "author": "B Rühmann",
+        "year": "2014",
+        "journal-title": "Journal of Chromatography A"
+      },
+      {
+        "issue": "10",
+        "key": "pone.0262450.ref024",
+        "doi-asserted-by": "crossref",
+        "first-page": "904",
+        "DOI": "10.1038/nbt.3956",
+        "article-title": "iML1515, a knowledgebase that computes Escherichia coli traits",
+        "volume": "35",
+        "author": "JM Monk",
+        "year": "2017",
+        "journal-title": "Nature Biotechnology"
+      },
+      {
+        "issue": "2",
+        "key": "pone.0262450.ref025",
+        "doi-asserted-by": "crossref",
+        "first-page": "98",
+        "DOI": "10.6564/JKMRS.2013.17.2.098",
+        "article-title": "Survey of ERETIC2 NMR for quantification",
+        "volume": "17",
+        "author": "RS Hong",
+        "year": "2013",
+        "journal-title": "Journal of the Korean Magnetic Resonance Society"
+      },
+      {
+        "issue": "65",
+        "key": "pone.0262450.ref026",
+        "doi-asserted-by": "crossref",
+        "first-page": "32448",
+        "DOI": "10.18632/oncotarget.25963",
+        "article-title": "“Two hits—one stone”; increased efficacy of cisplatin-based therapies by targeting PCNA’s role in both DNA repair and cellular signaling",
+        "volume": "9",
+        "author": "CK Søgaard",
+        "year": "2018",
+        "journal-title": "Oncotarget"
+      },
+      {
+        "issue": "RP418",
+        "key": "pone.0262450.ref027",
+        "first-page": "327",
+        "article-title": "THE OXIDATION OF ALPHA AND BETA GLUCOSE AND A STUDY OF THE ISOMERIC FORMS OF THE SUGAR IN SOLUTION",
+        "volume": "8",
+        "author": "HS Isbell",
+        "year": "1932",
+        "journal-title": "B S Jour Research"
+      },
+      {
+        "issue": "Database",
+        "key": "pone.0262450.ref028",
+        "doi-asserted-by": "crossref",
+        "first-page": "D603",
+        "DOI": "10.1093/nar/gkn810",
+        "article-title": "HMDB: a knowledgebase for the human metabolome",
+        "volume": "37",
+        "author": "DS Wishart",
+        "year": "2009",
+        "journal-title": "Nucleic Acids Research"
+      },
+      {
+        "issue": "D1",
+        "key": "pone.0262450.ref029",
+        "doi-asserted-by": "crossref",
+        "first-page": "D801",
+        "DOI": "10.1093/nar/gks1065",
+        "article-title": "HMDB 3.0—The Human Metabolome Database in 2013",
+        "volume": "41",
+        "author": "DS Wishart",
+        "year": "2012",
+        "journal-title": "Nucleic Acids Research"
+      },
+      {
+        "issue": "D1",
+        "key": "pone.0262450.ref030",
+        "doi-asserted-by": "crossref",
+        "first-page": "D608",
+        "DOI": "10.1093/nar/gkx1089",
+        "article-title": "HMDB 4.0: the human metabolome database for 2018",
+        "volume": "46",
+        "author": "DS Wishart",
+        "year": "2018",
+        "journal-title": "Nucleic Acids Research"
+      },
+      {
+        "key": "pone.0262450.ref031",
+        "unstructured": "Chenomx INC. Chenomx NMR Mixture analysis; 2021. Available from: https://www.chenomx.com/."
+      },
+      {
+        "issue": "2",
+        "key": "pone.0262450.ref032",
+        "doi-asserted-by": "crossref",
+        "first-page": "161",
+        "DOI": "10.1016/0079-6565(95)01017-3",
+        "article-title": "Metabolite profiling by one- and two-dimensional NMR analysis of complex mixtures",
+        "volume": "28",
+        "author": "TWM Fan",
+        "year": "1996",
+        "journal-title": "Progress in Nuclear Magnetic Resonance Spectroscopy"
+      },
+      {
+        "issue": "2",
+        "key": "pone.0262450.ref033",
+        "doi-asserted-by": "crossref",
+        "first-page": "99",
+        "DOI": "10.1007/s12033-007-0038-9",
+        "article-title": "A Comparison of Protein Quantitation Assays for Biopharmaceutical Applications",
+        "volume": "37",
+        "author": "JE Noble",
+        "year": "2007",
+        "journal-title": "Molecular Biotechnology"
+      },
+      {
+        "issue": "3",
+        "key": "pone.0262450.ref034",
+        "doi-asserted-by": "crossref",
+        "first-page": "509",
+        "DOI": "10.1071/BI9710509",
+        "article-title": "Aspartic Acid, Asparagine, Glutamic Acid, and Glutamine Contents of Wool and two Derived Protein Fractions",
+        "volume": "24",
+        "author": "L Holt",
+        "year": "1971",
+        "journal-title": "Australian Journal of Biological Sciences"
+      },
+      {
+        "issue": "1",
+        "key": "pone.0262450.ref035",
+        "doi-asserted-by": "crossref",
+        "first-page": "39",
+        "DOI": "10.1007/BF00152753",
+        "article-title": "A simple and reliable method for the determination of cellular RNA content",
+        "volume": "5",
+        "author": "S Benthin",
+        "year": "1991",
+        "journal-title": "Biotechnology Techniques"
+      },
+      {
+        "issue": "-1",
+        "key": "pone.0262450.ref036",
+        "first-page": "1",
+        "article-title": "NanoDrop Microvolume Quantitation of Nucleic Acids",
+        "volume": "45",
+        "author": "P Desjardins",
+        "year": "2010",
+        "journal-title": "Journal of Visualized Experiments"
+      },
+      {
+        "issue": "D1",
+        "key": "pone.0262450.ref037",
+        "doi-asserted-by": "crossref",
+        "first-page": "D67",
+        "DOI": "10.1093/nar/gkv1276",
+        "article-title": "GenBank",
+        "volume": "44",
+        "author": "K Clark",
+        "year": "2016",
+        "journal-title": "Nucleic acids research"
+      },
+      {
+        "key": "pone.0262450.ref038",
+        "volume-title": "Physiology of the Bacterial Cell: A Molecular Approach",
+        "author": "FC Neidhardt",
+        "year": "1990",
+        "edition": "20"
+      },
+      {
+        "issue": "2",
+        "key": "pone.0262450.ref039",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1128/jmbe.v18i2.1348",
+        "article-title": "Bacterial DNA Extraction Using Individual Enzymes and Phenol/Chloroform Separation †",
+        "volume": "18",
+        "author": "MH Wright",
+        "year": "2017",
+        "journal-title": "Journal of Microbiology & Biology Education"
+      },
+      {
+        "issue": "110",
+        "key": "pone.0262450.ref040",
+        "first-page": "1",
+        "article-title": "Automated modular high throughput exopolysaccharide screening platform coupled with highly sensitive carbohydrate fingerprint analysis",
+        "volume": "2016",
+        "author": "B Rühmann",
+        "year": "2016",
+        "journal-title": "Journal of Visualized Experiments"
+      },
+      {
+        "issue": "8",
+        "key": "pone.0262450.ref041",
+        "doi-asserted-by": "crossref",
+        "first-page": "911",
+        "DOI": "10.1139/o59-099",
+        "article-title": "A rapid method of total lipid extraction and purification",
+        "volume": "37",
+        "author": "EG BLIGH",
+        "year": "1959",
+        "journal-title": "Canadian journal of biochemistry and physiology"
+      },
+      {
+        "issue": "2",
+        "key": "pone.0262450.ref042",
+        "doi-asserted-by": "crossref",
+        "first-page": "2359",
+        "DOI": "10.1096/fj.201902588R",
+        "article-title": "Demyelinating polyneuropathy in goats lacking prion protein",
+        "volume": "34",
+        "author": "FS Skedsmo",
+        "year": "2020",
+        "journal-title": "The FASEB Journal"
+      },
+      {
+        "issue": "5",
+        "key": "pone.0262450.ref043",
+        "doi-asserted-by": "crossref",
+        "first-page": "791",
+        "DOI": "10.1021/bp0100880",
+        "article-title": "Minimal reaction sets for Escherichia coli metabolism under different growth requirements and uptake environments",
+        "volume": "17",
+        "author": "AP Burgard",
+        "year": "2001",
+        "journal-title": "Biotechnology Progress"
+      },
+      {
+        "issue": "4",
+        "key": "pone.0262450.ref044",
+        "doi-asserted-by": "crossref",
+        "first-page": "264",
+        "DOI": "10.1016/j.ymben.2003.09.002",
+        "article-title": "The effects of alternate optimal solutions in constraint-based genome-scale metabolic models",
+        "volume": "5",
+        "author": "R Mahadevan",
+        "year": "2003",
+        "journal-title": "Metabolic Engineering"
+      },
+      {
+        "key": "pone.0262450.ref045",
+        "unstructured": "MathWorks. Matlab 2020a; 2020. Available from: https://www.mathworks.com/."
+      },
+      {
+        "issue": "3",
+        "key": "pone.0262450.ref046",
+        "doi-asserted-by": "crossref",
+        "first-page": "639",
+        "DOI": "10.1038/s41596-018-0098-2",
+        "article-title": "Creation and analysis of biochemical constraint-based models using the COBRA Toolbox v.3.0",
+        "volume": "14",
+        "author": "L Heirendt",
+        "year": "2019",
+        "journal-title": "Nature Protocols"
+      },
+      {
+        "issue": "53",
+        "key": "pone.0262450.ref047",
+        "first-page": "157",
+        "article-title": "V12. 1: User’s Manual for CPLEX",
+        "volume": "46",
+        "author": "IBMI Cplex",
+        "year": "2009",
+        "journal-title": "International Business Machines Corporation"
+      },
+      {
+        "issue": "15",
+        "key": "pone.0262450.ref048",
+        "doi-asserted-by": "crossref",
+        "first-page": "2748",
+        "DOI": "10.1128/JB.01606-14",
+        "article-title": "Physiological and Proteomic Analysis of Escherichia coli Iron-Limited Chemostat Growth",
+        "volume": "196",
+        "author": "JP Folsom",
+        "year": "2014",
+        "journal-title": "Journal of Bacteriology"
+      },
+      {
+        "issue": "6",
+        "key": "pone.0262450.ref049",
+        "doi-asserted-by": "crossref",
+        "first-page": "1003",
+        "DOI": "10.1002/mbo3.384",
+        "article-title": "Characterization of the interactions between <i>Escherichia coli</i> receptors, LPS and OmpC, and bacteriophage T4 long tail fibers",
+        "volume": "5",
+        "author": "A Washizaki",
+        "year": "2016",
+        "journal-title": "MicrobiologyOpen"
+      },
+      {
+        "key": "pone.0262450.ref050",
+        "unstructured": "Raetz CRH, Whitfield C. Lipopolysaccharide endotoxins; 2002. Available from: /pmc/articles/PMC2569852//pmc/articles/PMC2569852/?report=abstracthttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC2569852/."
+      },
+      {
+        "issue": "8",
+        "key": "pone.0262450.ref051",
+        "doi-asserted-by": "crossref",
+        "first-page": "1659",
+        "DOI": "10.1099/mic.0.000118",
+        "article-title": "Physiological, biomass elemental composition and proteomic analyses of Escherichia coli ammonium-limited chemostat growth, and comparison with iron- and glucose-limited chemostat growth",
+        "volume": "161",
+        "author": "JP Folsom",
+        "year": "2015",
+        "journal-title": "Microbiology"
+      },
+      {
+        "issue": "4",
+        "key": "pone.0262450.ref052",
+        "doi-asserted-by": "crossref",
+        "first-page": "e1006971",
+        "DOI": "10.1371/journal.pcbi.1006971",
+        "article-title": "BOFdat: Generating biomass objective functions for genome-scale metabolic models from experimental data",
+        "volume": "15",
+        "author": "JC Lachance",
+        "year": "2019",
+        "journal-title": "PLOS Computational Biology"
+      },
+      {
+        "key": "pone.0262450.ref053",
+        "unstructured": "Shih FF. Amsterdam-Printed in The Netherlands CHROM; 1985."
+      },
+      {
+        "issue": "2",
+        "key": "pone.0262450.ref054",
+        "first-page": "349",
+        "article-title": "Investigation of performic acid oxidation in case of thiol-containing amino acid enantiomers",
+        "volume": "10",
+        "author": "C Albert",
+        "year": "2006",
+        "journal-title": "Acta Agraria Kaposváriensis"
+      },
+      {
+        "issue": "4",
+        "key": "pone.0262450.ref055",
+        "doi-asserted-by": "crossref",
+        "first-page": "398",
+        "DOI": "10.1002/(SICI)1097-0290(19971120)56:4<398::AID-BIT6>3.0.CO;2-J",
+        "article-title": "Stoichiometric model ofEscherichia coli metabolism: Incorporation of growth-rate dependent biomass composition and mechanistic energy requirements",
+        "volume": "56",
+        "author": "J Pramanik",
+        "year": "1997",
+        "journal-title": "Biotechnology and Bioengineering"
+      },
+      {
+        "issue": "8",
+        "key": "pone.0262450.ref056",
+        "first-page": "608",
+        "article-title": "A simple high performance liquid chromatography method for the measurement of nucleobases and the RNA and DNA content of cellular material",
+        "volume": "10",
+        "author": "Q Huang",
+        "year": "2012",
+        "journal-title": "Limnology and Oceanography: Methods"
+      },
+      {
+        "issue": "2",
+        "key": "pone.0262450.ref057",
+        "doi-asserted-by": "crossref",
+        "first-page": "149",
+        "DOI": "10.1111/j.1574-6976.2007.00094.x",
+        "article-title": "Peptidoglycan structure and architecture",
+        "volume": "32",
+        "author": "W Vollmer",
+        "year": "2008",
+        "journal-title": "FEMS Microbiology Reviews"
+      },
+      {
+        "issue": "1",
+        "key": "pone.0262450.ref058",
+        "doi-asserted-by": "crossref",
+        "first-page": "309",
+        "DOI": "10.1021/bm0608535",
+        "article-title": "Depolymerization and de-N-acetylation of chitin oligomers in hydrochloric acid",
+        "volume": "8",
+        "author": "A Einbu",
+        "year": "2007",
+        "journal-title": "Biomacromolecules"
+      },
+      {
+        "issue": "7",
+        "key": "pone.0262450.ref059",
+        "doi-asserted-by": "crossref",
+        "first-page": "1870",
+        "DOI": "10.1021/bm8001123",
+        "article-title": "Characterization of chitin and its hydrolysis to GlcNAc and GlcN",
+        "volume": "9",
+        "author": "A Einbu",
+        "year": "2008",
+        "journal-title": "Biomacromolecules"
+      },
+      {
+        "issue": "SEP",
+        "key": "pone.0262450.ref060",
+        "doi-asserted-by": "crossref",
+        "first-page": "2153",
+        "DOI": "10.3389/fmicb.2018.02153",
+        "article-title": "The role of outer membrane proteins and lipopolysaccharides for the sensitivity of escherichia coli to antimicrobial peptides",
+        "volume": "9",
+        "author": "A Ebbensgaard",
+        "year": "2018",
+        "journal-title": "Frontiers in Microbiology"
+      },
+      {
+        "issue": "18",
+        "key": "pone.0262450.ref061",
+        "doi-asserted-by": "crossref",
+        "first-page": "8158",
+        "DOI": "10.1073/pnas.92.18.8158",
+        "article-title": "Rates of decomposition of ribose and other sugars: Implications for chemical evolution",
+        "volume": "92",
+        "author": "R Larralde",
+        "year": "1995",
+        "journal-title": "Proceedings of the National Academy of Sciences of the United States of America"
+      }
+    ],
+    "container-title": [
+      "PLOS ONE"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://dx.plos.org/10.1371/journal.pone.0262450",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          27
+        ]
+      ],
+      "date-time": "2022-01-27T13:40:00Z",
+      "timestamp": 1643290800000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://dx.plos.org/10.1371/journal.pone.0262450"
+      }
+    },
+    "subtitle": [],
+    "editor": [
+      {
+        "given": "Chen-Guang",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "editor"
+          }
+        ]
+      }
+    ],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          27
+        ]
+      ]
+    },
+    "references-count": 61,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            1,
+            27
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1371/journal.pone.0262450",
+    "relation": {
+      "has-part": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.g001",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.g002",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.t001",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.t002",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.s001",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.s002",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.s003",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.s004",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.s005",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.s006",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.s007",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.s008",
+          "asserted-by": "subject"
+        },
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1371/journal.pone.0262450.s009",
+          "asserted-by": "subject"
+        }
+      ]
+    },
+    "ISSN": [
+      "1932-6203"
+    ],
+    "issn-type": [
+      {
+        "value": "1932-6203",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          27
+        ]
+      ]
+    }
+  }
+}

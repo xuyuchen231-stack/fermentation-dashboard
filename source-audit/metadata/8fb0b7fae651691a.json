@@ -1,0 +1,588 @@
+{
+  "doi": "10.1002/bit.70266",
+  "api_url": "https://api.crossref.org/works/10.1002%2Fbit.70266",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          7
+        ]
+      ],
+      "date-time": "2026-11-07T20:39:09Z",
+      "timestamp": 1794083949149,
+      "version": "4.8.0"
+    },
+    "reference-count": 46,
+    "publisher": "Wiley",
+    "issue": "9",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              11
+            ]
+          ],
+          "date-time": "2026-06-11T00:00:00Z",
+          "timestamp": 1781136000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              11
+            ]
+          ],
+          "date-time": "2026-06-11T00:00:00Z",
+          "timestamp": 1781136000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100010665",
+        "name": "H2020 Marie Skłodowska-Curie Actions",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "101034323"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "101034323"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100010665",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "analyticalsciencejournals.onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Biotech &amp; Bioengineering"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          9
+        ]
+      ]
+    },
+    "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    Accurate biomass monitoring remains a bottleneck in industrial fermentation, where conventional offline methods, gravimetric dry cell weight (DCW) and spectrophotometric optical density at 600 nm (OD\n                    <jats:sub>600</jats:sub>\n                    ), are incompatible with real‐time process control. Online optical probes operating at 860 nm (OD\n                    <jats:sub>860</jats:sub>\n                    ) provide continuous, non‐invasive monitoring, but their signals become increasingly nonlinear due to multiple light scattering, limiting direct interpretation without mathematical transformation. This study develops and validates interpretable soft sensor regression models that convert nonlinear OD\n                    <jats:sub>860</jats:sub>\n                    signals into DCW and OD\n                    <jats:sub>600</jats:sub>\n                    across three industrially relevant yeast species,\n                    <jats:italic>Pichia pastoris</jats:italic>\n                    ,\n                    <jats:italic>Kluyveromyces marxianus</jats:italic>\n                    , and\n                    <jats:italic>Yarrowia lipolytica</jats:italic>\n                    . Fed‐batch datasets from 19 independent batches were used to evaluate 14 candidate models, including nonlinear and spline‐based functions. Model performance was assessed by the nested leave‐one‐batch‐out cross‐validation (LOBO‐CV) to prevent information leakage from batch‐correlated data. Model selection followed a parsimony criterion, retaining the simplest model within 5% of the minimum cross‐validated RMSE. For DCW prediction, selected models achieved cross‐validated coefficients of determination (\n                    <jats:italic>R</jats:italic>\n                    <jats:sup>2</jats:sup>\n                    ) of 0.85–0.91 across species; OD\n                    <jats:sub>600</jats:sub>\n                    predictions were less accurate (\n                    <jats:italic>R</jats:italic>\n                    <jats:sup>2</jats:sup>\n                    <jats:sub>CV</jats:sub>\n                     = 0.49\n                    <jats:italic>–</jats:italic>\n                    0.90), reflecting dilution‐driven noise amplification inherent to high‐density spectrophotometric measurements. A dual‐model strategy is presented, pairing software‐optimized implementations with simplified piecewise‐linear equations suitable for calculator‐based deployment in industrial environments.\n                  </jats:p>",
+    "DOI": "10.1002/bit.70266",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          11
+        ]
+      ],
+      "date-time": "2026-06-11T09:58:36Z",
+      "timestamp": 1781171916000
+    },
+    "page": "2389-2405",
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+      "Real‐Time Biomass Estimation in High‐Density Yeast Fermentations Using Soft Sensor Modeling"
+    ],
+    "prefix": "10.1002",
+    "volume": "123",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9487-8337",
+        "authenticated-orcid": false,
+        "given": "Ana G.",
+        "family": "Del Hierro",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Chemical and Bioprocess Engineering University College Dublin, Belfield Dublin Ireland"
+          },
+          {
+            "name": "BiOrbic, Research Ireland Centre for Bioeconomy Dublin Ireland"
+          },
+          {
+            "name": "Bioprocessing R&amp;D Department, Bionet, Parque Tecnológico Fuente Álamo Fuente Álamo  Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0001-9668-3031",
+        "authenticated-orcid": false,
+        "given": "José Luis",
+        "family": "Checa‐Barrera",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bioprocessing R&amp;D Department, Bionet, Parque Tecnológico Fuente Álamo Fuente Álamo  Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3187-3296",
+        "authenticated-orcid": false,
+        "given": "Juan A.",
+        "family": "Moreno‐Cid",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bioprocessing R&amp;D Department, Bionet, Parque Tecnológico Fuente Álamo Fuente Álamo  Spain"
+          },
+          {
+            "name": "R&amp;D Department Probelte SAU – Agronova Biotech Molina de Segura Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6471-7356",
+        "authenticated-orcid": false,
+        "given": "Eoin",
+        "family": "Casey",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Chemical and Bioprocess Engineering University College Dublin, Belfield Dublin Ireland"
+          },
+          {
+            "name": "BiOrbic, Research Ireland Centre for Bioeconomy Dublin Ireland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          11
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_12_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1214/09-SS054"
+      },
+      {
+        "key": "e_1_2_12_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/jof8101013"
+      },
+      {
+        "key": "e_1_2_12_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.plipres.2009.08.005"
+      },
+      {
+        "key": "e_1_2_12_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/0031-9155/41/3/002"
+      },
+      {
+        "key": "e_1_2_12_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/elsc.201500014"
+      },
+      {
+        "key": "e_1_2_12_7_1",
+        "volume-title": "Absorption and Scattering of Light by Small Particles",
+        "author": "Bohren C. F.",
+        "year": "1983"
+      },
+      {
+        "key": "e_1_2_12_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.27454"
+      },
+      {
+        "key": "e_1_2_12_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/jctb.4019"
+      },
+      {
+        "key": "e_1_2_12_10_1",
+        "first-page": "2079",
+        "article-title": "On Over‐Fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+        "volume": "11",
+        "author": "Cawley G. C.",
+        "year": "2010",
+        "journal-title": "Journal of Machine Learning Research"
+      },
+      {
+        "key": "e_1_2_12_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/btpr.280"
+      },
+      {
+        "key": "e_1_2_12_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1515/zpch-1907-5723"
+      },
+      {
+        "key": "e_1_2_12_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3389/fbioe.2022.818434"
+      },
+      {
+        "key": "e_1_2_12_14_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hastie T. andR.Tibshirani.1990.Generalized Additive Models Vol. 43. Chapman and Hall.https://doi.org/10.1201/9780203753781.",
+        "DOI": "10.1201/9780203753781"
+      },
+      {
+        "key": "e_1_2_12_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-0-387-84858-7"
+      },
+      {
+        "key": "e_1_2_12_16_1",
+        "volume-title": "Light Scattering by Small Particles",
+        "author": "Hulst H. C.",
+        "year": "1957"
+      },
+      {
+        "key": "e_1_2_12_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00449-006-0051-6"
+      },
+      {
+        "key": "e_1_2_12_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.saa.2024.123895"
+      },
+      {
+        "key": "e_1_2_12_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.compchemeng.2008.12.012"
+      },
+      {
+        "key": "e_1_2_12_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41598-020-63995-5"
+      },
+      {
+        "key": "e_1_2_12_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/0309133317726540"
+      },
+      {
+        "key": "e_1_2_12_22_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10295-008-0346-5"
+      },
+      {
+        "key": "e_1_2_12_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10295-007-0233-5"
+      },
+      {
+        "key": "e_1_2_12_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10482-011-9606-x"
+      },
+      {
+        "key": "e_1_2_12_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10295-005-0245-y"
+      },
+      {
+        "key": "e_1_2_12_26_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Luong J. H. T. K. A.Mahmoud andK. B.Male.2011. “2.59—Instrumentation and Analytical Methods ” in M. Moo‐Young (Ed.) Comprehensive Biotechnology 2nd ed. pp. 829–838. Academic Press.https://doi.org/10.1016/B978-0-08-088504-9.00139-2.",
+        "DOI": "10.1016/B978-0-08-088504-9.00139-2"
+      },
+      {
+        "key": "e_1_2_12_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.201100506"
+      },
+      {
+        "key": "e_1_2_12_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/cphc.202000464"
+      },
+      {
+        "key": "e_1_2_12_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0376-7388(01)00641-X"
+      },
+      {
+        "key": "e_1_2_12_30_1",
+        "volume-title": "Introduction to Linear Regression Analysis",
+        "author": "Montgomery D. C.",
+        "year": "2012"
+      },
+      {
+        "key": "e_1_2_12_31_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/sim.1545"
+      },
+      {
+        "key": "e_1_2_12_32_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/2046-1682-6-4"
+      },
+      {
+        "key": "e_1_2_12_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1022939501833"
+      },
+      {
+        "key": "e_1_2_12_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSMC.1979.4310076"
+      },
+      {
+        "key": "e_1_2_12_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/a:1013083211405"
+      },
+      {
+        "key": "e_1_2_12_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00253-001-0897-0"
+      },
+      {
+        "key": "e_1_2_12_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12859-017-1934-z"
+      },
+      {
+        "key": "e_1_2_12_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ces.2013.02.069"
+      },
+      {
+        "key": "e_1_2_12_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.28460"
+      },
+      {
+        "key": "e_1_2_12_40_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nmeth.2019"
+      },
+      {
+        "key": "e_1_2_12_41_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00253-017-8446-7"
+      },
+      {
+        "key": "e_1_2_12_42_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.powtec.2022.118067"
+      },
+      {
+        "key": "e_1_2_12_43_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00216-003-1930-1"
+      },
+      {
+        "key": "e_1_2_12_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/0738-859991229161"
+      },
+      {
+        "key": "e_1_2_12_45_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1471-2105-7-91"
+      },
+      {
+        "key": "e_1_2_12_46_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.aej.2025.05.078"
+      },
+      {
+        "key": "e_1_2_12_47_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.26216"
+      }
+    ],
+    "container-title": [
+      "Biotechnology and Bioengineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/pdf/10.1002/bit.70266",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full-xml/10.1002/bit.70266",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/pdf/10.1002/bit.70266",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          27
+        ]
+      ],
+      "date-time": "2026-08-27T17:59:03Z",
+      "timestamp": 1787853543000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/bit.70266"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          11
+        ]
+      ]
+    },
+    "references-count": 46,
+    "journal-issue": {
+      "issue": "9",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            9
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/bit.70266"
+    ],
+    "URL": "https://doi.org/10.1002/bit.70266",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "0006-3592",
+      "1097-0290"
+    ],
+    "issn-type": [
+      {
+        "value": "0006-3592",
+        "type": "print"
+      },
+      {
+        "value": "1097-0290",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          11
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2025-12-23",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2026-06-01",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2026-06-11",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "doi": "10.1186/s13104-017-2471-6",
+  "api_url": "https://api.crossref.org/works/10.1186%2Fs13104-017-2471-6",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          2
+        ]
+      ],
+      "date-time": "2026-11-02T10:15:38Z",
+      "timestamp": 1793614538833,
+      "version": "4.5.0"
+    },
+    "reference-count": 18,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "funder": [
+      {
+        "name": "Science and Technology Research Program through the Department of Science and Technology Hochiminh City",
+        "award": [
+          "77/2013/HĐ-SKHCN"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "77/2013/HĐ-SKHCN"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "BMC Res Notes"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          12
+        ]
+      ]
+    },
+    "DOI": "10.1186/s13104-017-2471-6",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          4,
+          4
+        ]
+      ],
+      "date-time": "2017-04-04T19:49:08Z",
+      "timestamp": 1491335348000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 43,
+    "title": [
+      "Pichia pastoris versus Saccharomyces cerevisiae: a case study on the recombinant production of human granulocyte-macrophage colony-stimulating factor"
+    ],
+    "prefix": "10.1186",
+    "volume": "10",
+    "author": [
+      {
+        "given": "Anh-Minh",
+        "family": "Tran",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thanh-Thao",
+        "family": "Nguyen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cong-Thuan",
+        "family": "Nguyen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xuan-Mai",
+        "family": "Huynh-Thi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cao-Tri",
+        "family": "Nguyen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Minh-Thuong",
+        "family": "Trinh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Linh-Thuoc",
+        "family": "Tran",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephanie P.",
+        "family": "Cartwright",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Roslyn M.",
+        "family": "Bill",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2782-5232",
+        "authenticated-orcid": false,
+        "given": "Hieu",
+        "family": "Tran-Van",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2017,
+          4,
+          4
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "issue": "4708",
+        "key": "2471_CR1",
+        "doi-asserted-by": "crossref",
+        "first-page": "16",
+        "DOI": "10.1126/science.2990035",
+        "volume": "229",
+        "author": "D Metcalf",
+        "year": "1985",
+        "unstructured": "Metcalf D. The granulocyte-macrophage colony-stimulating factors. Science. 1985;229(4708):16–22.",
+        "journal-title": "Science"
+      },
+      {
+        "issue": "4749",
+        "key": "2471_CR2",
+        "doi-asserted-by": "crossref",
+        "first-page": "506",
+        "DOI": "10.1126/science.3083507",
+        "volume": "232",
+        "author": "KH Grabstein",
+        "year": "1986",
+        "unstructured": "Grabstein KH, Urdal DL, Tushinski RJ, Mochizuki DY, Price VL, Cantrell MA, Gillis S, Conlon PJ. Induction of macrophage tumoricidal activity by granulocyte-macrophage colony-stimulating factor. Science. 1986;232(4749):506–8.",
+        "journal-title": "Science"
+      },
+      {
+        "issue": "4",
+        "key": "2471_CR3",
+        "first-page": "435",
+        "volume": "6",
+        "author": "PK Ghosh",
+        "year": "2007",
+        "unstructured": "Ghosh PK, Bhardwaj D, Karnik R. Human granulocyte-macrophage colony-stimulating factor: the protein and its current & emerging applications. Indian J Biotechnol. 2007;6(4):435–41.",
+        "journal-title": "Indian J Biotechnol"
+      },
+      {
+        "key": "2471_CR4",
+        "first-page": "900",
+        "volume-title": "Cytokine reference: a compendium of cytokines and other mediators of host defense",
+        "author": "AN Nicola",
+        "year": "2001",
+        "unstructured": "Nicola AN. GM-CSF. In: Oppenheim JJ, Feldmann M, Durum SK, editors. Cytokine reference: a compendium of cytokines and other mediators of host defense, vol. 1. 1st ed. New York: Academic Press; 2001. p. 900–5.",
+        "edition": "1"
+      },
+      {
+        "issue": "1",
+        "key": "2471_CR5",
+        "first-page": "19",
+        "volume": "15",
+        "author": "RT Dorr",
+        "year": "1993",
+        "unstructured": "Dorr RT. Clinical properties of yeast-derived versus Escherichia coli-derived granulocyte-macrophage colony-stimulating factor. Clin Ther. 1993;15(1):19–29.",
+        "journal-title": "Clin Ther"
+      },
+      {
+        "issue": "12",
+        "key": "2471_CR6",
+        "doi-asserted-by": "crossref",
+        "first-page": "4491",
+        "DOI": "10.1182/blood.V92.12.4491",
+        "volume": "92",
+        "author": "JO Armitage",
+        "year": "1998",
+        "unstructured": "Armitage JO. Emerging applications of recombinant human granulocyte-macrophage colony-stimulating factor. Blood. 1998;92(12):4491–508.",
+        "journal-title": "Blood"
+      },
+      {
+        "issue": "1",
+        "key": "2471_CR7",
+        "doi-asserted-by": "crossref",
+        "first-page": "17",
+        "DOI": "10.1021/bp049825t",
+        "volume": "21",
+        "author": "M Bollati-Fogolin",
+        "year": "2005",
+        "unstructured": "Bollati-Fogolin M, Forno G, Nimtz M, Conradt HS, Etcheverrigaray M, Kratje R. Temperature reduction in cultures of hGM-CSF-expressing CHO cells: effect on productivity and product quality. Biotechnol Prog. 2005;21(1):17–21.",
+        "journal-title": "Biotechnol Prog"
+      },
+      {
+        "key": "2471_CR8",
+        "doi-asserted-by": "crossref",
+        "first-page": "285",
+        "DOI": "10.1186/1471-2105-7-285",
+        "volume": "7",
+        "author": "A Villalobos",
+        "year": "2006",
+        "unstructured": "Villalobos A, Ness JE, Gustafsson C, Minshull J, Govindarajan S. Gene Designer: a synthetic biology tool for constructing artificial DNA segments. BMC Bioinform. 2006;7:285–92.",
+        "journal-title": "BMC Bioinform"
+      },
+      {
+        "issue": "3",
+        "key": "2471_CR9",
+        "doi-asserted-by": "crossref",
+        "first-page": "13",
+        "DOI": "10.32508/stdj.v16i3.1634",
+        "volume": "16",
+        "author": "PTK Lien",
+        "year": "2013",
+        "unstructured": "Lien PTK, Truong DT, Hieu TV. Cloning and expression of human granulocyte-macrophage colony stimulating factor (hGM-CSF) in Pichia pastoris. J Sci Technol Dev. 2013;16(3):13–21.",
+        "journal-title": "J Sci Technol Dev"
+      },
+      {
+        "issue": "2A",
+        "key": "2471_CR10",
+        "first-page": "643",
+        "volume": "13",
+        "author": "TA Minh",
+        "year": "2015",
+        "unstructured": "Minh TA, Thao NT, Cartwright SP, Bill RM, Hieu TV. Cloning, expression and isolation of recombinant protein hGM-CSF in Saccharomyces cerevisiae. J Biotechnol. 2015;13(2A):643–9.",
+        "journal-title": "J Biotechnol"
+      },
+      {
+        "key": "2471_CR11",
+        "first-page": "14",
+        "volume-title": "Recombinant protein production in yeast—methods and protocols",
+        "author": "RAJ Darby",
+        "year": "2012",
+        "unstructured": "Darby RAJ, Cartwright SP, Dilworth MV, Bill RM. Which yeast species shall I choose? Saccharomyces cerevisiae versus Pichia pastoris (review). In: Bill RM, editor. Recombinant protein production in yeast—methods and protocols. Berlin: Springer Science; 2012. p. 14."
+      },
+      {
+        "key": "2471_CR12",
+        "doi-asserted-by": "crossref",
+        "first-page": "248",
+        "DOI": "10.1016/0003-2697(76)90527-3",
+        "volume": "72",
+        "author": "MM Bradford",
+        "year": "1976",
+        "unstructured": "Bradford MM. A rapid and sensitive method for the quantitation of microgram quantities of protein utilizing the principle of protein-dye binding. Anal Biochem. 1976;72:248–54.",
+        "journal-title": "Anal Biochem"
+      },
+      {
+        "key": "2471_CR13",
+        "volume-title": "Pichia fermentation process guidelines",
+        "author": "Invitrogen",
+        "year": "2002",
+        "unstructured": "Invitrogen. Pichia fermentation process guidelines. Carlsbad: Invitrogen Corporation; 2002."
+      },
+      {
+        "issue": "6",
+        "key": "2471_CR14",
+        "doi-asserted-by": "crossref",
+        "first-page": "1193",
+        "DOI": "10.1002/j.1460-2075.1986.tb04346.x",
+        "volume": "5",
+        "author": "A Miyajima",
+        "year": "1986",
+        "unstructured": "Miyajima A, Otsu K, Schreurs J, Bond MW, Abrams JS, Arai K. Expression of murine and human granulocyte-macrophage colony-stimulating factors in S. cerevisiae: mutagenesis of the potential glycosylation sites. EMBO J. 1986;5(6):1193–7.",
+        "journal-title": "EMBO J"
+      },
+      {
+        "issue": "5",
+        "key": "2471_CR15",
+        "doi-asserted-by": "crossref",
+        "first-page": "305",
+        "DOI": "10.1007/s00449-007-0124-1",
+        "volume": "30",
+        "author": "P Bhatacharya",
+        "year": "2007",
+        "unstructured": "Bhatacharya P, Pandey G, Mukherjee KJ. Production and purification of recombinant human granulocyte-macrophage colony stimulating factor (GM-CSF) from high cell density cultures of Pichia pastoris. Bioprocess Biosyst Eng. 2007;30(5):305–12.",
+        "journal-title": "Bioprocess Biosyst Eng"
+      },
+      {
+        "issue": "1",
+        "key": "2471_CR16",
+        "doi-asserted-by": "crossref",
+        "first-page": "89",
+        "DOI": "10.1007/s00253-012-4141-x",
+        "volume": "96",
+        "author": "N Gasmi",
+        "year": "2012",
+        "unstructured": "Gasmi N, Lassoued R, Ayed A, Tréton B, Chevret D, Nicaud JM, Kallel H. Production and characterization of human granulocyte–macrophage colony-stimulating factor (hGM-CSF) expressed in the oleaginous yeast Yarrowia lipolytica. Appl Microbiol Biotechnol. 2012;96(1):89–101.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "issue": "6",
+        "key": "2471_CR17",
+        "doi-asserted-by": "crossref",
+        "first-page": "462",
+        "DOI": "10.1097/MJT.0000000000000040",
+        "volume": "21",
+        "author": "K Srinivasa Babu",
+        "year": "2014",
+        "unstructured": "Srinivasa Babu K, Pulicherla KK, Antony A, Meenakshisundaram S. Cloning and expression of recombinant human GMCSF from Pichia pastoris GS115-A progressive strategy for economic production. Am J Ther. 2014;21(6):462–9.",
+        "journal-title": "Am J Ther"
+      },
+      {
+        "issue": "1",
+        "key": "2471_CR18",
+        "doi-asserted-by": "crossref",
+        "first-page": "127",
+        "DOI": "10.1016/0022-1759(94)00273-Y",
+        "volume": "179",
+        "author": "AR Mire-Sluis",
+        "year": "1995",
+        "unstructured": "Mire-Sluis AR, Das RG, Thorpe R. The international standard for granulocyte-macrophage colony stimulating factor (GM-CSF) evaluation in an international collaborative study. J Immunol Methods. 1995;179(1):127–35.",
+        "journal-title": "J Immunol Methods"
+      }
+    ],
+    "container-title": [
+      "BMC Research Notes"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://link.springer.com/content/pdf/10.1186/s13104-017-2471-6.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          4
+        ]
+      ],
+      "date-time": "2020-10-04T22:52:11Z",
+      "timestamp": 1601851931000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://bmcresnotes.biomedcentral.com/articles/10.1186/s13104-017-2471-6"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          4,
+          4
+        ]
+      ]
+    },
+    "references-count": 18,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "2471"
+    ],
+    "URL": "https://doi.org/10.1186/s13104-017-2471-6",
+    "relation": {},
+    "ISSN": [
+      "1756-0500"
+    ],
+    "issn-type": [
+      {
+        "value": "1756-0500",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          4,
+          4
+        ]
+      ]
+    },
+    "article-number": "148"
+  }
+}

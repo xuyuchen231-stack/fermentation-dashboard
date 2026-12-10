@@ -1,0 +1,747 @@
+{
+  "doi": "10.1002/bit.70326",
+  "api_url": "https://api.crossref.org/works/10.1002%2Fbit.70326",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ],
+      "date-time": "2026-11-30T05:04:33Z",
+      "timestamp": 1796015073298,
+      "version": "4.11.3"
+    },
+    "reference-count": 69,
+    "publisher": "Wiley",
+    "issue": "12",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              30
+            ]
+          ],
+          "date-time": "2026-08-30T00:00:00Z",
+          "timestamp": 1788048000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              30
+            ]
+          ],
+          "date-time": "2026-08-30T00:00:00Z",
+          "timestamp": 1788048000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "analyticalsciencejournals.onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Biotech &amp; Bioengineering"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    Maintaining consistent cellular physiology during bioprocess scale‐up or scale‐down is key to developing robust processes. However, the reliability of scale‐down bioreactor systems remains debated. Although the calibration of physiological parameters in mechanistic models across scales has been proposed as a scale‐down strategy, few studies have critically evaluated this approach. In this study, model parameter behavior was investigated across five scales using an\n                    <jats:italic>Escherichia coli</jats:italic>\n                    fed‐batch process for extracellular Fab fragment production. A macro‐kinetic model of aerobic growth and overflow metabolism was extended with equations for product formation and release. Model‐based cross‐scale analysis demonstrated that scale‐down from a 30 L pilot scale to 15 mL mini‐bioreactors was feasible, as indicated by comparable growth‐related parameters during the batch phase. However, the 15 mL system was limited to pulse‐based feeding, whereas continuous feeding was used at the reference scales and could also be applied at the remaining cultivation scales. Pulse‐based feeding was identified as the main factor preventing full alignment across scales, as it induced physiological changes that particularly reduced cell lysis and improved productivity. These effects were confirmed at the 150 mL scale. Furthermore, adaptations of milliliter‐scale process conditions, particularly reduced IPTG concentrations used to maintain a constant IPTG‐to‐biomass ratio, substantially affected production performance by doubling the specific product yield and enabling more sustained product formation. These findings emphasize that consistent scale transfer also requires a detailed understanding of how process input parameters affect process performance. Overall, this study demonstrates that model‐based evaluation enables physiology‐informed comparison of bioprocesses across scales and supports identification of process variables critical for knowledge‐driven scale‐down and robust bioprocess development.\n                  </jats:p>",
+    "DOI": "10.1002/bit.70326",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          31
+        ]
+      ],
+      "date-time": "2026-08-31T05:44:38Z",
+      "timestamp": 1788155078000
+    },
+    "page": "3239-3256",
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "title": [
+      "Model‐Driven Monitoring and Parameter‐Based Development of an\n                    <i>Escherichia coli</i>\n                    Fed‐Batch Process for Production of a Fab Antibody Fragment Across Scales"
+    ],
+    "prefix": "10.1002",
+    "volume": "123",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0006-0358-2984",
+        "authenticated-orcid": false,
+        "given": "Fabian",
+        "family": "Schröder‐Kleeberg",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Bioprocess Engineering, Institute of Biotechnology Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0006-3867-1354",
+        "authenticated-orcid": false,
+        "given": "Lucas",
+        "family": "Kaspersetz",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Bioprocess Engineering, Institute of Biotechnology Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Markus",
+        "family": "Zoellkau",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Wacker Biotech GmbH Jena Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Markus",
+        "family": "Glaser",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Wacker Biotech GmbH Jena Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Markus",
+        "family": "Brunner",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Wacker Chemie AG München Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0005-3105-2799",
+        "authenticated-orcid": false,
+        "given": "Christian",
+        "family": "Bosch",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Wacker Chemie AG München Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5125-9093",
+        "authenticated-orcid": false,
+        "given": "Annina",
+        "family": "Kemmer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Bioprocess Engineering, Institute of Biotechnology Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9461-4414",
+        "authenticated-orcid": false,
+        "given": "M. Nicolas Cruz",
+        "family": "Bournazou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Bioprocess Engineering, Institute of Biotechnology Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1214-9713",
+        "authenticated-orcid": false,
+        "given": "Peter",
+        "family": "Neubauer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Bioprocess Engineering, Institute of Biotechnology Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          30
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_12_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.27116"
+      },
+      {
+        "key": "e_1_2_12_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/jctb.5798"
+      },
+      {
+        "key": "e_1_2_12_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-642-30023-3_27"
+      },
+      {
+        "key": "e_1_2_12_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/btpr.3122"
+      },
+      {
+        "key": "e_1_2_12_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.28922"
+      },
+      {
+        "key": "e_1_2_12_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.biotechadv.2022.108071"
+      },
+      {
+        "key": "e_1_2_12_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00449‐018‐1958‐4"
+      },
+      {
+        "key": "e_1_2_12_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.enzmictec.2026.110836"
+      },
+      {
+        "key": "e_1_2_12_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s004490050427"
+      },
+      {
+        "key": "e_1_2_12_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s002530051209"
+      },
+      {
+        "key": "e_1_2_12_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jbiotec.2015.12.023"
+      },
+      {
+        "key": "e_1_2_12_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/femsle/fny236"
+      },
+      {
+        "key": "e_1_2_12_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1139/w00‐026"
+      },
+      {
+        "key": "e_1_2_12_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/cbdv.202500866"
+      },
+      {
+        "key": "e_1_2_12_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1475‐2859‐11‐58"
+      },
+      {
+        "key": "e_1_2_12_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.22825"
+      },
+      {
+        "key": "e_1_2_12_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41598‐019‐53200‐7"
+      },
+      {
+        "key": "e_1_2_12_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/2472630319860775"
+      },
+      {
+        "key": "e_1_2_12_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s002849900320"
+      },
+      {
+        "key": "e_1_2_12_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/elsc.202100159"
+      },
+      {
+        "key": "e_1_2_12_22_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/1097‐0290(20001120)70:4<381::AID‐BIT3>3.0.CO;2‐0"
+      },
+      {
+        "key": "e_1_2_12_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.21127"
+      },
+      {
+        "key": "e_1_2_12_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/jctb.4672"
+      },
+      {
+        "key": "e_1_2_12_25_1",
+        "first-page": "2971",
+        "volume-title": "Computer Aided Chemical Engineering",
+        "author": "Kaspersetz L.",
+        "year": "2024"
+      },
+      {
+        "key": "e_1_2_12_26_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3389/fceng.2022.812140"
+      },
+      {
+        "key": "e_1_2_12_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/jctb.6691"
+      },
+      {
+        "key": "e_1_2_12_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jbiotec.2021.01.009"
+      },
+      {
+        "key": "e_1_2_12_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.202000274"
+      },
+      {
+        "key": "e_1_2_12_30_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/bioengineering11020107"
+      },
+      {
+        "key": "e_1_2_12_31_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-1-0716-2930-7_3"
+      },
+      {
+        "key": "e_1_2_12_32_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.28509"
+      },
+      {
+        "key": "e_1_2_12_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3389/fbioe.2020.00993"
+      },
+      {
+        "key": "e_1_2_12_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/elsc.201700200"
+      },
+      {
+        "key": "e_1_2_12_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.bej.2012.04.007"
+      },
+      {
+        "key": "e_1_2_12_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1385/MB:34:3:355"
+      },
+      {
+        "key": "e_1_2_12_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF00373475"
+      },
+      {
+        "key": "e_1_2_12_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.1068"
+      },
+      {
+        "key": "e_1_2_12_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/btpr.1753"
+      },
+      {
+        "key": "e_1_2_12_40_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12866‐026‐04887‐y"
+      },
+      {
+        "key": "e_1_2_12_41_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pcbi.1005396"
+      },
+      {
+        "key": "e_1_2_12_42_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.compchemeng.2019.106693"
+      },
+      {
+        "key": "e_1_2_12_43_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.compchemeng.2023.108203"
+      },
+      {
+        "key": "e_1_2_12_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.bej.2023.108989"
+      },
+      {
+        "key": "e_1_2_12_45_1",
+        "first-page": "1",
+        "volume-title": "Digital Twins: Applications to the Design and Optimization of Bioprocesses",
+        "author": "Neubauer P.",
+        "year": "2021"
+      },
+      {
+        "key": "e_1_2_12_46_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.260470204"
+      },
+      {
+        "key": "e_1_2_12_47_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.copbio.2010.02.001"
+      },
+      {
+        "key": "e_1_2_12_48_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/9783527683369.ch11"
+      },
+      {
+        "key": "e_1_2_12_49_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.10645"
+      },
+      {
+        "key": "e_1_2_12_50_1",
+        "article-title": "LMFIT: Non‐Linear Least‐Square Minimization and Curve‐Fitting for Python",
+        "author": "Newville M.",
+        "year": "2016",
+        "journal-title": "Astrophysics Source Code Library"
+      },
+      {
+        "key": "e_1_2_12_51_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF00353927"
+      },
+      {
+        "key": "e_1_2_12_52_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.201000406"
+      },
+      {
+        "key": "e_1_2_12_53_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.bej.2010.06.013"
+      },
+      {
+        "key": "e_1_2_12_54_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.260080103"
+      },
+      {
+        "key": "e_1_2_12_55_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF00170927"
+      },
+      {
+        "key": "e_1_2_12_56_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.drudis.2013.07.002"
+      },
+      {
+        "key": "e_1_2_12_57_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/bioengineering12101081"
+      },
+      {
+        "key": "e_1_2_12_58_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/jimb/kuad034"
+      },
+      {
+        "key": "e_1_2_12_59_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/1751‐7915.12713"
+      },
+      {
+        "key": "e_1_2_12_60_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1475‐2859‐7‐30"
+      },
+      {
+        "key": "e_1_2_12_61_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/elsc.201200026"
+      },
+      {
+        "key": "e_1_2_12_62_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jbiotec.2013.01.014"
+      },
+      {
+        "key": "e_1_2_12_63_1",
+        "unstructured": "Svensson M.2006. “The Temperature‐Limited Fed‐Batch Technique for Control ofEscherichia coliCultures.” PhD thesis KTH School of Biotechnology (BIO)."
+      },
+      {
+        "key": "e_1_2_12_64_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1475‐2859‐12‐73"
+      },
+      {
+        "key": "e_1_2_12_65_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12934‐023‐02278‐w"
+      },
+      {
+        "key": "e_1_2_12_66_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1155/2019/8497093"
+      },
+      {
+        "key": "e_1_2_12_67_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0009‐2509(00)00175‐5"
+      },
+      {
+        "key": "e_1_2_12_68_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/cyto.a.20683"
+      },
+      {
+        "key": "e_1_2_12_69_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-319-41966-4_6"
+      },
+      {
+        "key": "e_1_2_12_70_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1021/bp9801087"
+      }
+    ],
+    "container-title": [
+      "Biotechnology and Bioengineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/pdf/10.1002/bit.70326",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full-xml/10.1002/bit.70326",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/pdf/10.1002/bit.70326",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ],
+      "date-time": "2026-11-30T04:07:46Z",
+      "timestamp": 1796011666000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/bit.70326"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          30
+        ]
+      ]
+    },
+    "references-count": 69,
+    "journal-issue": {
+      "issue": "12",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/bit.70326"
+    ],
+    "URL": "https://doi.org/10.1002/bit.70326",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "0006-3592",
+      "1097-0290"
+    ],
+    "issn-type": [
+      {
+        "value": "0006-3592",
+        "type": "print"
+      },
+      {
+        "value": "1097-0290",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          30
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2025-11-03",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2026-07-24",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2026-08-30",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  }
+}

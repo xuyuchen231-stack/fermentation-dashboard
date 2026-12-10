@@ -1,0 +1,175 @@
+{
+  "doi": "10.6084/m9.figshare.26181083.v1",
+  "api_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.26181083.v1",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.6084/m9.figshare.26181083.v1",
+    "prefix": "10.6084",
+    "suffix": "m9.figshare.26181083.v1",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "Bachleitner, Simone",
+        "givenName": "Simone",
+        "familyName": "Bachleitner",
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-0048-5701",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ],
+        "affiliation": []
+      },
+      {
+        "name": "Severinsen, Manja Mølgaard",
+        "givenName": "Manja Mølgaard",
+        "familyName": "Severinsen",
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-5169-6082",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ],
+        "affiliation": []
+      },
+      {
+        "name": "Lutz, Gregor",
+        "givenName": "Gregor",
+        "familyName": "Lutz",
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0009-0008-1305-3968",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ],
+        "affiliation": []
+      },
+      {
+        "name": "Mattanovich, Diethard",
+        "givenName": "Diethard",
+        "familyName": "Mattanovich",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "title": "Overexpression of<b> </b>the transcriptional activators Mxr1 and Mit1 enhances lactic acid production on methanol in <i>Komagataella phaffii</i>"
+      }
+    ],
+    "publisher": "figshare",
+    "container": {},
+    "publicationYear": 2024,
+    "subjects": [
+      {
+        "subject": "Bioprocessing, bioproduction and bioproducts",
+        "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+        "subjectScheme": "ANZSRC Fields of Research",
+        "classificationCode": "310602"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2024-07-25",
+        "dateType": "Created"
+      },
+      {
+        "date": "2024-07-25",
+        "dateType": "Updated"
+      },
+      {
+        "date": "2024",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsIdenticalTo",
+        "relatedIdentifier": "10.6084/m9.figshare.26181083",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [
+      "45503 Bytes"
+    ],
+    "formats": [],
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "The presence of lactic acid has a repressive effect on methanol utilizing genes in <i>Komagataella phaffii</i>Overexpression of the transcription factor genes <i>MXR1</i> and <i>MIT1</i> leads to higher expression of <i>AOX1</i> and <i>FDH1</i> and improves lactic acid production on MeOH in bioreactor cultivationsKeeping MeOH concentration at 2 % is beneficial for lactic acid production",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [
+      {
+        "schemeUri": "https://ror.org",
+        "awardTitle": "innoVative bIo-based chains for CO2 VALorisation as aDded-value organIc acids",
+        "funderName": "European Commission",
+        "awardNumber": "101000441",
+        "funderIdentifier": "https://ror.org/00k4n6c32",
+        "funderIdentifierType": "ROR"
+      }
+    ],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjQvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC42MDg0L005LkZJR1NIQVJFLjI2MTgxMDgzLlYxPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+U2ltb25lIEJhY2hsZWl0bmVyPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5TaW1vbmU8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+QmFjaGxlaXRuZXI8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPjAwMDAtMDAwMi0wMDQ4LTU3MDE8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5NYW5qYSBNw7hsZ2FhcmQgU2V2ZXJpbnNlbjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+TWFuamEgTcO4bGdhYXJkPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlNldmVyaW5zZW48L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPjAwMDAtMDAwMi01MTY5LTYwODI8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5HcmVnb3IgTHV0ejwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+R3JlZ29yPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkx1dHo8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPjAwMDktMDAwOC0xMzA1LTM5Njg8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5EaWV0aGFyZCBNYXR0YW5vdmljaDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+RGlldGhhcmQ8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TWF0dGFub3ZpY2g8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPk92ZXJleHByZXNzaW9uIG9mJmx0O2ImZ3Q7ICZsdDsvYiZndDt0aGUgdHJhbnNjcmlwdGlvbmFsIGFjdGl2YXRvcnMgTXhyMSBhbmQgTWl0MSBlbmhhbmNlcyBsYWN0aWMgYWNpZCBwcm9kdWN0aW9uIG9uIG1ldGhhbm9sIGluICZsdDtpJmd0O0tvbWFnYXRhZWxsYSBwaGFmZmlpJmx0Oy9pJmd0OzwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij4mbHQ7cCBkaXI9Imx0ciImZ3Q7VGhlIHByZXNlbmNlIG9mIGxhY3RpYyBhY2lkIGhhcyBhIHJlcHJlc3NpdmUgZWZmZWN0IG9uIG1ldGhhbm9sIHV0aWxpemluZyBnZW5lcyBpbiAmbHQ7aSZndDtLb21hZ2F0YWVsbGEgcGhhZmZpaSZsdDsvaSZndDsmbHQ7L3AmZ3Q7Jmx0O3AgZGlyPSJsdHIiJmd0O092ZXJleHByZXNzaW9uIG9mIHRoZSB0cmFuc2NyaXB0aW9uIGZhY3RvciBnZW5lcyAmbHQ7aSZndDtNWFIxJmx0Oy9pJmd0OyBhbmQgJmx0O2kmZ3Q7TUlUMSZsdDsvaSZndDsgbGVhZHMgdG8gaGlnaGVyIGV4cHJlc3Npb24gb2YgJmx0O2kmZ3Q7QU9YMSZsdDsvaSZndDsgYW5kICZsdDtpJmd0O0ZESDEmbHQ7L2kmZ3Q7IGFuZCBpbXByb3ZlcyBsYWN0aWMgYWNpZCBwcm9kdWN0aW9uIG9uIE1lT0ggaW4gYmlvcmVhY3RvciBjdWx0aXZhdGlvbnMmbHQ7L3AmZ3Q7Jmx0O3AgZGlyPSJsdHIiJmd0O0tlZXBpbmcgTWVPSCBjb25jZW50cmF0aW9uIGF0IDIgJSBpcyBiZW5lZmljaWFsIGZvciBsYWN0aWMgYWNpZCBwcm9kdWN0aW9uJmx0Oy9wJmd0OzwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Qgc2NoZW1lVVJJPSJodHRwOi8vd3d3LmFicy5nb3YuYXUvYXVzc3RhdHMvYWJzQC5uc2YvMC82QkI0MjdBQjk2OTZDMjI1Q0EyNTc0MTgwMDA0NDYzRSIgc3ViamVjdFNjaGVtZT0iQU5aU1JDIEZpZWxkcyBvZiBSZXNlYXJjaCIgY2xhc3NpZmljYXRpb25Db2RlPSIzMTA2MDIiPkJpb3Byb2Nlc3NpbmcsIGJpb3Byb2R1Y3Rpb24gYW5kIGJpb3Byb2R1Y3RzPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPHB1Ymxpc2hlcj5maWdzaGFyZTwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNDwvcHVibGljYXRpb25ZZWFyPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJDcmVhdGVkIj4yMDI0LTA3LTI1PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiPjIwMjQtMDctMjU8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkRhdGFzZXQ8L3Jlc291cmNlVHlwZT4KICA8c2l6ZXM+CiAgICA8c2l6ZT40NTUwMyBCeXRlczwvc2l6ZT4KICA8L3NpemVzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNJZGVudGljYWxUbyI+MTAuNjA4NC9tOS5maWdzaGFyZS4yNjE4MTA4MzwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8iPkNDIEJZIDQuMDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZnVuZGluZ1JlZmVyZW5jZXM+CiAgICA8ZnVuZGluZ1JlZmVyZW5jZT4KICAgICAgPGZ1bmRlck5hbWU+RXVyb3BlYW4gQ29tbWlzc2lvbjwvZnVuZGVyTmFtZT4KICAgICAgPGZ1bmRlcklkZW50aWZpZXIgZnVuZGVySWRlbnRpZmllclR5cGU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmcvIj5odHRwczovL3Jvci5vcmcvMDBrNG42YzMyPC9mdW5kZXJJZGVudGlmaWVyPgogICAgICA8YXdhcmROdW1iZXI+MTAxMDAwNDQxPC9hd2FyZE51bWJlcj4KICAgICAgPGF3YXJkVGl0bGU+aW5ub1ZhdGl2ZSBiSW8tYmFzZWQgY2hhaW5zIGZvciBDTzIgVkFMb3Jpc2F0aW9uIGFzIGFEZGVkLXZhbHVlIG9yZ2FuSWMgYWNpZHM8L2F3YXJkVGl0bGU+CiAgICA8L2Z1bmRpbmdSZWZlcmVuY2U+CiAgPC9mdW5kaW5nUmVmZXJlbmNlcz4KPC9yZXNvdXJjZT4=",
+    "url": "https://figshare.com/articles/dataset/Overexpression_of_b_b_the_transcriptional_activators_Mxr1_and_Mit1_enhances_lactic_acid_production_on_methanol_in_i_Komagataella_phaffii_i_/26181083/1",
+    "contentUrl": null,
+    "metadataVersion": 0,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 1,
+    "viewsOverTime": [
+      {
+        "yearMonth": "2026-08",
+        "total": 1
+      }
+    ],
+    "downloadCount": 0,
+    "downloadsOverTime": [
+      {
+        "yearMonth": "2026-08",
+        "total": 0
+      }
+    ],
+    "referenceCount": 0,
+    "citationCount": 0,
+    "citationsOverTime": [],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2024-07-25T10:59:36.000Z",
+    "registered": "2024-07-25T10:59:37.000Z",
+    "published": "2024",
+    "updated": "2024-07-25T10:59:37.000Z"
+  }
+}

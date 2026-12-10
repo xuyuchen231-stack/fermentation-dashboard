@@ -1,0 +1,5 @@
+model,records,awake_wall_sum_seconds,python_cpu_sum_seconds,node_cpu_sum_seconds,node_cpu_measured_records
+balance_inhibition,2671,229.39871260021755,215.671875,0.140625,2671
+balance_inhibition_loss,2671,275.7360169999956,260.53125,0.21875,2671
+balance_monod,2671,158.96555239984446,147.40625,0.0625,2671
+platform_calibrated,2671,53360.2154429001,741.546875,52048.0,2671

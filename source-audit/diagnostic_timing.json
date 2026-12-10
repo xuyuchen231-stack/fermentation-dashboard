@@ -1,0 +1,1 @@
+{"wall_seconds": 573.159012600001, "awake_seconds": 573.1593066999994, "seeds": 90, "budgets": [23, 200], "selection": "270..359 covers all 90 holdout/scale/noise/omit combinations; chosen before refits"}

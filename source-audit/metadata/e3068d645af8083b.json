@@ -1,0 +1,144 @@
+{
+  "doi": "10.48436/h3mkd-fav87",
+  "api_url": "https://api.datacite.org/dois/10.48436%2Fh3mkd-fav87",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.48436/h3mkd-fav87",
+    "prefix": "10.48436",
+    "suffix": "h3mkd-fav87",
+    "identifiers": [
+      {
+        "identifier": "oai:researchdata.tuwien.ac.at:h3mkd-fav87",
+        "identifierType": "oai"
+      }
+    ],
+    "alternateIdentifiers": [
+      {
+        "alternateIdentifierType": "oai",
+        "alternateIdentifier": "oai:researchdata.tuwien.ac.at:h3mkd-fav87"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Shirvani, Roghayeh",
+        "nameType": "Personal",
+        "givenName": "Roghayeh",
+        "familyName": "Shirvani",
+        "affiliation": [
+          "TU Wien"
+        ],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "title": "In vitro and in vivo characterization of a new-to-nature pathway for formaldehyde assimilation in methylotrophic yeast Komagataella phaffii"
+      }
+    ],
+    "publisher": "TU Wien",
+    "container": {},
+    "publicationYear": 2025,
+    "subjects": [
+      {
+        "subject": "Chemical sciences",
+        "subjectScheme": "FOS"
+      },
+      {
+        "subject": "FOS: Chemical sciences",
+        "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "Biochemistry"
+      },
+      {
+        "subject": "Komagataella phaffii"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2025-12-11",
+        "dateType": "Issued"
+      },
+      {
+        "date": "2025-12-23",
+        "dateType": "Submitted"
+      }
+    ],
+    "language": "en",
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsSupplementedBy",
+        "relatedIdentifier": "https://gitlab.tuwien.ac.at/roghayeh.shirvani/in-vitro-and-in-vivo-characterization-of-a-new-to-nature-pathway-for-formaldehyde-assimilation-in-methylotrophic-yeast-komagataella-phaffii",
+        "resourceTypeGeneral": "Software",
+        "relatedIdentifierType": "URL"
+      },
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.48436/z0bam-3za50",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": "v2",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "This repository contains the raw data, processed data used for analysis, and the scripts for generating the figures and tables presented in the manuscript, In vitro and in vivo characterization of a new-to-nature pathway for formaldehyde assimilation in methylotrophic yeast Komagataella phaffii.\n\nFig 2. A was visualized from the data files \"Chi.Bio_FLS pool (MeOH).xlsx\" and \"Chi.Bio_XuMP– (MeOH).xlsx\".  Fig 2. B was visualized from the data file \"Chi.Bio_FLS pool (MeOH+DHA).xlsx\". Fig 2. C was visualized from the data file \"Chi.Bio_XuMP– (MeOH+DHA).xlsx\". Fig 2. D was visualized from the data files \"Chi.Bio_FLS pool (MeOH+DHA).xlsx\" and \"Chi.Bio_XuMP– (MeOH+DHA).xlsx\".\n\nFig 3. D was visualized from the data file \"LC_MS_DHA_R.xlsx\" and using the R script \"DHA measurement and visualization (Fig. 3D)\". Fig 3. E was visualized from the data file \"LC_MS_GALD_R.xlsx\" and using the R script \"GALD measurement and visualization (Fig. 3E)\".\n\nFig 4. A, B, C, D, E, and F were visualized from the data files \"AOX1.csv\", \"AOX2.csv\", \"FLS.csv\", \"DAS1.csv\", \"DAS2.csv\" \"DAK2.csv\", respectively and using the Python script \"Protein intensities from proteomics data (Fig 4. A, B, C, D, E, F)\".\n\nFig 5. A was calculated and visualized from the data file \"DASGIP_DATAFILE_RS.xlsx\" and using the R script \"DASGIP2 DCW visualization (Fig 5. A)\". Fig 5. B was calculated and visualized from the data file \"MeOHCon.xlsx\" using the R script \"DASGIP2 MeOH visualization (Fig. 5. B)\". Fig 5. C was calculated and visualized from the data file \"MeOH.xlsx\" and using the R script \"DASGIP2 MeOH visualization (Fig. 5. C)\". Table 2 is calculated from the raw data in the file \"DASGIP_DATAFILE_RS.xlsx\".csv\".\n\nTable 2 was calculated from the raw data in the file \"DASGIP_DATAFILE_RS.xlsx\".csv\".\n\nFig S2 was calculated and visualized from the data file \"Kphaffiiproteom.xlsx\" and using the R script \"PCA analysis of proteomics data (Fig. S1)\". Fig S3 was calculated and visualized from the data file \"Proteomics_strains_log2_FC.csv\" and using the Python script \"Proteomics_Log2FC_AdjPvalue_Volcano plot\". Table S7 was calculated from the raw data in the file \"43_K_phaffi_proteome_analysis.xlsx\". \n\nNote: This is an updated version of the previous one. Some files not mentioned in the publication have been removed, and new data, mainly on Chi.Bio cultivation has been added.  ",
+        "descriptionType": "Abstract"
+      },
+      {
+        "lang": "eng",
+        "description": "Formolase (FLS) is the first synthetic enzyme to catalyse the formose reaction, wherein formaldehyde is converted to dihydroxyacetone (DHA). It is thus uniquely suited for the construction of synthetic methanol assimilation cascades, proceeding via methanol oxidation to formaldehyde condensation to DHA, and finally ATP-dependent conversion to dihydroxyacetonephosphate (DHAP). Compared to the native xylulose monophosphate (XuMP) cycle of methylotrophic yeasts, this pathway produces DHAP in fewer catalytic steps, without the need for acceptor recycling and at the cost of less ATP. Here, we implement FLS-based formaldehyde assimilation in Komagataella phaffii, a methylotrophic yeast used on an industrial scale to produce bioproducts, particularly proteins. To this end, an optimized FLS gene with a peroxisomal targeting signal (PTS1) under the control of a methanol-inducible promoter was integrated into the genome of a XuMP-deficient K. phaffii strain. Transformants with high copy numbers of the FLS gene produced up to 53.65 ± 2.15 µM·min-1 DHA in cell-free extract (CFE).  In small-scale bioreactor cultivation in minimal media with methanol as the carbon source, the FLS strains outgrew their parental strain, confirming the in vivo functionality of this linear methanol assimilation pathway. FLS strains also exhibited sustained growth on methanol following DHA growth phases in continuous turbidostat cultivation. This was in stark contrast to the parental strain (XuMP–), which exhibited a reduction in OD600. In the fed-batch phase of cultivations on methanol feed, the FLS-producing strain showed a biomass yield on methanol of 0.27 ± 0·09 g·g-1 and a biomass formation rate of 0.0113 g·h-1. This work lays the foundation for the implementation of a more energy-efficient methanol assimilation pathway as the basis for sustainable bioproduction in yeasts. ",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNDg0MzYvSDNNS0QtRkFWODc8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlNoaXJ2YW5pLCBSb2doYXllaDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+Um9naGF5ZWg8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+U2hpcnZhbmk8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNGQ4MzZxNjIiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5UVSBXaWVuPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+SW4gdml0cm8gYW5kIGluIHZpdm8gY2hhcmFjdGVyaXphdGlvbiBvZiBhIG5ldy10by1uYXR1cmUgcGF0aHdheSBmb3IgZm9ybWFsZGVoeWRlIGFzc2ltaWxhdGlvbiBpbiBtZXRoeWxvdHJvcGhpYyB5ZWFzdCBLb21hZ2F0YWVsbGEgcGhhZmZpaTwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5UVSBXaWVuPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI1PC9wdWJsaWNhdGlvblllYXI+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ii8+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRk9TIj5DaGVtaWNhbCBzY2llbmNlczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkJpb2NoZW1pc3RyeTwvc3ViamVjdD4KICAgIDxzdWJqZWN0PktvbWFnYXRhZWxsYSBwaGFmZmlpPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAyNS0xMi0xMTwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiPjIwMjUtMTItMjM8L2RhdGU+CiAgPC9kYXRlcz4KICA8bGFuZ3VhZ2U+ZW5nPC9sYW5ndWFnZT4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0ib2FpIj5vYWk6cmVzZWFyY2hkYXRhLnR1d2llbi5hYy5hdDpoM21rZC1mYXY4NzwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJVUkwiIHJlbGF0aW9uVHlwZT0iSXNTdXBwbGVtZW50ZWRCeSIgcmVzb3VyY2VUeXBlR2VuZXJhbD0iU29mdHdhcmUiPmh0dHBzOi8vZ2l0bGFiLnR1d2llbi5hYy5hdC9yb2doYXllaC5zaGlydmFuaS9pbi12aXRyby1hbmQtaW4tdml2by1jaGFyYWN0ZXJpemF0aW9uLW9mLWEtbmV3LXRvLW5hdHVyZS1wYXRod2F5LWZvci1mb3JtYWxkZWh5ZGUtYXNzaW1pbGF0aW9uLWluLW1ldGh5bG90cm9waGljLXllYXN0LWtvbWFnYXRhZWxsYS1waGFmZmlpPC9yZWxhdGVkSWRlbnRpZmllcj4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1ZlcnNpb25PZiI+MTAuNDg0MzYvejBiYW0tM3phNTA8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxzaXplcy8+CiAgPGZvcm1hdHMvPgogIDx2ZXJzaW9uPnYyPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvbGVnYWxjb2RlIiByaWdodHNJZGVudGlmaWVyPSJjYy1ieS00LjAiIHJpZ2h0c0lkZW50aWZpZXJTY2hlbWU9InNwZHgiPkNyZWF0aXZlIENvbW1vbnMgQXR0cmlidXRpb24gNC4wIEludGVybmF0aW9uYWw8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5UaGlzIHJlcG9zaXRvcnkgY29udGFpbnMgdGhlIHJhdyBkYXRhLCBwcm9jZXNzZWQgZGF0YSB1c2VkIGZvciBhbmFseXNpcywgYW5kIHRoZSBzY3JpcHRzIGZvciBnZW5lcmF0aW5nIHRoZSBmaWd1cmVzIGFuZCB0YWJsZXMgcHJlc2VudGVkIGluIHRoZSBtYW51c2NyaXB0LCBJbiB2aXRybyBhbmQgaW4gdml2byBjaGFyYWN0ZXJpemF0aW9uIG9mIGEgbmV3LXRvLW5hdHVyZSBwYXRod2F5IGZvciBmb3JtYWxkZWh5ZGUgYXNzaW1pbGF0aW9uIGluIG1ldGh5bG90cm9waGljIHllYXN0IEtvbWFnYXRhZWxsYSBwaGFmZmlpLgoKRmlnIDIuIEEgd2FzIHZpc3VhbGl6ZWQgZnJvbSB0aGUgZGF0YSBmaWxlcyAiQ2hpLkJpb19GTFMgcG9vbCAoTWVPSCkueGxzeCIgYW5kICJDaGkuQmlvX1h1TVDigJMgKE1lT0gpLnhsc3giLsKgIEZpZyAyLiBCIHdhcyB2aXN1YWxpemVkIGZyb20gdGhlIGRhdGEgZmlsZSAiQ2hpLkJpb19GTFMgcG9vbCAoTWVPSCtESEEpLnhsc3giLiBGaWcgMi4gQyB3YXMgdmlzdWFsaXplZCBmcm9tIHRoZSBkYXRhIGZpbGUgIkNoaS5CaW9fWHVNUOKAkyAoTWVPSCtESEEpLnhsc3giLiBGaWcgMi4gRCB3YXMgdmlzdWFsaXplZCBmcm9tIHRoZSBkYXRhIGZpbGVzICJDaGkuQmlvX0ZMUyBwb29sIChNZU9IK0RIQSkueGxzeCIgYW5kICJDaGkuQmlvX1h1TVDigJMgKE1lT0grREhBKS54bHN4Ii4KCkZpZyAzLiBEIHdhcyB2aXN1YWxpemVkIGZyb20gdGhlIGRhdGEgZmlsZSAiTENfTVNfREhBX1IueGxzeCIgYW5kIHVzaW5nIHRoZSBSIHNjcmlwdCAiREhBIG1lYXN1cmVtZW50IGFuZCB2aXN1YWxpemF0aW9uIChGaWcuIDNEKSIuIEZpZyAzLiBFIHdhcyB2aXN1YWxpemVkIGZyb20gdGhlIGRhdGEgZmlsZSAiTENfTVNfR0FMRF9SLnhsc3giIGFuZCB1c2luZyB0aGUgUiBzY3JpcHQgIkdBTEQgbWVhc3VyZW1lbnQgYW5kIHZpc3VhbGl6YXRpb24gKEZpZy4gM0UpIi4KCkZpZyA0LiBBLCBCLCBDLCBELCBFLCBhbmQgRiB3ZXJlIHZpc3VhbGl6ZWQgZnJvbSB0aGUgZGF0YSBmaWxlcyAiQU9YMS5jc3YiLCAiQU9YMi5jc3YiLCAiRkxTLmNzdiIsICJEQVMxLmNzdiIsICJEQVMyLmNzdiIgIkRBSzIuY3N2IiwgcmVzcGVjdGl2ZWx5IGFuZCB1c2luZyB0aGUgUHl0aG9uIHNjcmlwdCAiUHJvdGVpbiBpbnRlbnNpdGllcyBmcm9tIHByb3Rlb21pY3MgZGF0YSAoRmlnIDQuIEEsIEIsIEMsIEQsIEUsIEYpIi4KCkZpZyA1LiBBIHdhcyBjYWxjdWxhdGVkIGFuZCB2aXN1YWxpemVkIGZyb20gdGhlIGRhdGEgZmlsZSAiREFTR0lQX0RBVEFGSUxFX1JTLnhsc3giIGFuZCB1c2luZyB0aGUgUiBzY3JpcHQgIkRBU0dJUDIgRENXIHZpc3VhbGl6YXRpb24gKEZpZyA1LiBBKSIuIEZpZyA1LiBCIHdhcyBjYWxjdWxhdGVkIGFuZCB2aXN1YWxpemVkIGZyb20gdGhlIGRhdGEgZmlsZSAiTWVPSENvbi54bHN4IiB1c2luZyB0aGUgUiBzY3JpcHQgIkRBU0dJUDIgTWVPSCB2aXN1YWxpemF0aW9uIChGaWcuIDUuIEIpIi4gRmlnIDUuIEMgd2FzIGNhbGN1bGF0ZWQgYW5kIHZpc3VhbGl6ZWQgZnJvbSB0aGUgZGF0YSBmaWxlICJNZU9ILnhsc3giIGFuZCB1c2luZyB0aGUgUiBzY3JpcHQgIkRBU0dJUDIgTWVPSCB2aXN1YWxpemF0aW9uIChGaWcuIDUuIEMpIi4gVGFibGUgMiBpcyBjYWxjdWxhdGVkIGZyb20gdGhlIHJhdyBkYXRhIGluIHRoZSBmaWxlICJEQVNHSVBfREFUQUZJTEVfUlMueGxzeCIuY3N2Ii4KClRhYmxlIDIgd2FzIGNhbGN1bGF0ZWQgZnJvbSB0aGUgcmF3IGRhdGEgaW4gdGhlIGZpbGUgIkRBU0dJUF9EQVRBRklMRV9SUy54bHN4Ii5jc3YiLgoKRmlnIFMyIHdhcyBjYWxjdWxhdGVkIGFuZCB2aXN1YWxpemVkIGZyb20gdGhlIGRhdGEgZmlsZSAiS3BoYWZmaWlwcm90ZW9tLnhsc3giIGFuZCB1c2luZyB0aGUgUiBzY3JpcHQgIlBDQSBhbmFseXNpcyBvZiBwcm90ZW9taWNzIGRhdGEgKEZpZy4gUzEpIi4gRmlnIFMzIHdhcyBjYWxjdWxhdGVkIGFuZCB2aXN1YWxpemVkIGZyb20gdGhlIGRhdGEgZmlsZSAiUHJvdGVvbWljc19zdHJhaW5zX2xvZzJfRkMuY3N2IiBhbmQgdXNpbmcgdGhlIFB5dGhvbiBzY3JpcHQgIlByb3Rlb21pY3NfTG9nMkZDX0FkalB2YWx1ZV9Wb2xjYW5vIHBsb3QiLiBUYWJsZSBTNyB3YXMgY2FsY3VsYXRlZCBmcm9tIHRoZSByYXcgZGF0YSBpbiB0aGUgZmlsZSAiNDNfS19waGFmZmlfcHJvdGVvbWVfYW5hbHlzaXMueGxzeCIuwqAKCk5vdGU6IFRoaXMgaXMgYW4gdXBkYXRlZCB2ZXJzaW9uIG9mIHRoZSBwcmV2aW91cyBvbmUuIFNvbWUgZmlsZXMgbm90IG1lbnRpb25lZCBpbiB0aGUgcHVibGljYXRpb24gaGF2ZSBiZWVuIHJlbW92ZWQsIGFuZCBuZXcgZGF0YSwgbWFpbmx5IG9uIENoaS5CaW8gY3VsdGl2YXRpb24gaGFzIGJlZW4gYWRkZWQuIMKgPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiB4bWw6bGFuZz0iZW5nIiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5Gb3Jtb2xhc2UgKEZMUykgaXMgdGhlIGZpcnN0IHN5bnRoZXRpYyBlbnp5bWUgdG8gY2F0YWx5c2UgdGhlIGZvcm1vc2UgcmVhY3Rpb24sIHdoZXJlaW4gZm9ybWFsZGVoeWRlIGlzIGNvbnZlcnRlZCB0byBkaWh5ZHJveHlhY2V0b25lIChESEEpLiBJdCBpcyB0aHVzIHVuaXF1ZWx5IHN1aXRlZCBmb3IgdGhlIGNvbnN0cnVjdGlvbiBvZiBzeW50aGV0aWMgbWV0aGFub2wgYXNzaW1pbGF0aW9uIGNhc2NhZGVzLCBwcm9jZWVkaW5nIHZpYSBtZXRoYW5vbCBveGlkYXRpb24gdG8gZm9ybWFsZGVoeWRlIGNvbmRlbnNhdGlvbiB0byBESEEsIGFuZCBmaW5hbGx5IEFUUC1kZXBlbmRlbnQgY29udmVyc2lvbiB0byBkaWh5ZHJveHlhY2V0b25lcGhvc3BoYXRlIChESEFQKS4gQ29tcGFyZWQgdG8gdGhlIG5hdGl2ZSB4eWx1bG9zZSBtb25vcGhvc3BoYXRlIChYdU1QKSBjeWNsZSBvZiBtZXRoeWxvdHJvcGhpYyB5ZWFzdHMsIHRoaXMgcGF0aHdheSBwcm9kdWNlcyBESEFQIGluIGZld2VyIGNhdGFseXRpYyBzdGVwcywgd2l0aG91dCB0aGUgbmVlZCBmb3IgYWNjZXB0b3IgcmVjeWNsaW5nIGFuZCBhdCB0aGUgY29zdCBvZiBsZXNzIEFUUC4gSGVyZSwgd2UgaW1wbGVtZW50IEZMUy1iYXNlZCBmb3JtYWxkZWh5ZGUgYXNzaW1pbGF0aW9uIGluIEtvbWFnYXRhZWxsYSBwaGFmZmlpLCBhIG1ldGh5bG90cm9waGljIHllYXN0IHVzZWQgb24gYW4gaW5kdXN0cmlhbCBzY2FsZSB0byBwcm9kdWNlIGJpb3Byb2R1Y3RzLCBwYXJ0aWN1bGFybHkgcHJvdGVpbnMuIFRvIHRoaXMgZW5kLCBhbiBvcHRpbWl6ZWQgRkxTIGdlbmUgd2l0aCBhIHBlcm94aXNvbWFsIHRhcmdldGluZyBzaWduYWwgKFBUUzEpIHVuZGVyIHRoZSBjb250cm9sIG9mIGEgbWV0aGFub2wtaW5kdWNpYmxlIHByb21vdGVyIHdhcyBpbnRlZ3JhdGVkIGludG8gdGhlIGdlbm9tZSBvZiBhIFh1TVAtZGVmaWNpZW50IEsuIHBoYWZmaWkgc3RyYWluLiBUcmFuc2Zvcm1hbnRzIHdpdGggaGlnaCBjb3B5IG51bWJlcnMgb2YgdGhlIEZMUyBnZW5lIHByb2R1Y2VkIHVwIHRvIDUzLjY1IMKxIDIuMTUgwrVNwrdtaW4tMSBESEEgaW4gY2VsbC1mcmVlIGV4dHJhY3QgKENGRSkuIMKgSW4gc21hbGwtc2NhbGUgYmlvcmVhY3RvciBjdWx0aXZhdGlvbiBpbiBtaW5pbWFsIG1lZGlhIHdpdGggbWV0aGFub2wgYXMgdGhlIGNhcmJvbiBzb3VyY2UsIHRoZSBGTFMgc3RyYWlucyBvdXRncmV3IHRoZWlyIHBhcmVudGFsIHN0cmFpbiwgY29uZmlybWluZyB0aGUgaW4gdml2byBmdW5jdGlvbmFsaXR5IG9mIHRoaXMgbGluZWFyIG1ldGhhbm9sIGFzc2ltaWxhdGlvbiBwYXRod2F5LiBGTFMgc3RyYWlucyBhbHNvIGV4aGliaXRlZCBzdXN0YWluZWQgZ3Jvd3RoIG9uIG1ldGhhbm9sIGZvbGxvd2luZyBESEEgZ3Jvd3RoIHBoYXNlcyBpbiBjb250aW51b3VzIHR1cmJpZG9zdGF0IGN1bHRpdmF0aW9uLiBUaGlzIHdhcyBpbiBzdGFyayBjb250cmFzdCB0byB0aGUgcGFyZW50YWwgc3RyYWluIChYdU1Q4oCTKSwgd2hpY2ggZXhoaWJpdGVkIGEgcmVkdWN0aW9uIGluIE9ENjAwLiBJbiB0aGUgZmVkLWJhdGNoIHBoYXNlIG9mIGN1bHRpdmF0aW9ucyBvbiBtZXRoYW5vbCBmZWVkLCB0aGUgRkxTLXByb2R1Y2luZyBzdHJhaW4gc2hvd2VkIGEgYmlvbWFzcyB5aWVsZCBvbiBtZXRoYW5vbCBvZiAwLjI3IMKxIDDCtzA5IGfCt2ctMSBhbmQgYSBiaW9tYXNzIGZvcm1hdGlvbiByYXRlIG9mIDAuMDExMyBnwrdoLTEuIFRoaXMgd29yayBsYXlzIHRoZSBmb3VuZGF0aW9uIGZvciB0aGUgaW1wbGVtZW50YXRpb24gb2YgYSBtb3JlIGVuZXJneS1lZmZpY2llbnQgbWV0aGFub2wgYXNzaW1pbGF0aW9uIHBhdGh3YXkgYXMgdGhlIGJhc2lzIGZvciBzdXN0YWluYWJsZSBiaW9wcm9kdWN0aW9uIGluIHllYXN0cy7CoDwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+Cg==",
+    "url": "https://researchdata.tuwien.ac.at/doi/10.48436/h3mkd-fav87",
+    "contentUrl": null,
+    "metadataVersion": 1,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "api",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "viewsOverTime": [],
+    "downloadCount": 0,
+    "downloadsOverTime": [],
+    "referenceCount": 0,
+    "citationCount": 0,
+    "citationsOverTime": [],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 1,
+    "created": "2026-01-14T11:00:49.000Z",
+    "registered": "2026-01-14T11:00:49.000Z",
+    "published": "2025",
+    "updated": "2026-01-15T10:46:01.000Z"
+  }
+}

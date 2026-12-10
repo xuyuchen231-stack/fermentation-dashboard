@@ -1,0 +1,33 @@
+task,doi,unit,title,evidence,series_eligible,notes
+bach3_lactate,10.6084/m9.figshare.26181083.v1,g/L,bach3_lactate,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+bach5b_lactate,10.6084/m9.figshare.26181083.v1,g/L,bach5b_lactate,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+bach5d_lactate,10.6084/m9.figshare.26181083.v1,g/L,bach5d_lactate,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+bach6b_lactate,10.6084/m9.figshare.26181083.v1,g/L,bach6b_lactate,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+bach6d_lactate,10.6084/m9.figshare.26181083.v1,g/L,bach6d_lactate,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+bach6d_meoh,10.6084/m9.figshare.26181083.v1,g/L,bach6d_meoh,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+bach6f_lactate,10.6084/m9.figshare.26181083.v1,g/L,bach6f_lactate,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+bach6f_meoh,10.6084/m9.figshare.26181083.v1,g/L,bach6f_meoh,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+bach7a_lactate,10.6084/m9.figshare.26181083.v1,g/L,bach7a_lactate,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+sev2b_itaconate_mass,10.6084/m9.figshare.25913494.v1,g,sev2b_itaconate_mass,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+sev2b_viable_od,10.6084/m9.figshare.25913494.v1,viability-adjusted OD600,sev2b_viable_od,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab1104_3hp,10.34810/data1104,g/L,uab1104_3hp,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab1104_glycerol,10.34810/data1104,g/L,uab1104_glycerol,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab1807_3hp,10.34810/data1807,g/L,uab1807_3hp,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab2286_glucose,10.34810/data2286,g/L,uab2286_glucose,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab2286_acetate,10.34810/data2286,g/L,uab2286_acetate,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab2286_protein,10.34810/data2286,mg/mL,uab2286_protein,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab2286_vol_activity,10.34810/data2286,AU/L,uab2286_vol_activity,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab1118_activity_growth_series,10.34810/data1118,AU/mL,uab1118_activity_growth_series,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab1118_arabitol,10.34810/data1118,g/L,uab1118_arabitol,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab1118_succinate,10.34810/data1118,g/L,uab1118_succinate,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab1118_glucose,10.34810/data1118,g/L,uab1118_glucose,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab1118_activity_prorol,10.34810/data1118,AU/mL,uab1118_activity_prorol,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+uab1118_activity_calb,10.34810/data1118,AU/mL,uab1118_activity_calb,published_panel,True,Additional variable from existing study; grouping does not establish biological independence.
+yu_s5_od,10.1038/s41467-025-65793-x,OD600,yu_s5_od,published_panel,True,Raw replicate labels; biological independence unconfirmed; single panel group.
+berlin19528_fluo_gfp,10.14279/depositonce-19528,RFU,berlin19528_fluo_gfp,one_campaign,True,"24 parallel reactors kept in one campaign group; no independent-study claim; published means, or within-timestamp assay means where mean file is absent."
+berlin24508_substrate,10.14279/depositonce-24508,source sheet scale,berlin24508_substrate,one_study,True,Only F10 and F11 primary sheets; no_YE reprocessed sheets excluded. Unit not inferred.
+berlin24508_acetate,10.14279/depositonce-24508,source sheet scale,berlin24508_acetate,one_study,True,Only F10 and F11 primary sheets; no_YE reprocessed sheets excluded. Unit not inferred.
+berlin24508_protein,10.14279/depositonce-24508,source sheet scale,berlin24508_protein,one_study,True,Only F10 and F11 primary sheets; no_YE reprocessed sheets excluded. Unit not inferred.
+berlin24508_viscosity,10.14279/depositonce-24508,source sheet scale,berlin24508_viscosity,one_study,True,Only F10 and F11 primary sheets; no_YE reprocessed sheets excluded. Unit not inferred.
+berlin24508_fab_total,10.14279/depositonce-24508,source sheet scale,berlin24508_fab_total,one_study,True,Only F10 and F11 primary sheets; no_YE reprocessed sheets excluded. Unit not inferred.
+berlin24508_fab_extracellular,10.14279/depositonce-24508,source sheet scale,berlin24508_fab_extracellular,one_study,True,Only F10 and F11 primary sheets; no_YE reprocessed sheets excluded. Unit not inferred.

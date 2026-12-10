@@ -1,0 +1,986 @@
+{
+  "doi": "10.1038/s41467-026-70512-1",
+  "api_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-70512-1",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          17
+        ]
+      ],
+      "date-time": "2026-11-17T03:41:55Z",
+      "timestamp": 1794886915545,
+      "version": "4.9.1"
+    },
+    "reference-count": 46,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              17
+            ]
+          ],
+          "date-time": "2026-03-17T00:00:00Z",
+          "timestamp": 1773705600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              5
+            ]
+          ],
+          "date-time": "2026-05-05T00:00:00Z",
+          "timestamp": 1777939200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 49,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100007162",
+        "name": "Guangdong Science and Technology Department",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2024B1111150001"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2024B1111150001"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100007162",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Nat Commun"
+    ],
+    "DOI": "10.1038/s41467-026-70512-1",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          17
+        ]
+      ],
+      "date-time": "2026-03-17T03:25:27Z",
+      "timestamp": 1773717927000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "title": [
+      "Biosynthesis of pyomelanin from methanol with engineered Komagataella phaffii and its characterizations"
+    ],
+    "prefix": "10.1038",
+    "volume": "17",
+    "author": [
+      {
+        "given": "Xiangyu",
+        "family": "Zhu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jiawen",
+        "family": "Lin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shuli",
+        "family": "Liang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-5396-9096",
+        "authenticated-orcid": false,
+        "given": "Chenyi",
+        "family": "Qiu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0008-5801-9894",
+        "authenticated-orcid": false,
+        "given": "Yuchen",
+        "family": "Jiang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0000-9269-0464",
+        "authenticated-orcid": false,
+        "given": "Hengrui",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kun",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0005-1275-0292",
+        "authenticated-orcid": false,
+        "given": "Qi",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chenfeng",
+        "family": "Du",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yonghao",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuanhui",
+        "family": "Mao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Huanbin",
+        "family": "Zheng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chengan",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yeyao",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-3456-523X",
+        "authenticated-orcid": false,
+        "given": "Meirong",
+        "family": "An",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yifeng",
+        "family": "Wu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7078-8046",
+        "authenticated-orcid": false,
+        "given": "Jun",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6792-2833",
+        "authenticated-orcid": false,
+        "given": "Xinying",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7041-6226",
+        "authenticated-orcid": false,
+        "given": "Ying",
+        "family": "Lin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          17
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "70512_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "4",
+        "DOI": "10.1093/jimb/kuac013",
+        "volume": "49",
+        "author": "F Lorquin",
+        "year": "2022",
+        "unstructured": "Lorquin, F., Piccerelle, P., Orneto, C., Robin, M. & Lorquin, J. first insights and advances on pyomelanin production: from microbial synthesis to applications. J. Ind. Microbiol. Biotechnol. 49, 4 (2022).",
+        "journal-title": "J. Ind. Microbiol. Biotechnol."
+      },
+      {
+        "key": "70512_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "9057",
+        "DOI": "10.1128/JB.00436-07",
+        "volume": "189",
+        "author": "KE Keith",
+        "year": "2007",
+        "unstructured": "Keith, K. E., Killip, L., He, P., Moran, G. R. & Valvano, M. A. Burkholderia cenocepacia C5424 produces a pigment with antioxidant properties using a homogentisate intermediate. J. Bacteriol. 189, 9057–9065 (2007).",
+        "journal-title": "J. Bacteriol."
+      },
+      {
+        "key": "70512_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1371/journal.pone.0160845",
+        "volume": "11",
+        "author": "S Ahmad",
+        "year": "2016",
+        "unstructured": "Ahmad, S. et al. Genetic determinants for pyomelanin production and its protective effect against oxidative stress in Ralstonia solanacearum. PLoS One 11, 1–16 (2016).",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "70512_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "5057",
+        "DOI": "10.1021/cr400407a",
+        "volume": "114",
+        "author": "Y Liu",
+        "year": "2014",
+        "unstructured": "Liu, Y., Ai, K. & Lu, L. Polydopamine and its derivative materials synthesis and promising. Chem. Rev. 114, 5057–5115 (2014).",
+        "journal-title": "Chem. Rev."
+      },
+      {
+        "key": "70512_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "191",
+        "DOI": "10.1007/s12668-019-00689-x",
+        "volume": "10",
+        "author": "S Narayanan",
+        "year": "2020",
+        "unstructured": "Narayanan, S., Kurian, N. K. & Bhat, S. G. Ultra-small pyomelanin nanogranules abiotically derived from bacteria-secreted homogentisic acid show potential applications in inflammation and cancer. Bionanoscience 10, 191–203 (2020).",
+        "journal-title": "Bionanoscience"
+      },
+      {
+        "key": "70512_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "334",
+        "DOI": "10.1139/W08-014",
+        "volume": "54",
+        "author": "CE Turick",
+        "year": "2008",
+        "unstructured": "Turick, C. E., Caccavo, F. & Tisa, L. S. Pyomelanin is produced by Shewanella algae BrY and affected by exogenous iron. Can. J. Microbiol. 54, 334–339 (2008).",
+        "journal-title": "Can. J. Microbiol."
+      },
+      {
+        "key": "70512_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "11505",
+        "DOI": "10.1016/j.polymer.2005.10.068",
+        "volume": "46",
+        "author": "S Subianto",
+        "year": "2005",
+        "unstructured": "Subianto, S., Will, G. & Meredith, P. Electrochemical synthesis of melanin free-standing films. Polymer (Guildf) 46, 11505–11509 (2005).",
+        "journal-title": "Polymer (Guildf)"
+      },
+      {
+        "key": "70512_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "107548",
+        "DOI": "10.1016/j.bej.2020.107548",
+        "volume": "157",
+        "author": "D Seo",
+        "year": "2020",
+        "unstructured": "Seo, D. et al. Heterologous production of pyomelanin biopolymer using 4-hydroxyphenylpyruvate dioxygenase isolated from Ralstonia pickettii in Escherichia coli. Biochem. Eng. J. 157, 107548 (2020).",
+        "journal-title": "Biochem. Eng. J."
+      },
+      {
+        "key": "70512_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "1355",
+        "DOI": "10.1126/science.1193990",
+        "volume": "330",
+        "author": "JD Keasling",
+        "year": "2010",
+        "unstructured": "Keasling, J. D. Manufacturing molecules through metabolic engineering. Science 330, 1355–1358 (2010).",
+        "journal-title": "Science"
+      },
+      {
+        "key": "70512_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "395",
+        "DOI": "10.1038/s41557-018-0013-z",
+        "volume": "10",
+        "author": "S Li",
+        "year": "2018",
+        "unstructured": "Li, S., Li, Y. & Smolke, C. D. Strategies for microbial synthesis of high-value phytochemicals. Nat. Chem. 10, 395–404 (2018).",
+        "journal-title": "Nat. Chem."
+      },
+      {
+        "key": "70512_CR11",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ben Tahar, I., Kus-Liśkiewicz, M., Lara, Y., Javaux, E. & Fickers, P. Characterization of a nontoxic pyomelanin pigment produced by the yeast Yarrowia lipolytica. Biotechnol. Prog. 36, 10.1002/btpr.2912 (2020).",
+        "DOI": "10.1002/btpr.2912"
+      },
+      {
+        "key": "70512_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "864",
+        "DOI": "10.1016/j.ijbiomac.2018.08.003",
+        "volume": "119",
+        "author": "D Singh",
+        "year": "2018",
+        "unstructured": "Singh, D., Kumar, J. & Kumar, A. Isolation of pyomelanin from bacteria and evidences showing its synthesis by 4-hydroxyphenylpyruvate dioxygenase enzyme encoded by hppD gene. Int. J. Biol. Macromol. 119, 864–873 (2018).",
+        "journal-title": "Int. J. Biol. Macromol."
+      },
+      {
+        "key": "70512_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "1072",
+        "DOI": "10.1016/j.ijbiomac.2019.04.061",
+        "volume": "133",
+        "author": "F Bolognese",
+        "year": "2019",
+        "unstructured": "Bolognese, F., Scanferla, C., Caruso, E. & Orlandi, V. T. Bacterial melanin production by heterologous expression of 4-hydroxyphenylpyruvate dioxygenase from Pseudomonas aeruginosa. Int. J. Biol. Macromol. 133, 1072–1080 (2019).",
+        "journal-title": "Int. J. Biol. Macromol."
+      },
+      {
+        "key": "70512_CR14",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Larroude, M., Onésime, D., Rué, O., Nicaud, J. M. & Rossignol, T. A yarrowia lipolytica strain engineered for pyomelanin production. Microorganisms 9, 10.3390/microorganisms9040838 (2021).",
+        "DOI": "10.3390/microorganisms9040838"
+      },
+      {
+        "key": "70512_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "348",
+        "DOI": "10.1016/j.tibtech.2020.08.008",
+        "volume": "39",
+        "author": "JT Fabarius",
+        "year": "2021",
+        "unstructured": "Fabarius, J. T., Wegat, V., Roth, A. & Sieber, V. Synthetic Methylotrophy in Yeasts: Towards a Circular Bioeconomy. Trends Biotechnol 39, 348–358 (2021).",
+        "journal-title": "Trends Biotechnol"
+      },
+      {
+        "key": "70512_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "182",
+        "DOI": "10.1016/j.biotechadv.2017.11.002",
+        "volume": "36",
+        "author": "Z Yang",
+        "year": "2018",
+        "unstructured": "Yang, Z. & Zhang, Z. Engineering strategies for enhanced production of protein and bio-products in Pichia pastoris: A review. Biotechnol. Adv. 36, 182–195 (2018).",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "70512_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "7391",
+        "DOI": "10.1007/s00253-023-12798-5",
+        "volume": "107",
+        "author": "R Kumokita",
+        "year": "2023",
+        "unstructured": "Kumokita, R., Yoshida, T., Shirai, T., Kondo, A. & Hasunuma, T. Aromatic secondary metabolite production from glycerol was enhanced by amino acid addition in Pichia pastoris. Appl. Microbiol. Biotechnol. 107, 7391–7401 (2023).",
+        "journal-title": "Appl. Microbiol. Biotechnol."
+      },
+      {
+        "key": "70512_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "2098",
+        "DOI": "10.1021/acssynbio.2c00047",
+        "volume": "11",
+        "author": "R Kumokita",
+        "year": "2022",
+        "unstructured": "Kumokita, R. et al. Construction of an l-Tyrosine chassis in pichia pastoris enhances aromatic secondary metabolite production from glycerol. ACS Synth. Biol. 11, 2098–2107 (2022).",
+        "journal-title": "ACS Synth. Biol."
+      },
+      {
+        "key": "70512_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "1255",
+        "DOI": "10.1016/j.cell.2019.11.009",
+        "volume": "179",
+        "author": "S Gleizer",
+        "year": "2019",
+        "unstructured": "Gleizer, S. et al. Conversion of Escherichia coli to Generate All Biomass Carbon from CO2. Cell 179, 1255–1263.e12 (2019).",
+        "journal-title": "Cell"
+      },
+      {
+        "key": "70512_CR20",
+        "doi-asserted-by": "publisher",
+        "first-page": "18968",
+        "DOI": "10.1021/acsami.9b03420",
+        "volume": "11",
+        "author": "S Patel",
+        "year": "2019",
+        "unstructured": "Patel, S. et al. Hierarchical macroporous particles for efficient whole-cell immobilization: application in bioconversion of greenhouse gases to methanol. ACS Appl. Mater. Interfaces 11, 18968–18977 (2019).",
+        "journal-title": "ACS Appl. Mater. Interfaces"
+      },
+      {
+        "key": "70512_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1038/s41598-021-87328-2",
+        "volume": "11",
+        "author": "F Lorquin",
+        "year": "2021",
+        "unstructured": "Lorquin, F. et al. Production and properties of non-cytotoxic pyomelanin by laccase and comparison to bacterial and synthetic pigments. Sci. Rep. 11, 1–16 (2021).",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "70512_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "75",
+        "DOI": "10.1186/s12934-022-01800-w",
+        "volume": "21",
+        "author": "HS Lee",
+        "year": "2022",
+        "unstructured": "Lee, H. S. et al. Melanin biopolymer synthesis using a new melanogenic strain of Flavobacterium kingsejongi and a recombinant strain of Escherichia coli expressing 4-hydroxyphenylpyruvate dioxygenase from F. kingsejongi. Microb. Cell Fact. 21, 75 (2022).",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "key": "70512_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "2049",
+        "DOI": "10.1021/acs.jafc.2c08228",
+        "volume": "71",
+        "author": "G Luo",
+        "year": "2023",
+        "unstructured": "Luo, G. et al. Overproduction of Patchoulol in metabolically engineered Komagataella phaffii. J. Agric. Food Chem. 71, 2049–2058 (2023).",
+        "journal-title": "J. Agric. Food Chem."
+      },
+      {
+        "key": "70512_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "15674",
+        "DOI": "10.1021/jacs.1c06227",
+        "volume": "143",
+        "author": "HY Lin",
+        "year": "2021",
+        "unstructured": "Lin, H. Y. et al. Rational redesign of enzyme via the combination of quantum mechanics/molecular mechanics, molecular dynamics, and structural biology study. J. Am. Chem. Soc. 143, 15674–15687 (2021).",
+        "journal-title": "J. Am. Chem. Soc."
+      },
+      {
+        "key": "70512_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "59",
+        "DOI": "10.1021/acssuschemeng.3c04761",
+        "volume": "12",
+        "author": "H Li",
+        "year": "2024",
+        "unstructured": "Li, H. et al. Synergetic engineering of multiple pathways for de novo (2S)-naringenin biosynthesis in Saccharomyces cerevisiae. ACS Sustain. Chem. Eng. 12, 59–71 (2024).",
+        "journal-title": "ACS Sustain. Chem. Eng."
+      },
+      {
+        "key": "70512_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "707",
+        "DOI": "10.1016/j.synbio.2025.03.004",
+        "volume": "10",
+        "author": "S Tu",
+        "year": "2025",
+        "unstructured": "Tu, S. et al. Enhanced chlorogenic acid production from glucose via systematic metabolic engineering of Saccharomyces cerevisiae. Synth. Syst. Biotechnol. 10, 707–718 (2025).",
+        "journal-title": "Synth. Syst. Biotechnol."
+      },
+      {
+        "key": "70512_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1073/pnas.2201711119",
+        "volume": "119",
+        "author": "P Cai",
+        "year": "2022",
+        "unstructured": "Cai, P. et al. Methanol biotransformation toward high-level production of fatty acid derivatives by engineering the industrial yeast Pichia pastoris. Proc. Natl. Acad. Sci. USA 119, 1–9 (2022).",
+        "journal-title": "Proc. Natl. Acad. Sci. USA"
+      },
+      {
+        "key": "70512_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "932",
+        "DOI": "10.1038/s42255-022-00601-0",
+        "volume": "4",
+        "author": "J Gao",
+        "year": "2022",
+        "unstructured": "Gao, J., Li, Y., Yu, W. & Zhou, Y. J. Rescuing yeast from cell death enables overproduction of fatty acids from sole methanol. Nat. Metab. 4, 932–943 (2022).",
+        "journal-title": "Nat. Metab."
+      },
+      {
+        "key": "70512_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "493",
+        "DOI": "10.1128/AEM.02077-08",
+        "volume": "75",
+        "author": "J Schmaler-Ripcke",
+        "year": "2009",
+        "unstructured": "Schmaler-Ripcke, J. et al. Production of pyomelanin, a second type of melanin, via the tyrosine degradation pathway in Aspergillus fumigatus. Appl. Environ. Microbiol. 75, 493–503 (2009).",
+        "journal-title": "Appl. Environ. Microbiol."
+      },
+      {
+        "key": "70512_CR30",
+        "doi-asserted-by": "publisher",
+        "first-page": "1050",
+        "DOI": "10.1099/mic.0.024745-0",
+        "volume": "155",
+        "author": "A Rodríguez-Rojas",
+        "year": "2009",
+        "unstructured": "Rodríguez-Rojas, A. et al. Inactivation of the hmgA gene of Pseudomonas aeruginosa leads to pyomelanin hyperproduction, stress resistance and increased persistence in chronic lung infection. Microbiology 155, 1050–1057 (2009).",
+        "journal-title": "Microbiology"
+      },
+      {
+        "key": "70512_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "2702",
+        "DOI": "10.1002/1873-3468.15000",
+        "volume": "598",
+        "author": "MN Appella",
+        "year": "2024",
+        "unstructured": "Diaz Appella, M. N. et al. The structural complexity of pyomelanin impacts UV shielding in Pseudomonas species with different lifestyles. FEBS Lett 598, 2702–2716 (2024).",
+        "journal-title": "FEBS Lett"
+      },
+      {
+        "key": "70512_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "7846",
+        "DOI": "10.3390/ijms24097846",
+        "volume": "24",
+        "author": "MM Urbaniak",
+        "year": "2023",
+        "unstructured": "Urbaniak, M. M. et al. In vitro and in vivo biocompatibility of natural and synthetic Pseudomonas aeruginosa Pyomelanin for potential biomedical applications. Int. J. Mol. Sci. 24, 7846 (2023).",
+        "journal-title": "Int. J. Mol. Sci."
+      },
+      {
+        "key": "70512_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "4419",
+        "DOI": "10.1007/s00203-021-02437-w",
+        "volume": "203",
+        "author": "S Bayram",
+        "year": "2021",
+        "unstructured": "Bayram, S. et al. Production, purification, and characterization of Streptomyces sp. strain MPPS2 extracellular pyomelanin pigment. Arch. Microbiol. 203, 4419–4426 (2021).",
+        "journal-title": "Arch. Microbiol."
+      },
+      {
+        "key": "70512_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "17",
+        "DOI": "10.1016/j.jechem.2018.01.025",
+        "volume": "29",
+        "author": "MK Rybarczyk",
+        "year": "2019",
+        "unstructured": "Rybarczyk, M. K. et al. Hard carbon derived from rice husk as low cost negative electrodes in Na-ion batteries. J. Energy Chem. 29, 17–22 (2019).",
+        "journal-title": "J. Energy Chem."
+      },
+      {
+        "key": "70512_CR35",
+        "doi-asserted-by": "publisher",
+        "first-page": "96",
+        "DOI": "10.1039/C5TA08601A",
+        "volume": "4",
+        "author": "YM Li",
+        "year": "2016",
+        "unstructured": "Li, Y. M. et al. A superior low-cost amorphous carbon anode made from pitch and lignin for sodium-ion batteries. J. Mater. Chem. A. 4, 96 (2016).",
+        "journal-title": "J. Mater. Chem. A."
+      },
+      {
+        "key": "70512_CR36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-023-39637-5",
+        "volume": "14",
+        "author": "Z Tang",
+        "year": "2023",
+        "unstructured": "Tang, Z. et al. Revealing the closed pore formation of waste wood-derived hard carbon for advanced sodium-ion battery. Nat. Commun. 14, 6024 (2023).",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "70512_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "125",
+        "DOI": "10.1099/00207713-33-1-125",
+        "volume": "33",
+        "author": "E Yabuuchi",
+        "year": "1983",
+        "unstructured": "Yabuuchi, E. & Ohyama, A. Characterization of “Pyomelanin”-Producing Strains of Pseudomonas aeruginosa. Int. J. Syst. Bacteriol. 33, 125–125 (1983).",
+        "journal-title": "Int. J. Syst. Bacteriol."
+      },
+      {
+        "key": "70512_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "2622",
+        "DOI": "10.1021/jacs.0c12322",
+        "volume": "143",
+        "author": "W Cao",
+        "year": "2021",
+        "unstructured": "Cao, W. et al. Unraveling the structure and function of melanin through synthesis. J. Am. Chem. Soc. 143, 2622–2637 (2021).",
+        "journal-title": "J. Am. Chem. Soc."
+      },
+      {
+        "key": "70512_CR39",
+        "first-page": "1",
+        "volume": "27",
+        "author": "R Chen",
+        "year": "2025",
+        "unstructured": "Chen, R. et al. De novo biosynthesis of plant lignans by synthetic yeast consortia. Nat. Chem. Biol. 27, 1–10 (2025).",
+        "journal-title": "Nat. Chem. Biol."
+      },
+      {
+        "key": "70512_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "108401",
+        "DOI": "10.1016/j.biotechadv.2024.108401",
+        "volume": "74",
+        "author": "J Mao",
+        "year": "2024",
+        "unstructured": "Mao, J. et al. Relieving metabolic burden to improve robustness and bioproduction by industrial microorganisms. Biotechnol. Adv. 74, 108401 (2024).",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "70512_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "12384",
+        "DOI": "10.1021/acs.chemrev.1c00260",
+        "volume": "121",
+        "author": "Y Wang",
+        "year": "2021",
+        "unstructured": "Wang, Y. et al. Directed evolution: methodologies and applications. Chem. Rev. 121, 12384–12444 (2021).",
+        "journal-title": "Chem. Rev."
+      },
+      {
+        "key": "70512_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "378",
+        "DOI": "10.1016/j.copbio.2005.06.004",
+        "volume": "16",
+        "author": "RA Chica",
+        "year": "2005",
+        "unstructured": "Chica, R. A., Doucet, N. & Pelletier, J. N. Semi-rational approaches to engineering enzyme activity: Combining the benefits of directed evolution and rational design. Curr. Opin. Biotechnol. 16, 378–384 (2005).",
+        "journal-title": "Curr. Opin. Biotechnol."
+      },
+      {
+        "key": "70512_CR43",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lin, H.-Y. et al. Crystal Structure of 4-Hydroxyphenylpyruvate Dioxygenase in Complex with Substrate Reveals a New Starting Point for Herbicide Discovery. Research 2019, 10.34133/2019/2602414 (2019).",
+        "DOI": "10.34133/2019/2602414"
+      },
+      {
+        "key": "70512_CR44",
+        "doi-asserted-by": "publisher",
+        "first-page": "895",
+        "DOI": "10.1002/(SICI)1097-0061(199807)14:10<895::AID-YEA288>3.0.CO;2-9",
+        "volume": "14",
+        "author": "H Ohi",
+        "year": "1998",
+        "unstructured": "Ohi, H. et al. Chromosomal DNA patterns and gene stability of Pichia pastoris. Yeast 14, 895–903 (1998).",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "70512_CR45",
+        "first-page": "470",
+        "volume": "10",
+        "author": "L Hyung-Kwon",
+        "year": "2000",
+        "unstructured": "Hyung-Kwon, L. et al. Genetic stability of the integrated structural gene of guamerin in recombinant Pichia pastoris. J. Microbiol. Biotechnol. 10, 470–475 (2000).",
+        "journal-title": "J. Microbiol. Biotechnol."
+      },
+      {
+        "key": "70512_CR46",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41598-017-11494-5",
+        "volume": "7",
+        "author": "C Li",
+        "year": "2017",
+        "unstructured": "Li, C. et al. Recycling of a selectable marker with a self-excisable plasmid in Pichia pastoris. Sci. Rep. 7, 11113 (2017).",
+        "journal-title": "Sci. Rep."
+      }
+    ],
+    "container-title": [
+      "Nature Communications"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41467-026-70512-1",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41467-026-70512-1.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41467-026-70512-1.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          5
+        ]
+      ],
+      "date-time": "2026-05-05T20:02:39Z",
+      "timestamp": 1778011359000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41467-026-70512-1"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          17
+        ]
+      ]
+    },
+    "references-count": 46,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "70512"
+    ],
+    "URL": "https://doi.org/10.1038/s41467-026-70512-1",
+    "relation": {},
+    "ISSN": [
+      "2041-1723"
+    ],
+    "issn-type": [
+      {
+        "value": "2041-1723",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          17
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "23 September 2025",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "27 February 2026",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "17 March 2026",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "The authors declare no competing interests.",
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "4052"
+  }
+}

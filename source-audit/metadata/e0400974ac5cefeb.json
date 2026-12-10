@@ -1,0 +1,1006 @@
+{
+  "doi": "10.1186/s12934-023-02123-0",
+  "api_url": "https://api.crossref.org/works/10.1186%2Fs12934-023-02123-0",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T05:44:07Z",
+      "timestamp": 1796449447336,
+      "version": "4.11.3"
+    },
+    "reference-count": 57,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              6,
+              29
+            ]
+          ],
+          "date-time": "2023-06-29T00:00:00Z",
+          "timestamp": 1687996800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              6,
+              29
+            ]
+          ],
+          "date-time": "2023-06-29T00:00:00Z",
+          "timestamp": 1687996800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100004837",
+        "name": "Ministerio de Ciencia e Innovación",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "PID2019-104666GB-I00"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "PID2019-104666GB-I00"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100004837",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003030",
+        "name": "Agència de Gestió d'Ajuts Universitaris i de Recerca",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2017-SGR-1462"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2017-SGR-1462"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003030",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003043",
+        "name": "EMBO",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "Short-Term Fellowship 8853"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "Short-Term Fellowship 8853"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003043",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Microb Cell Fact"
+    ],
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:sec>\n                    <jats:title>Background</jats:title>\n                    <jats:p>\n                      Production of 3-hydroxypropionic acid (3-HP) through the malonyl-CoA pathway has yielded promising results in\n                      <jats:italic>Pichia pastoris</jats:italic>\n                      (\n                      <jats:italic>Komagataella phaffii</jats:italic>\n                      ), demonstrating the potential of this cell factory to produce this platform chemical and other acetyl-CoA-derived products using glycerol as a carbon source. However, further metabolic engineering of the original\n                      <jats:italic>P. pastoris</jats:italic>\n                      3-HP-producing strains resulted in unexpected outcomes, e.g., significantly lower product yield and/or growth rate. To gain an understanding on the metabolic constraints underlying these observations, the fluxome (metabolic flux phenotype) of ten 3-HP-producing\n                      <jats:italic>P. pastoris</jats:italic>\n                      strains has been characterized using a high throughput\n                      <jats:sup>13</jats:sup>\n                      C-metabolic flux analysis platform. Such platform enabled the operation of an optimised workflow to obtain comprehensive maps of the carbon flux distribution in the central carbon metabolism in a parallel-automated manner, thereby accelerating the time-consuming strain characterization step in the design-build-test-learn cycle for metabolic engineering of\n                      <jats:italic>P. pastoris</jats:italic>\n                      .\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>We generated detailed maps of the carbon fluxes in the central carbon metabolism of the 3-HP producing strain series, revealing the metabolic consequences of different metabolic engineering strategies aimed at improving NADPH regeneration, enhancing conversion of pyruvate into cytosolic acetyl-CoA, or eliminating by-product (arabitol) formation. Results indicate that the expression of the POS5 NADH kinase leads to a reduction in the fluxes of the pentose phosphate pathway reactions, whereas an increase in the pentose phosphate pathway fluxes was observed when the cytosolic acetyl-CoA synthesis pathway was overexpressed. Results also show that the tight control of the glycolytic flux hampers cell growth due to limited acetyl-CoA biosynthesis. When the cytosolic acetyl-CoA synthesis pathway was overexpressed, the cell growth increased, but the product yield decreased due to higher growth-associated ATP costs. Finally, the six most relevant strains were also cultured at pH 3.5 to assess the effect of a lower pH on their fluxome. Notably, similar metabolic fluxes were observed at pH 3.5 compared to the reference condition at pH 5.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions</jats:title>\n                    <jats:p>\n                      This study shows that existing fluoxomics workflows for high-throughput analyses of metabolic phenotypes can be adapted to investigate\n                      <jats:italic>P. pastoris</jats:italic>\n                      , providing valuable information on the impact of genetic manipulations on the metabolic phenotype of this yeast. Specifically, our results highlight the metabolic robustness of\n                      <jats:italic>P. pastoris</jats:italic>\n                      ’s central carbon metabolism when genetic modifications are made to increase the availability of NADPH and cytosolic acetyl-CoA. Such knowledge can guide further metabolic engineering of these strains. Moreover, insights into the metabolic adaptation of\n                      <jats:italic>P. pastoris</jats:italic>\n                      to an acidic pH have also been obtained, showing the capability of the fluoxomics workflow to assess the metabolic impact of environmental changes.\n                    </jats:p>\n                  </jats:sec>",
+    "DOI": "10.1186/s12934-023-02123-0",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          28
+        ]
+      ],
+      "date-time": "2023-06-28T23:32:47Z",
+      "timestamp": 1687995167000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 15,
+    "title": [
+      "High throughput 13C-metabolic flux analysis of 3-hydroxypropionic acid producing Pichia pastoris reveals limited availability of acetyl-CoA and ATP due to tight control of the glycolytic flux"
+    ],
+    "prefix": "10.1186",
+    "volume": "22",
+    "author": [
+      {
+        "given": "Albert",
+        "family": "Fina",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pierre",
+        "family": "Millard",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joan",
+        "family": "Albiol",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pau",
+        "family": "Ferrer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephanie",
+        "family": "Heux",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          29
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "2123_CR1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.biotechadv.2017.07.009",
+        "author": "JP Schwarzhans",
+        "year": "2017",
+        "unstructured": "Schwarzhans JP, Luttermann T, Geier M, Kalinowski J, Friehs K. Towards systems metabolic engineering in Pichia pastoris. Biotechnol Adv. 2017. https://doi.org/10.1016/j.biotechadv.2017.07.009.",
+        "journal-title": "Biotechnol Adv"
+      },
+      {
+        "key": "2123_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "2",
+        "DOI": "10.1016/j.ymben.2018.04.017",
+        "volume": "50",
+        "author": "DA Peña",
+        "year": "2018",
+        "unstructured": "Peña DA, Gasser B, Zanghellini J, Steiger MG, Mattanovich D. Metabolic engineering of Pichia pastoris. Metab Eng. 2018;50:2–15. https://doi.org/10.1016/j.ymben.2018.04.017.",
+        "journal-title": "Metab Eng"
+      },
+      {
+        "key": "2123_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "293",
+        "DOI": "10.1042/EBC20200138",
+        "volume": "65",
+        "author": "S De",
+        "year": "2021",
+        "unstructured": "De S, Mattanovich D, Ferrer P, Gasser B. Established tools and emerging trends for the production of recombinant proteins and metabolites in Pichia pastoris. Essays Biochem. 2021;65:293–307. https://doi.org/10.1042/EBC20200138.",
+        "journal-title": "Essays Biochem"
+      },
+      {
+        "key": "2123_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "1671",
+        "DOI": "10.1111/1751-7915.13833",
+        "volume": "14",
+        "author": "A Fina",
+        "year": "2021",
+        "unstructured": "Fina A, Brêda GC, Pérez-Trujillo M, Freire DMG, Almeida RV, Albiol J, Ferrer P. Benchmarking recombinant Pichia pastoris for 3-hydroxypropionic acid production from glycerol. Microb Biotechnol. 2021;14:1671–82. https://doi.org/10.1111/1751-7915.13833.",
+        "journal-title": "Microb Biotechnol"
+      },
+      {
+        "key": "2123_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "942304",
+        "DOI": "10.3389/fbioe.2022.942304",
+        "volume": "10",
+        "author": "A Fina",
+        "year": "2022",
+        "unstructured": "Fina A, Heux S, Albiol J, Ferrer P. Combining metabolic engineering and multiplexed screening methods for 3-hydroxypropionic acid production in Pichia pastoris. Front Bioeng Biotechnol. 2022;10:942304. https://doi.org/10.3389/fbioe.2022.942304.",
+        "journal-title": "Front Bioeng Biotechnol"
+      },
+      {
+        "key": "2123_CR6",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Werpy T, Petersen G. Top value added chemicals from biomass volume I - results of screening for potential candidates from sugars and synthesis gas. U.S. Department of Energy; 2004. https://doi.org/10.2172/15008859.",
+        "DOI": "10.2172/15008859"
+      },
+      {
+        "key": "2123_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "1624",
+        "DOI": "10.1039/c1gc15052a",
+        "volume": "13",
+        "author": "C della Pina",
+        "year": "2011",
+        "unstructured": "della Pina C, Falletta E, Rossi M. A green approach to chemical building blocks. The case of 3-hydroxypropanoic acid. Green Chem. 2011;13:1624. https://doi.org/10.1039/c1gc15052a.",
+        "journal-title": "Green Chem"
+      },
+      {
+        "key": "2123_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "53",
+        "DOI": "10.1186/s12934-016-0451-5",
+        "volume": "15",
+        "author": "KR Kildegaard",
+        "year": "2016",
+        "unstructured": "Kildegaard KR, Jensen NB, Schneider K, Czarnotta E, Özdemir E, Klein T, Maury J, Ebert BE, Christensen HB, Chen Y, Kim IK, Herrgård MJ, Blank LM, Forster J, Nielsen J, Borodina I. Engineering and systems-level analysis of Saccharomyces cerevisiae for production of 3-hydroxypropionic acid via malonyl-CoA reductase-dependent pathway. Microb Cell Fact. 2016;15:53. https://doi.org/10.1186/s12934-016-0451-5.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "2123_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "176",
+        "DOI": "10.1186/s12934-018-1025-5",
+        "volume": "17",
+        "author": "S Takayama",
+        "year": "2018",
+        "unstructured": "Takayama S, Ozaki A, Konishi R, Otomo C, Kishida M, Hirata Y, Matsumoto T, Tanaka T, Kondo A. Enhancing 3-hydroxypropionic acid production in combination with sugar supply engineering by cell surface-display and metabolic engineering of Schizosaccharomyces pombe. Microb Cell Fact. 2018;17:176. https://doi.org/10.1186/s12934-018-1025-5.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "2123_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "245",
+        "DOI": "10.1016/j.ymben.2004.05.001",
+        "volume": "6",
+        "author": "AJA van Maris",
+        "year": "2004",
+        "unstructured": "van Maris AJA, Konings WN, van Dijken JP, Pronk JT. Microbial export of lactic and 3-hydroxypropanoic acid: implications for industrial fermentation processes. Metab Eng. 2004;6:245–55. https://doi.org/10.1016/j.ymben.2004.05.001.",
+        "journal-title": "Metab Eng"
+      },
+      {
+        "key": "2123_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "873",
+        "DOI": "10.1016/j.biotechadv.2014.04.002",
+        "volume": "32",
+        "author": "CS López-Garzón",
+        "year": "2014",
+        "unstructured": "López-Garzón CS, Straathof AJJ. Recovery of carboxylic acids produced by fermentation. Biotechnol Adv. 2014;32:873–904. https://doi.org/10.1016/j.biotechadv.2014.04.002.",
+        "journal-title": "Biotechnol Adv"
+      },
+      {
+        "key": "2123_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "964",
+        "DOI": "10.1002/jctb.5845",
+        "volume": "94",
+        "author": "F Chemarin",
+        "year": "2019",
+        "unstructured": "Chemarin F, Athès V, Bedu M, Loty T, Allais F, Trelea IC, Moussa M. Towards an in situ product recovery of bio-based 3-hydroxypropionic acid: influence of bioconversion broth components on membrane-assisted reactive extraction. J Chem Technol Biotechnol. 2019;94:964–72. https://doi.org/10.1002/jctb.5845.",
+        "journal-title": "J Chem Technol Biotechnol"
+      },
+      {
+        "key": "2123_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "416",
+        "DOI": "10.1016/S1046-5928(02)00036-0",
+        "volume": "25",
+        "author": "N Koganesawa",
+        "year": "2002",
+        "unstructured": "Koganesawa N, Aizawa T, Shimojo H, Miura K, Ohnishi A, Demura M, Hayakawa Y, Nitta K, Kawano K. Expression and purification of a small cytokine growth-blocking peptide from armyworm Pseudaletia separata by an optimized fermentation method using the methylotrophic yeast Pichia pastoris. Protein Expr Purif. 2002;25:416–25. https://doi.org/10.1016/S1046-5928(02)00036-0.",
+        "journal-title": "Protein Expr Purif"
+      },
+      {
+        "key": "2123_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "18",
+        "DOI": "10.1016/j.pep.2004.03.019",
+        "volume": "37",
+        "author": "LM Damasceno",
+        "year": "2004",
+        "unstructured": "Damasceno LM, Pla I, Chang HJ, Cohen L, Ritter G, Old LJ, Batt CA. An optimized fermentation process for high-level production of a single-chain fv antibody fragment in Pichia pastoris. Protein Expr Purif. 2004;37:18–26. https://doi.org/10.1016/j.pep.2004.03.019.",
+        "journal-title": "Protein Expr Purif"
+      },
+      {
+        "key": "2123_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "1653",
+        "DOI": "10.1016/j.biotechadv.2015.08.004",
+        "volume": "33",
+        "author": "S Heux",
+        "year": "2015",
+        "unstructured": "Heux S, Meynial-Salles I, O’Donohue MJ, Dumon C. White biotechnology: state of the art strategies for the development of biocatalysts for biorefining. Biotechnol Adv. 2015;33:1653–70. https://doi.org/10.1016/j.biotechadv.2015.08.004.",
+        "journal-title": "Biotechnol Adv"
+      },
+      {
+        "key": "2123_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "104",
+        "DOI": "10.1016/j.copbio.2016.10.010",
+        "volume": "43",
+        "author": "S Heux",
+        "year": "2017",
+        "unstructured": "Heux S, Bergès C, Millard P, Portais JC, Létisse F. Recent advances in high-throughput 13C-fluxomics. Curr Opin Biotechnol. 2017;43:104–9. https://doi.org/10.1016/j.copbio.2016.10.010.",
+        "journal-title": "Curr Opin Biotechnol"
+      },
+      {
+        "key": "2123_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "107888",
+        "DOI": "10.1016/j.biotechadv.2021.107888",
+        "volume": "55",
+        "author": "S Teworte",
+        "year": "2022",
+        "unstructured": "Teworte S, Malcı K, Walls LE, Halim M, Rios-Solis L. Recent advances in fed-batch microscale bioreactor design. Biotechnol Adv. 2022;55:107888. https://doi.org/10.1016/j.biotechadv.2021.107888.",
+        "journal-title": "Biotechnol Adv"
+      },
+      {
+        "key": "2123_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "1065",
+        "DOI": "10.1007/s00253-010-2854-2",
+        "volume": "88",
+        "author": "M Kohlstedt",
+        "year": "2010",
+        "unstructured": "Kohlstedt M, Becker J, Wittmann C. Metabolic fluxes and beyond - systems biology understanding and engineering of microbial metabolism. Appl Microbiol Biotechnol. 2010;88:1065–75. https://doi.org/10.1007/s00253-010-2854-2.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "2123_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "470",
+        "DOI": "10.1002/bit.25447",
+        "volume": "112",
+        "author": "TM Wasylenko",
+        "year": "2015",
+        "unstructured": "Wasylenko TM, Stephanopoulos G. Metabolomic and 13C-metabolic flux analysis of a xylose-consuming Saccharomyces cerevisiae strain expressing xylose isomerase. Biotechnol Bioeng. 2015;112:470–83. https://doi.org/10.1002/bit.25447.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "2123_CR20",
+        "doi-asserted-by": "publisher",
+        "first-page": "265",
+        "DOI": "10.1006/mben.2001.0188",
+        "volume": "3",
+        "author": "W Wiechert",
+        "year": "2001",
+        "unstructured": "Wiechert W, Möllney M, Petersen S, de Graaf AA. A universal framework for 13C metabolic flux analysis. Metab Eng. 2001;3:265–83. https://doi.org/10.1006/mben.2001.0188.",
+        "journal-title": "Metab Eng"
+      },
+      {
+        "key": "2123_CR21",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Ferrer P, Albiol J. 2014. 13C-Based metabolic flux analysis of recombinant Pichia pastoris. Methods Mol Biol 1191, 291–313. https://doi.org/10.1007/978-1-4939-1170-7_17.",
+        "DOI": "10.1007/978-1-4939-1170-7_17"
+      },
+      {
+        "key": "2123_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "80",
+        "DOI": "10.1186/s12915-015-0186-5",
+        "volume": "13",
+        "author": "H Rußmayer",
+        "year": "2015",
+        "unstructured": "Rußmayer H, Buchetics M, Gruber C, Valli M, Grillitsch K, Modarres G, Guerrasio R, Klavins K, Neubauer S, Drexler H, Steiger M, Troyer C, al, Chalabi A, Krebiehl G, Sonntag D, Zellnig G, Daum G, Graf AB, Altmann F, Koellensperger G, Hann S, Sauer M, Mattanovich D, Gasser B. Systems-level organization of yeast methylotrophic lifestyle. BMC Biol. 2015;13:80. https://doi.org/10.1186/s12915-015-0186-5.",
+        "journal-title": "BMC Biol"
+      },
+      {
+        "key": "2123_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "52",
+        "DOI": "10.1016/j.nbt.2019.01.005",
+        "volume": "50",
+        "author": "M Tomàs-Gamisans",
+        "year": "2019",
+        "unstructured": "Tomàs-Gamisans M, Ødum ASR, Workman M, Ferrer P, Albiol J. Glycerol metabolism of Pichia pastoris (Komagataella spp.) characterised by 13C-based metabolic flux analysis. N Biotechnol. 2019;50:52–9. https://doi.org/10.1016/j.nbt.2019.01.005.",
+        "journal-title": "N Biotechnol"
+      },
+      {
+        "key": "2123_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "224",
+        "DOI": "10.1111/1751-7915.12871",
+        "volume": "11",
+        "author": "M Tomàs-Gamisans",
+        "year": "2018",
+        "unstructured": "Tomàs-Gamisans M, Ferrer P, Albiol J. Fine-tuning the P. pastoris iMT1026 genome-scale metabolic model for improved prediction of growth on methanol or glycerol as sole carbon sources. Microb Biotechnol. 2018;11:224–37. https://doi.org/10.1111/1751-7915.12871.",
+        "journal-title": "Microb Biotechnol"
+      },
+      {
+        "key": "2123_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "D67",
+        "DOI": "10.1093/nar/gkv1276",
+        "volume": "44",
+        "author": "K Clark",
+        "year": "2016",
+        "unstructured": "Clark K, Karsch-Mizrachi I, Lipman DJ, Ostell J, Sayers EW. GenBank Nucleic Acids Res. 2016;44:D67–D72. https://doi.org/10.1093/nar/gkv1276.",
+        "journal-title": "GenBank Nucleic Acids Res"
+      },
+      {
+        "key": "2123_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "e0148031",
+        "DOI": "10.1371/journal.pone.0148031",
+        "volume": "11",
+        "author": "M Tomàs-Gamisans",
+        "year": "2016",
+        "unstructured": "Tomàs-Gamisans M, Ferrer P, Albiol J. Integration and validation of the genome-scale metabolic models of Pichia pastoris: a comprehensive update of protein glycosylation pathways, lipid and energy metabolism. PLoS ONE. 2016;11:e0148031. https://doi.org/10.1371/journal.pone.0148031.",
+        "journal-title": "PLoS ONE"
+      },
+      {
+        "key": "2123_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "2",
+        "DOI": "10.1186/1752-0509-1-2",
+        "volume": "1",
+        "author": "S Klamt",
+        "year": "2007",
+        "unstructured": "Klamt S, Saez-Rodriguez J, Gilles ED. Structural and functional analysis of cellular networks with CellNetAnalyzer. BMC Syst Biol. 2007;1:2. https://doi.org/10.1186/1752-0509-1-2.",
+        "journal-title": "BMC Syst Biol"
+      },
+      {
+        "key": "2123_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "1441",
+        "DOI": "10.1128/JB.183.4.1441-1451.2001",
+        "volume": "183",
+        "author": "AK Gombert",
+        "year": "2001",
+        "unstructured": "Gombert AK, dos Santos MM, Christensen B, Nielsen J. Network identification and flux quantification in the central metabolism of Saccharomyces cerevisiae under different conditions of glucose repression. J Bacteriol. 2001;183:1441–51. https://doi.org/10.1128/JB.183.4.1441-1451.2001.",
+        "journal-title": "J Bacteriol"
+      },
+      {
+        "key": "2123_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "2462",
+        "DOI": "10.1111/j.1432-1033.2004.04176.x",
+        "volume": "271",
+        "author": "A Solà",
+        "year": "2004",
+        "unstructured": "Solà A, Maaheimo H, Ylönen K, Ferrer P, Szyperski T. Amino acid biosynthesis and metabolic flux profiling of Pichia pastoris. Eur J Biochem. 2004;271:2462–70. https://doi.org/10.1111/j.1432-1033.2004.04176.x.",
+        "journal-title": "Eur J Biochem"
+      },
+      {
+        "key": "2123_CR30",
+        "doi-asserted-by": "publisher",
+        "first-page": "34",
+        "DOI": "10.1016/j.meteno.2017.07.001",
+        "volume": "5",
+        "author": "M Lehnen",
+        "year": "2017",
+        "unstructured": "Lehnen M, Ebert BE, Blank LM. A comprehensive evaluation of constraining amino acid biosynthesis in compartmented models for metabolic flux analysis. Metab Eng Commun. 2017;5:34–44. https://doi.org/10.1016/j.meteno.2017.07.001.",
+        "journal-title": "Metab Eng Commun"
+      },
+      {
+        "key": "2123_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "4970",
+        "DOI": "10.1111/j.1742-4658.2005.04907.x",
+        "volume": "272",
+        "author": "RJ Kleijn",
+        "year": "2005",
+        "unstructured": "Kleijn RJ, van Winden WA, van Gulik WM, Heijnen JJ. Revisiting the 13C-label distribution of the non-oxidative branch of the pentose phosphate pathway based upon kinetic and genetic evidence. FEBS J. 2005;272:4970–82. https://doi.org/10.1111/j.1742-4658.2005.04907.x.",
+        "journal-title": "FEBS J"
+      },
+      {
+        "key": "2123_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "101",
+        "DOI": "10.1002/(SICI)1097-0290(19970705)55:1<101::AID-BIT12>3.0.CO;2-P",
+        "volume": "55",
+        "author": "W Wiechert",
+        "year": "1997",
+        "unstructured": "Wiechert W, de Graaf AA. Bidirectional reaction steps in metabolic networks. Biotechnol Bioeng. 1997;55:101–35.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "2123_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "D542",
+        "DOI": "10.1093/nar/gku1181",
+        "volume": "43",
+        "author": "V Chelliah",
+        "year": "2015",
+        "unstructured": "Chelliah V, Juty N, Ajmera I, Ali R, Dumousseau M, Glont M, Hucka M, Jalowicki G, Keating S, Knight-Schrijver V, Lloret-Villas A, Natarajan KN, Pettit JB, Rodriguez N, Schubert M, Wimalaratne SM, Zhao Y, Hermjakob H, le Novère N, Laibe C. BioModels: ten-year anniversary. Nucleic Acids Res. 2015;43:D542–8. https://doi.org/10.1093/nar/gku1181.",
+        "journal-title": "Nucleic Acids Res"
+      },
+      {
+        "key": "2123_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "202",
+        "DOI": "10.1002/bit.24997/abstract",
+        "volume": "111",
+        "author": "P Millard",
+        "year": "2014",
+        "unstructured": "Millard P, Sokol S, Letisse F, Portais J-C. IsoDesign: A software for optimizing the design of 13C-metabolic flux analysis experiments. Biotechnol Bioeng. 2014;111:202–8. https://doi.org/10.1002/bit.24997/abstract.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "2123_CR35",
+        "doi-asserted-by": "publisher",
+        "first-page": "687",
+        "DOI": "10.1093/bioinformatics/btr716",
+        "volume": "28",
+        "author": "S Sokol",
+        "year": "2012",
+        "unstructured": "Sokol S, Millard P, Portais JC. Influx_s: increasing numerical stability and precision for metabolic flux analysis in isotope labelling experiments. Bioinformatics. 2012;28:687–93. https://doi.org/10.1093/bioinformatics/btr716.",
+        "journal-title": "Bioinformatics"
+      },
+      {
+        "key": "2123_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "8",
+        "DOI": "10.1016/j.ymben.2014.06.001",
+        "volume": "25",
+        "author": "S Heux",
+        "year": "2014",
+        "unstructured": "Heux S, Juliette P, Stéphane M, Serguei S, Jean-Charles P. A novel platform for automated high-throughput fluxome profiling of metabolic variants. Metab Eng. 2014;25:8–19. https://doi.org/10.1016/j.ymben.2014.06.001.",
+        "journal-title": "Metab Eng"
+      },
+      {
+        "key": "2123_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "37",
+        "DOI": "10.1186/1475-2859-5-37",
+        "volume": "5",
+        "author": "M Maurer",
+        "year": "2006",
+        "unstructured": "Maurer M, Kühleitner M, Gasser B, Mattanovich D. Versatile modeling and optimization of fed batch processes for the production of secreted heterologous proteins with Pichia pastoris. Microb Cell Fact. 2006;5:37. https://doi.org/10.1186/1475-2859-5-37.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "2123_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "1852",
+        "DOI": "10.1021/acs.analchem.7b03886",
+        "volume": "90",
+        "author": "M Heuillet",
+        "year": "2018",
+        "unstructured": "Heuillet M, Bellvert F, Cahoreau E, Letisse F, Millard P, Portais JC. Methodology for the validation of isotopic analyses by mass spectrometry in stable-isotope labeling experiments. Anal Chem. 2018;90:1852–60. https://doi.org/10.1021/acs.analchem.7b03886.",
+        "journal-title": "Anal Chem"
+      },
+      {
+        "key": "2123_CR39",
+        "doi-asserted-by": "publisher",
+        "first-page": "4484",
+        "DOI": "10.1093/bioinformatics/btz209",
+        "volume": "35",
+        "author": "P Millard",
+        "year": "2019",
+        "unstructured": "Millard P, Delépine B, Guionnet M, Heuillet M, Bellvert F, Létisse F. IsoCor: isotope correction for high-resolution MS labeling experiments. Bioinformatics. 2019;35:4484–7. https://doi.org/10.1093/bioinformatics/btz209.",
+        "journal-title": "Bioinformatics"
+      },
+      {
+        "key": "2123_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "e00768",
+        "DOI": "10.1128/AEM.00768-19",
+        "volume": "85",
+        "author": "C Peiro",
+        "year": "2019",
+        "unstructured": "Peiro C, Millard P, de Simone A, Cahoreau E, Peyriga L, Enjalbert B, Heux S. Chemical and metabolic controls on dihydroxyacetone metabolism lead to suboptimal growth of Escherichia coli. Appl Environ Microbiol. 2019;85:e00768–19. https://doi.org/10.1128/AEM.00768-19.",
+        "journal-title": "Appl Environ Microbiol"
+      },
+      {
+        "key": "2123_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "1290",
+        "DOI": "10.1038/nprot.2011.308",
+        "volume": "6",
+        "author": "J Schellenberger",
+        "year": "2011",
+        "unstructured": "Schellenberger J, Que R, Fleming R, Thiele I, Orth J, Feist A, Zielinski D, Bordbar A, Lewis N, Rahmanian S, Kang J, Hyduke D, Palsson B. Quantitative prediction of cellular metabolism with constraint-based models: the COBRA Toolbox v2.0. Nat Protoc. 2011;6:1290–307. https://doi.org/10.1038/nprot.2011.308.",
+        "journal-title": "Nat Protoc"
+      },
+      {
+        "key": "2123_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "42",
+        "DOI": "10.1016/j.ymben.2013.08.005",
+        "volume": "20",
+        "author": "SB Crown",
+        "year": "2013",
+        "unstructured": "Crown SB, Antoniewicz MR. Publishing 13C metabolic flux analysis studies: a review and future perspectives. Metab Eng. 2013;20:42–8. https://doi.org/10.1016/j.ymben.2013.08.005.",
+        "journal-title": "Metab Eng"
+      },
+      {
+        "key": "2123_CR43",
+        "doi-asserted-by": "publisher",
+        "first-page": "154",
+        "DOI": "10.1016/j.biosystems.2011.04.003",
+        "volume": "105",
+        "author": "P Droste",
+        "year": "2011",
+        "unstructured": "Droste P, Miebach S, Niedenführ S, Wiechert W, Nöh K. Visualizing multi-omics data in metabolic networks with the software omix - a case study. BioSystems. 2011;105:154–61. https://doi.org/10.1016/j.biosystems.2011.04.003.",
+        "journal-title": "BioSystems"
+      },
+      {
+        "key": "2123_CR44",
+        "doi-asserted-by": "publisher",
+        "first-page": "245",
+        "DOI": "10.1038/Nbt.1614",
+        "volume": "28",
+        "author": "JD Orth",
+        "year": "2010",
+        "unstructured": "Orth JD, Thiele I, Palsson BØO. What is flux balance analysis? Nat Biotechnol. 2010;28:245–8. https://doi.org/10.1038/Nbt.1614.",
+        "journal-title": "Nat Biotechnol"
+      },
+      {
+        "key": "2123_CR45",
+        "doi-asserted-by": "publisher",
+        "first-page": "119",
+        "DOI": "10.1038/msb4100162",
+        "volume": "3",
+        "author": "R Schuetz",
+        "year": "2007",
+        "unstructured": "Schuetz R, Kuepfer L, Sauer U. Systematic evaluation of objective functions for predicting intracellular fluxes in Escherichia coli. Mol Syst Biol. 2007;3:119. https://doi.org/10.1038/msb4100162.",
+        "journal-title": "Mol Syst Biol"
+      },
+      {
+        "key": "2123_CR46",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Liu C, Wang Q, Xian M, Ding Y, Zhao G. 2013. Dissection of malonyl-coenzyme A reductase of Chloroflexus aurantiacus results in enzyme activity improvement. PLoS ONE 8, e75554.",
+        "DOI": "10.1371/journal.pone.0075554"
+      },
+      {
+        "key": "2123_CR47",
+        "doi-asserted-by": "publisher",
+        "first-page": "125",
+        "DOI": "10.1016/j.ceb.2015.02.003",
+        "volume": "33",
+        "author": "L Shi",
+        "year": "2015",
+        "unstructured": "Shi L, Tu BP. Acetyl-CoA and the regulation of metabolism: mechanisms and consequences. Curr Opin Cell Biol. 2015;33:125–31. https://doi.org/10.1016/j.ceb.2015.02.003.",
+        "journal-title": "Curr Opin Cell Biol"
+      },
+      {
+        "key": "2123_CR48",
+        "doi-asserted-by": "publisher",
+        "first-page": "779",
+        "DOI": "10.1016/j.csbj.2022.01.020",
+        "volume": "20",
+        "author": "H Pereira",
+        "year": "2022",
+        "unstructured": "Pereira H, Azevedo F, Domingues L, Johansson B. Expression of Yarrowia lipolytica acetyl-CoA carboxylase in Saccharomyces cerevisiae and its effect on in-vivo accumulation of Malonyl-CoA. Comput Struct Biotechnol J. 2022;20:779–87. https://doi.org/10.1016/j.csbj.2022.01.020.",
+        "journal-title": "Comput Struct Biotechnol J"
+      },
+      {
+        "key": "2123_CR49",
+        "doi-asserted-by": "publisher",
+        "first-page": "1133",
+        "DOI": "10.1016/j.isci.2019.08.047",
+        "volume": "19",
+        "author": "D Christodoulou",
+        "year": "2019",
+        "unstructured": "Christodoulou D, Kuehne A, Estermann A, Fuhrer T, Lang P, Sauer U. Reserve flux capacity in the pentose phosphate pathway by NADPH binding is conserved across kingdoms. iScience. 2019;19:1133–44. https://doi.org/10.1016/j.isci.2019.08.047.",
+        "journal-title": "iScience"
+      },
+      {
+        "key": "2123_CR50",
+        "doi-asserted-by": "publisher",
+        "first-page": "e02038",
+        "DOI": "10.1128/AEM.02038-19",
+        "volume": "86",
+        "author": "M Tomàs-Gamisans",
+        "year": "2020",
+        "unstructured": "Tomàs-Gamisans M, Andrade CCP, Maresca F, Monforte S, Ferrer P, Albiol J. Redox engineering by ectopic overexpression of NADH kinase in recombinant Pichia pastoris (Komagataella phaffii): impact on cell physiology and recombinant production of secreted proteins. Appl Environ Microbiol. 2020;86:e02038–19. https://doi.org/10.1128/AEM.02038-19.",
+        "journal-title": "Appl Environ Microbiol"
+      },
+      {
+        "key": "2123_CR51",
+        "doi-asserted-by": "publisher",
+        "first-page": "2133",
+        "DOI": "10.1128/aem.64.6.2133-2140.1998",
+        "volume": "64",
+        "author": "P van Hoek",
+        "year": "1998",
+        "unstructured": "van Hoek P, Flikweert MT, van der Aart QJM, Steensma HY, van Dijken JP, Pronk JT. Effects of pyruvate decarboxylase overproduction on flux distribution at the pyruvate branch point in Saccharomyces cerevisiae. Appl Environ Microbiol. 1998;64:2133–40. https://doi.org/10.1128/aem.64.6.2133-2140.1998.",
+        "journal-title": "Appl Environ Microbiol"
+      },
+      {
+        "key": "2123_CR52",
+        "doi-asserted-by": "publisher",
+        "first-page": "285",
+        "DOI": "10.1002/yea.320050408",
+        "volume": "5",
+        "author": "I Schaaff",
+        "year": "1989",
+        "unstructured": "Schaaff I, Heinisch J, Zimmerman F. Overexpression of glycolytic enzymes in yeast. Yeast. 1989;5:285–90.",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "2123_CR53",
+        "doi-asserted-by": "publisher",
+        "first-page": "141",
+        "DOI": "10.1186/1752-0509-4-141",
+        "volume": "4",
+        "author": "K Baumann",
+        "year": "2010",
+        "unstructured": "Baumann K, Carnicer M, Dragosits M, Graf AB, Stadlmann J, Jouhten P, Maaheimo H, Gasser B, Albiol J, Mattanovich D, Ferrer P. A multi-level study of recombinant Pichia pastoris in different oxygen conditions. BMC Syst Biol. 2010;4:141. https://doi.org/10.1186/1752-0509-4-141.",
+        "journal-title": "BMC Syst Biol"
+      },
+      {
+        "key": "2123_CR54",
+        "doi-asserted-by": "publisher",
+        "first-page": "4911",
+        "DOI": "10.1038/s41467-018-07430-4",
+        "volume": "9",
+        "author": "Ö Ata",
+        "year": "2018",
+        "unstructured": "Ata Ö, Rebnegger C, Tatto NE, Valli M, Mairinger T, Hann S, Steiger MG, Çalık P, Mattanovich D. A single Gal4-like transcription factor activates the Crabtree effect in Komagataella phaffii. Nat Commun. 2018;9:4911. https://doi.org/10.1038/s41467-018-07430-4.",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "2123_CR55",
+        "doi-asserted-by": "publisher",
+        "first-page": "207",
+        "DOI": "10.1186/1471-2164-11-207",
+        "volume": "11",
+        "author": "M Dragosits",
+        "year": "2010",
+        "unstructured": "Dragosits M, Stadlmann J, Graf A, Gasser B, Maurer M, Sauer M, Kreil DP, Altmann F, Mattanovich D. The response to unfolded protein is involved in osmotolerance of Pichia pastoris. BMC Genomics. 2010;11:207. https://doi.org/10.1186/1471-2164-11-207.",
+        "journal-title": "BMC Genomics"
+      },
+      {
+        "key": "2123_CR56",
+        "doi-asserted-by": "publisher",
+        "first-page": "721",
+        "DOI": "10.1002/bit.27210",
+        "volume": "117",
+        "author": "X Hakkaart",
+        "year": "2020",
+        "unstructured": "Hakkaart X, Liu Y, Hulst M, el Masoudi A, Peuscher E, Pronk J, van Gulik W, Daran-Lapujade P. Physiological responses of Saccharomyces cerevisiae to industrially relevant conditions: slow growth, low pH, and high CO2 levels. Biotechnol Bioeng. 2020;117:721–35. https://doi.org/10.1002/bit.27210.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "2123_CR57",
+        "doi-asserted-by": "publisher",
+        "first-page": "57",
+        "DOI": "10.1016/j.ymben.2014.10.003",
+        "volume": "27",
+        "author": "I Borodina",
+        "year": "2015",
+        "unstructured": "Borodina I, Kildegaard KR, Jensen NB, Blicher TH, Maury J, Sherstyk S, Schneider K, Lamosa P, Herrgård MJ, Rosenstand I, Öberg F, Forster J, Nielsen J. Establishing a synthetic pathway for high-level production of 3-hydroxypropionic acid in Saccharomyces cerevisiae via β-alanine. Metab Eng. 2015;27:57–64. https://doi.org/10.1016/j.ymben.2014.10.003.",
+        "journal-title": "Metab Eng"
+      }
+    ],
+    "container-title": [
+      "Microbial Cell Factories"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1186/s12934-023-02123-0.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1186/s12934-023-02123-0/fulltext.html",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1186/s12934-023-02123-0.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          28
+        ]
+      ],
+      "date-time": "2023-06-28T23:33:33Z",
+      "timestamp": 1687995213000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-023-02123-0"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          29
+        ]
+      ]
+    },
+    "references-count": 57,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "2123"
+    ],
+    "URL": "https://doi.org/10.1186/s12934-023-02123-0",
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.21203/rs.3.rs-2678707/v1",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "1475-2859"
+    ],
+    "issn-type": [
+      {
+        "value": "1475-2859",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          29
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "10 March 2023",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "27 May 2023",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "29 June 2023",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Declarations"
+        }
+      },
+      {
+        "value": "The authors declare no competing interests.",
+        "order": 2,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      },
+      {
+        "value": "Not applicable.",
+        "order": 3,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Ethics approval and consent to participate"
+        }
+      },
+      {
+        "value": "Not applicable.",
+        "order": 4,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Consent for publication"
+        }
+      }
+    ],
+    "article-number": "117"
+  }
+}

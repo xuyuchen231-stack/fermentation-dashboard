@@ -1,0 +1,685 @@
+{
+  "doi": "10.1002/bit.70006",
+  "api_url": "https://api.crossref.org/works/10.1002%2Fbit.70006",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          16
+        ]
+      ],
+      "date-time": "2026-11-16T17:55:07Z",
+      "timestamp": 1794851707609,
+      "version": "4.9.1"
+    },
+    "reference-count": 64,
+    "publisher": "Wiley",
+    "issue": "10",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              11
+            ]
+          ],
+          "date-time": "2025-07-11T00:00:00Z",
+          "timestamp": 1752192000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "analyticalsciencejournals.onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Biotech &amp; Bioengineering"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          10
+        ]
+      ]
+    },
+    "abstract": "<jats:title>ABSTRACT</jats:title><jats:p>High‐throughput (HT) experimentation is transforming biotechnology by enabling systematic exploration of complex multi‐dimensional experimental conditions. However, current analytical methods are often unable to handle the rapid pace of sample generation in HT workflows. This study presents an integrated system of physical devices and software to automate and accelerate Raman spectral measurements in HT‐facilities. The setup simultaneously handles eight parallel L samples delivered by a pipetting robot, completing measurement, handling, cleaning, and concentration prediction within 45 s per sample. We introduce a machine learning model to predict metabolite concentrations from Raman spectra, achieving mean absolute errors of  for glucose and  for acetate during <jats:italic>Escherichia coli</jats:italic> cultivations. This approach enables consistent high‐throughput spectral data collection for fermentation monitoring, calibration, and offline analysis, supporting the generation of extensive datasets, enabling the training of more robust and generalizable machine learning models.</jats:p>",
+    "DOI": "10.1002/bit.70006",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          11
+        ]
+      ],
+      "date-time": "2025-07-11T08:40:19Z",
+      "timestamp": 1752223219000
+    },
+    "page": "2751-2769",
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 8,
+    "title": [
+      "A Setup for Automatic Raman Measurements in High‐Throughput Experimentation"
+    ],
+    "prefix": "10.1002",
+    "volume": "122",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0008-0100-8596",
+        "authenticated-orcid": false,
+        "given": "Christoph",
+        "family": "Lange",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Simon",
+        "family": "Seidel",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Madeline",
+        "family": "Altmann",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel",
+        "family": "Stors",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5125-9093",
+        "authenticated-orcid": false,
+        "given": "Annina",
+        "family": "Kemmer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Linda",
+        "family": "Cai",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefan",
+        "family": "Born",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Orientierungsstudium MINTgrün Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1214-9713",
+        "authenticated-orcid": false,
+        "given": "Peter",
+        "family": "Neubauer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M. Nicolas Cruz",
+        "family": "Bournazou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering Technische Universität Berlin Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          11
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_13_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/cells11030386"
+      },
+      {
+        "key": "e_1_2_13_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2144/btn-2018-0172"
+      },
+      {
+        "key": "e_1_2_13_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1021/acs.analchem.0c01384"
+      },
+      {
+        "key": "e_1_2_13_5_1",
+        "unstructured": "Bachlechner T. B. P.Majumder H. H.Mao G. W.Cottrell andJ.McAuley.2020. “ReZero is All You Need: Fast Convergence at Large Depth.”arXiv:2003.04887 [cs stat].http://arxiv.org/abs/2003.04887."
+      },
+      {
+        "key": "e_1_2_13_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-031-45468-4"
+      },
+      {
+        "key": "e_1_2_13_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/jrs.6170"
+      },
+      {
+        "key": "e_1_2_13_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.saa.2023.123475"
+      },
+      {
+        "key": "e_1_2_13_9_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Chen D. K. T.Yue C.Martin K. W.Rhee D.Sloan andR.Callender.1987. “Classical Raman Spectroscopic Studies of NADH and NAD+ Bound to Liver Alcohol Dehydrogenase by Difference Techniques.”Biochemistry26 no.15:4776–4784. Publisher: American Chemical Society.https://doi.org/10.1021/bi00389a027.",
+        "DOI": "10.1021/bi00389a027"
+      },
+      {
+        "key": "e_1_2_13_10_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Chollet F.2017. “Xception: Deep Learning With Depthwise Separable Convolutions.”arXiv:1610.02357 [cs].http://arxiv.org/abs/1610.02357.",
+        "DOI": "10.1109/CVPR.2017.195"
+      },
+      {
+        "key": "e_1_2_13_11_1",
+        "unstructured": "Clevert D. A. T.Unterthiner andS.Hochreiter.2016. “Fast and Accurate Deep Network Learning by Exponential Linear Units (ELUs).”arXiv:1511.07289 [cs].http://arxiv.org/abs/1511.07289."
+      },
+      {
+        "key": "e_1_2_13_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/cem.3184"
+      },
+      {
+        "key": "e_1_2_13_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.5140722"
+      },
+      {
+        "key": "e_1_2_13_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00216-021-03727-4"
+      },
+      {
+        "key": "e_1_2_13_15_1",
+        "unstructured": "Falkner S. A.Klein andF.Hutter.2018. “BOHB: Robust and Efficient Hyperparameter Optimization at Scale.”arXiv:1807.01774 [cs].http://arxiv.org/abs/1807.01774."
+      },
+      {
+        "key": "e_1_2_13_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/microorganisms7050130"
+      },
+      {
+        "key": "e_1_2_13_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0022-2860(00)00460-9"
+      },
+      {
+        "key": "e_1_2_13_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/pr8091179"
+      },
+      {
+        "key": "e_1_2_13_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12934-023-02248-2"
+      },
+      {
+        "key": "e_1_2_13_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/s22093397"
+      },
+      {
+        "key": "e_1_2_13_21_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "He K. X.Chen S.Xie Y.Li P.Dollár andR.Girshick.2021. “Masked Autoencoders Are Scalable Vision Learners.”arXiv.http://arxiv.org/abs/2111.06377.",
+        "DOI": "10.1109/CVPR52688.2022.01553"
+      },
+      {
+        "key": "e_1_2_13_22_1",
+        "unstructured": "He K. X.Zhang S.Ren andJ.Sun.2015. “Deep Residual Learning for Image Recognition.”arXiv:1512.03385 [cs].http://arxiv.org/abs/1512.03385."
+      },
+      {
+        "key": "e_1_2_13_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/jrs.6022"
+      },
+      {
+        "key": "e_1_2_13_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.201700141"
+      },
+      {
+        "key": "e_1_2_13_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1475-2859-8-42"
+      },
+      {
+        "key": "e_1_2_13_26_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41598-022-07222-3"
+      },
+      {
+        "key": "e_1_2_13_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00521-023-08700-z"
+      },
+      {
+        "key": "e_1_2_13_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.201800625"
+      },
+      {
+        "key": "e_1_2_13_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11694-020-00553-7"
+      },
+      {
+        "key": "e_1_2_13_30_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3389/fceng.2022.812140"
+      },
+      {
+        "key": "e_1_2_13_31_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kemmer A. L.Cai M. N.Cruz Bournazou andP.Neubauer.2023. “High‐Throughput Expression of Inclusion Bodies on an Automated Platform.” inInclusion Bodies: Methods and Protocols edited byJ.KoppandO.Spadiut 31–47.Springer.https://doi.org/10.1007/978-1-0716-2930-7_3.",
+        "DOI": "10.1007/978-1-0716-2930-7_3"
+      },
+      {
+        "key": "e_1_2_13_32_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.28646"
+      },
+      {
+        "key": "e_1_2_13_33_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Klespitz J. andL.Kovács.2014. “Peristaltic Pumps—a Review on Working And Control Possibilities.” in2014 IEEE 12th International Symposium on Applied Machine Intelligence and Informatics (SAMI) 191–194.https://ieeexplore.ieee.org/document/6822404.",
+        "DOI": "10.1109/SAMI.2014.6822404"
+      },
+      {
+        "key": "e_1_2_13_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1021/acsomega.3c09247"
+      },
+      {
+        "key": "e_1_2_13_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.28236"
+      },
+      {
+        "key": "e_1_2_13_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.saa.2025.125861"
+      },
+      {
+        "key": "e_1_2_13_37_1",
+        "unstructured": "Li Z. andS.Arora.2019. “An Exponential Learning Rate Schedule for Deep Learning.”arXiv:1910.07454 [cs stat].http://arxiv.org/abs/1910.07454."
+      },
+      {
+        "key": "e_1_2_13_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.cjche.2020.12.008"
+      },
+      {
+        "key": "e_1_2_13_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jbiotec.2014.03.028"
+      },
+      {
+        "key": "e_1_2_13_40_1",
+        "unstructured": "Loshchilov I. andF.Hutter.2019. “Decoupled Weight Decay Regularization.”arXiv:1711.05101 [cs].http://arxiv.org/abs/1711.05101."
+      },
+      {
+        "key": "e_1_2_13_41_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00216-012-6073-9"
+      },
+      {
+        "key": "e_1_2_13_42_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/analytica3030020"
+      },
+      {
+        "key": "e_1_2_13_43_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/btpr.3444"
+      },
+      {
+        "key": "e_1_2_13_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/mbo3.1122"
+      },
+      {
+        "key": "e_1_2_13_45_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0008-6215(00)85652-9"
+      },
+      {
+        "key": "e_1_2_13_46_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "McCreery R. L.2000.Raman Spectroscopy for Chemical Analysis.1st ed.Wiley.",
+        "DOI": "10.1002/0471721646"
+      },
+      {
+        "key": "e_1_2_13_47_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/microorganisms9020277"
+      },
+      {
+        "key": "e_1_2_13_48_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.chemolab.2023.105023"
+      },
+      {
+        "key": "e_1_2_13_49_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jpba.2021.113988"
+      },
+      {
+        "key": "e_1_2_13_50_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/ansa.202200066"
+      },
+      {
+        "key": "e_1_2_13_51_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/btpr.3074"
+      },
+      {
+        "key": "e_1_2_13_52_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Sahoo J. K. N. M. S.Sirimuthu A.Canning M.Zelzer D.Graham andR. V.Ulijn.2016. “Analysis of Enzyme‐responsive Peptide Surfaces by Raman Spectroscopy.”Chemical Communications52 no.25:4698–4701. Publisher: The Royal Society of Chemistry.https://doi.org/10.1039/C5CC09189F.",
+        "DOI": "10.1039/C5CC09189F"
+      },
+      {
+        "key": "e_1_2_13_53_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.bej.2022.108426"
+      },
+      {
+        "key": "e_1_2_13_54_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Seidel S. P.Neubauer andM. N.Cruz‐Bournazou.2024. “Achieving Flexibility in High Throughput Liquid Handing Experimentation by Smart System Design.” inComputer Aided Chemical Engineering vol.53 2821–2826.Elsevier.https://linkinghub.Elsevier.com/retrieve/pii/B9780443288241504713.",
+        "DOI": "10.1016/B978-0-443-28824-1.50471-3"
+      },
+      {
+        "key": "e_1_2_13_55_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/jrs.5804"
+      },
+      {
+        "key": "e_1_2_13_56_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Tamadon I. V.Simoni V.Iacovacci F.Vistoli L.Ricotti andA.Menciassi.2019. “Miniaturized Peristaltic Rotary Pump for Non‐continuous Drug Dosing.” in2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) 5522–5526.IEEE.https://ieeexplore.ieee.org/document/8857811/.",
+        "DOI": "10.1109/EMBC.2019.8857811"
+      },
+      {
+        "key": "e_1_2_13_57_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.biotechadv.2021.107888"
+      },
+      {
+        "key": "e_1_2_13_58_1",
+        "unstructured": "Vaswani A. N.Shazeer N.Parmar et al.2023. “Attention Is All You Need.”arXiv.http://arxiv.org/abs/1706.03762."
+      },
+      {
+        "key": "e_1_2_13_59_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/elsc.201600229"
+      },
+      {
+        "key": "e_1_2_13_60_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.gca.2006.05.022"
+      },
+      {
+        "key": "e_1_2_13_61_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/19420862.2023.2220149"
+      },
+      {
+        "key": "e_1_2_13_62_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/ceat.200800167"
+      },
+      {
+        "key": "e_1_2_13_63_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41598-021-02687-0"
+      },
+      {
+        "key": "e_1_2_13_64_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yan X. S.Zhang H.Fu andH.Qu.2020. “Combining Convolutional Neural Networks and On‐Line Raman Spectroscopy for Monitoring the Cornu Caprae Hircus Hydrolysis Process.”Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy226:117589.https://doi.org/10.1016/j.saa.2019.117589.",
+        "DOI": "10.1016/j.saa.2019.117589"
+      },
+      {
+        "key": "e_1_2_13_65_1",
+        "unstructured": "Zhang H. M.Cisse Y. N.Dauphin andD.Lopez‐Paz.2018. “mixup: Beyond Empirical Risk Minimization.”arXiv:1710.09412 [cs].http://arxiv.org/abs/1710.09412."
+      }
+    ],
+    "container-title": [
+      "Biotechnology and Bioengineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/pdf/10.1002/bit.70006",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          9
+        ]
+      ],
+      "date-time": "2025-10-09T20:47:22Z",
+      "timestamp": 1760042842000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/bit.70006"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          11
+        ]
+      ]
+    },
+    "references-count": 64,
+    "journal-issue": {
+      "issue": "10",
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            10
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/bit.70006"
+    ],
+    "URL": "https://doi.org/10.1002/bit.70006",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "0006-3592",
+      "1097-0290"
+    ],
+    "issn-type": [
+      {
+        "value": "0006-3592",
+        "type": "print"
+      },
+      {
+        "value": "1097-0290",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          11
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2025-02-06",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2025-06-08",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2025-07-11",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  }
+}

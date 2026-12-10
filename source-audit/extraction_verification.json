@@ -1,0 +1,20 @@
+[
+  {
+    "script": "prepare.py",
+    "rows": 2571,
+    "match": true,
+    "scope": "original 1736 rows reused; added raw sheets re-extracted"
+  },
+  {
+    "script": "supplement.py",
+    "rows": 1901,
+    "match": true,
+    "scope": "raw source workbooks re-extracted"
+  },
+  {
+    "script": "archived_series.py",
+    "rows": 904,
+    "match": true,
+    "scope": "raw source workbooks re-extracted"
+  }
+]

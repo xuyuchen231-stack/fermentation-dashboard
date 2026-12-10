@@ -1,0 +1,169 @@
+{
+  "doi": "10.5281/zenodo.4361383",
+  "api_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.4361383",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.5281/zenodo.4361383",
+    "prefix": "10.5281",
+    "suffix": "zenodo.4361383",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "Schwaiger, Katharina N.",
+        "givenName": "Katharina N.",
+        "familyName": "Schwaiger",
+        "affiliation": [
+          "Austrian Centre of Industrial Biotechnology (acib), Krenngasse 37, 8010, Graz, Austria"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Cserjan‑Puschmann, Monika",
+        "givenName": "Monika",
+        "familyName": "Cserjan‑Puschmann",
+        "affiliation": [
+          "Austrian Centre of Industrial Biotechnology (acib), Krenngasse 37, 8010, Graz, Austria; Department of Biotechnology, University of Natural Resources and Life Sciences, Vienna, Muthgasse 18, 1190, Vienna, Austria"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Striedner, Gerald",
+        "givenName": "Gerald",
+        "familyName": "Striedner",
+        "affiliation": [
+          "Austrian Centre of Industrial Biotechnology (acib), Krenngasse 37, 8010, Graz, Austria; Department of Biotechnology, University of Natural Resources and Life Sciences, Vienna, Muthgasse 18, 1190, Vienna, Austria"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Nidetzky, Bernd",
+        "givenName": "Bernd",
+        "familyName": "Nidetzky",
+        "affiliation": [
+          "Austrian Centre of Industrial Biotechnology (acib), Krenngasse 37, 8010, Graz, Austria; Institute of Biotechnology and Biochemical Engineering, Graz University of Technology, NAWI Graz, Petersgasse 12, 8010, Graz, Austria"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-5030-2643",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "titles": [
+      {
+        "title": "Whole cell-based catalyst for enzymatic production of the osmolyte 2-O-α-glucosylglycerol"
+      }
+    ],
+    "publisher": "Zenodo",
+    "container": {},
+    "publicationYear": 2021,
+    "subjects": [
+      {
+        "subject": "2‑O‑α‑glucosylglycerol"
+      },
+      {
+        "subject": "Sucrose phosphorylase"
+      },
+      {
+        "subject": "Whole‑cell biotransformation"
+      },
+      {
+        "subject": "High‑yield protein expression"
+      },
+      {
+        "subject": "Fed‑batch fermentation"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2021-04-07",
+        "dateType": "Issued"
+      }
+    ],
+    "language": "en",
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsCitedBy",
+        "relatedIdentifier": "10.1186/s12934-021-01569-4",
+        "resourceTypeGeneral": "JournalArticle",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.4361382",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      },
+      {
+        "rights": "Open Access",
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "We provide here the underlying data of the publication \"Whole cell-based catalyst for enzymatic production of the osmolyte 2-O-α-glucosylglycerol\". Please find the abstract below. <strong>Background: </strong>Glucosylglycerol (2‑O‑α‑D‑glucosyl‑sn‑glycerol; GG) is a natural osmolyte from bacteria and plants. It has promising applications as cosmetic and food‑and‑feed ingredient. Due to its natural scarcity, GG must be prepared through dedicated synthesis, and an industrial bioprocess for GG production has been implemented. This process uses sucrose phosphorylase (SucP)‑catalyzed glycosylation of glycerol from sucrose, applying the isolated enzyme in immobilized form. A whole cell‑based enzyme formulation might constitute an advanced catalyst for GG production. Here, recombinant production in <em>Escherichia coli</em> BL21(DE3) was compared systematically for the SucPs from <em>Leuconostoc mesenteroides</em> (LmSucP) and <em>Bifidobacterium adolescentis</em> (BaSucP) with the purpose of whole cell catalyst development.<br> <strong>Results:</strong> Expression from pQE30 and pET21 plasmids in <em>E. coli</em> BL21(DE3) gave recombinant protein at 40–50% share of total intracellular protein, with the monomeric LmSucP mostly soluble (≥80%) and the homodimeric BaSucP more prominently insoluble (~40%). The cell lysate specific activity of LmSucP was 2.8‑fold (pET21; 70±24 U/mg; N=5) and 1.4‑fold (pQE30; 54±9 U/mg, N=5) higher than that of BaSucP. Synthesis reactions revealed LmSucP was more regioselective for glycerol glycosylation (~88%; position O2 compared to O1) than BaSucP (~66%), thus identifying LmSucP as the enzyme of choice for GG production. Fed‑batch bioreactor cultivations at controlled low specific growth rate (µ=0.05 h<sup>−1</sup>; 28°C) for LmSucP production (pET21) yielded ~40 g cell dry mass (CDM)/L with an activity of 2.0×10<sup>4</sup> U/g CDM, corresponding to 39 U/mg protein. The same production from the pQE30 plasmid gave a lower yield of 6.5×10<sup>3</sup> U/g CDM, equivalent to 13 U/mg. A single freeze–thaw cycle exposed ~70% of the intracellular enzyme activity for GG production (~65 g/L, ~90% yield from sucrose), without releasing it from the cells during the reaction.<br> <strong>Conclusions:</strong> Compared to BaSucP, LmSucP is preferred for regioselective GG production. Expression from pET21 and pQE30 plasmids enables high‑yield bioreactor production of the enzyme as a whole cell catalyst. The freeze– thaw treated cells represent a highly active, solid formulation of the LmSucP for practical synthesis.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [
+      {
+        "awardUri": "info:eu-repo/grantAgreement/EC/H2020/761030/",
+        "awardTitle": "Carbohydrate-based fine chemicals: Development of a glycosylation platform cell factory and optimization of downstream processing for the sustainable production of glycosides.",
+        "funderName": "European Commission",
+        "awardNumber": "761030",
+        "funderIdentifier": "https://doi.org/10.13039/501100000780",
+        "funderIdentifierType": "Crossref Funder ID"
+      }
+    ],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjEvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC41MjgxL1pFTk9ETy40MzYxMzgzPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+U2Nod2FpZ2VyLCBLYXRoYXJpbmEgTi48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkthdGhhcmluYSBOLjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5TY2h3YWlnZXI8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5BdXN0cmlhbiBDZW50cmUgb2YgSW5kdXN0cmlhbCBCaW90ZWNobm9sb2d5IChhY2liKSwgS3Jlbm5nYXNzZSAzNywgODAxMCwgR3JheiwgQXVzdHJpYTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkNzZXJqYW7igJFQdXNjaG1hbm4sIE1vbmlrYTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+TW9uaWthPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkNzZXJqYW7igJFQdXNjaG1hbm48L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5BdXN0cmlhbiBDZW50cmUgb2YgSW5kdXN0cmlhbCBCaW90ZWNobm9sb2d5IChhY2liKSwgS3Jlbm5nYXNzZSAzNywgODAxMCwgR3JheiwgQXVzdHJpYTsgRGVwYXJ0bWVudCBvZiBCaW90ZWNobm9sb2d5LCBVbml2ZXJzaXR5IG9mIE5hdHVyYWwgUmVzb3VyY2VzIGFuZCBMaWZlIFNjaWVuY2VzLCBWaWVubmEsIE11dGhnYXNzZSAxOCwgMTE5MCwgVmllbm5hLCBBdXN0cmlhPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+U3RyaWVkbmVyLCBHZXJhbGQ8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkdlcmFsZDwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5TdHJpZWRuZXI8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5BdXN0cmlhbiBDZW50cmUgb2YgSW5kdXN0cmlhbCBCaW90ZWNobm9sb2d5IChhY2liKSwgS3Jlbm5nYXNzZSAzNywgODAxMCwgR3JheiwgQXVzdHJpYTsgRGVwYXJ0bWVudCBvZiBCaW90ZWNobm9sb2d5LCBVbml2ZXJzaXR5IG9mIE5hdHVyYWwgUmVzb3VyY2VzIGFuZCBMaWZlIFNjaWVuY2VzLCBWaWVubmEsIE11dGhnYXNzZSAxOCwgMTE5MCwgVmllbm5hLCBBdXN0cmlhPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+TmlkZXR6a3ksIEJlcm5kPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5CZXJuZDwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5OaWRldHpreTwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwOi8vb3JjaWQub3JnLyI+MDAwMC0wMDAyLTUwMzAtMjY0MzwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5BdXN0cmlhbiBDZW50cmUgb2YgSW5kdXN0cmlhbCBCaW90ZWNobm9sb2d5IChhY2liKSwgS3Jlbm5nYXNzZSAzNywgODAxMCwgR3JheiwgQXVzdHJpYTsgSW5zdGl0dXRlIG9mIEJpb3RlY2hub2xvZ3kgYW5kIEJpb2NoZW1pY2FsIEVuZ2luZWVyaW5nLCBHcmF6IFVuaXZlcnNpdHkgb2YgVGVjaG5vbG9neSwgTkFXSSBHcmF6LCBQZXRlcnNnYXNzZSAxMiwgODAxMCwgR3JheiwgQXVzdHJpYTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPldob2xlIGNlbGwtYmFzZWQgY2F0YWx5c3QgIGZvcsKgZW56eW1hdGljIHByb2R1Y3Rpb24gb2bCoHRoZcKgb3Ntb2x5dGUgMi1PLc6xLWdsdWNvc3lsZ2x5Y2Vyb2w8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+WmVub2RvPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDIxPC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Q+MuKAkU/igJHOseKAkWdsdWNvc3lsZ2x5Y2Vyb2w8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5TdWNyb3NlIHBob3NwaG9yeWxhc2U8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5XaG9sZeKAkWNlbGwgYmlvdHJhbnNmb3JtYXRpb248L3N1YmplY3Q+CiAgICA8c3ViamVjdD5IaWdo4oCReWllbGQgcHJvdGVpbiBleHByZXNzaW9uPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+RmVk4oCRYmF0Y2ggZmVybWVudGF0aW9uPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAyMS0wNC0wNzwvZGF0ZT4KICA8L2RhdGVzPgogIDxsYW5ndWFnZT5lbjwvbGFuZ3VhZ2U+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ii8+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9InVybCI+aHR0cHM6Ly96ZW5vZG8ub3JnL3JlY29yZC80MzYxMzgzPC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc0NpdGVkQnkiIHJlc291cmNlVHlwZUdlbmVyYWw9IkpvdXJuYWxBcnRpY2xlIj4xMC4xMTg2L3MxMjkzNC0wMjEtMDE1NjktNDwvcmVsYXRlZElkZW50aWZpZXI+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNWZXJzaW9uT2YiPjEwLjUyODEvemVub2RvLjQzNjEzODI8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvbGVnYWxjb2RlIj5DcmVhdGl2ZSBDb21tb25zIEF0dHJpYnV0aW9uIDQuMCBJbnRlcm5hdGlvbmFsPC9yaWdodHM+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaW5mbzpldS1yZXBvL3NlbWFudGljcy9vcGVuQWNjZXNzIj5PcGVuIEFjY2VzczwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPiZsdDtwJmd0O1dlIHByb3ZpZGUgaGVyZSB0aGUgdW5kZXJseWluZyBkYXRhIG9mIHRoZSBwdWJsaWNhdGlvbiAmYW1wO3F1b3Q7V2hvbGUgY2VsbC1iYXNlZCBjYXRhbHlzdCAmYW1wO25ic3A7Zm9yIGVuenltYXRpYyBwcm9kdWN0aW9uIG9mIHRoZSBvc21vbHl0ZSAyLU8tJmFtcDthbHBoYTstZ2x1Y29zeWxnbHljZXJvbCZhbXA7cXVvdDsuIFBsZWFzZSBmaW5kIHRoZSBhYnN0cmFjdCBiZWxvdy4mbHQ7L3AmZ3Q7CgombHQ7cCZndDsmbHQ7c3Ryb25nJmd0O0JhY2tncm91bmQ6JmFtcDtuYnNwOyZsdDsvc3Ryb25nJmd0O0dsdWNvc3lsZ2x5Y2Vyb2wgKDLigJFP4oCRJmFtcDthbHBoYTvigJFE4oCRZ2x1Y29zeWzigJFzbuKAkWdseWNlcm9sOyBHRykgaXMgYSBuYXR1cmFsIG9zbW9seXRlIGZyb20gYmFjdGVyaWEgYW5kIHBsYW50cy4gSXQgaGFzIHByb21pc2luZyBhcHBsaWNhdGlvbnMgYXMgY29zbWV0aWMgYW5kIGZvb2TigJFhbmTigJFmZWVkIGluZ3JlZGllbnQuIER1ZSB0byBpdHMgbmF0dXJhbCBzY2FyY2l0eSwgR0cgbXVzdCBiZSBwcmVwYXJlZCB0aHJvdWdoIGRlZGljYXRlZCBzeW50aGVzaXMsIGFuZCBhbiBpbmR1c3RyaWFsIGJpb3Byb2Nlc3MgZm9yIEdHIHByb2R1Y3Rpb24gaGFzIGJlZW4gaW1wbGVtZW50ZWQuIFRoaXMgcHJvY2VzcyB1c2VzIHN1Y3Jvc2UgcGhvc3Bob3J5bGFzZSAoU3VjUCnigJFjYXRhbHl6ZWQgZ2x5Y29zeWxhdGlvbiBvZiBnbHljZXJvbCBmcm9tIHN1Y3Jvc2UsIGFwcGx5aW5nIHRoZSBpc29sYXRlZCBlbnp5bWUgaW4gaW1tb2JpbGl6ZWQgZm9ybS4gQSB3aG9sZSBjZWxs4oCRYmFzZWQgZW56eW1lIGZvcm11bGF0aW9uIG1pZ2h0IGNvbnN0aXR1dGUgYW4gYWR2YW5jZWQgY2F0YWx5c3QgZm9yIEdHIHByb2R1Y3Rpb24uIEhlcmUsIHJlY29tYmluYW50IHByb2R1Y3Rpb24gaW4gJmx0O2VtJmd0O0VzY2hlcmljaGlhIGNvbGkmbHQ7L2VtJmd0OyBCTDIxKERFMykgd2FzIGNvbXBhcmVkIHN5c3RlbWF0aWNhbGx5IGZvciB0aGUgU3VjUHMgZnJvbSAmbHQ7ZW0mZ3Q7TGV1Y29ub3N0b2MgbWVzZW50ZXJvaWRlcyZsdDsvZW0mZ3Q7IChMbVN1Y1ApIGFuZCAmbHQ7ZW0mZ3Q7QmlmaWRvYmFjdGVyaXVtIGFkb2xlc2NlbnRpcyZsdDsvZW0mZ3Q7IChCYVN1Y1ApIHdpdGggdGhlIHB1cnBvc2Ugb2Ygd2hvbGUgY2VsbCBjYXRhbHlzdCBkZXZlbG9wbWVudC4mbHQ7YnImZ3Q7CiZsdDtzdHJvbmcmZ3Q7UmVzdWx0czombHQ7L3N0cm9uZyZndDsgRXhwcmVzc2lvbiBmcm9tIHBRRTMwIGFuZCBwRVQyMSBwbGFzbWlkcyBpbiAmbHQ7ZW0mZ3Q7RS4gY29saSZsdDsvZW0mZ3Q7IEJMMjEoREUzKSBnYXZlIHJlY29tYmluYW50IHByb3RlaW4gYXQgNDAmYW1wO25kYXNoOzUwJSBzaGFyZSBvZiB0b3RhbCBpbnRyYWNlbGx1bGFyIHByb3RlaW4sIHdpdGggdGhlIG1vbm9tZXJpYyBMbVN1Y1AgbW9zdGx5IHNvbHVibGUgKCZhbXA7Z2U7ODAlKSBhbmQgdGhlIGhvbW9kaW1lcmljIEJhU3VjUCBtb3JlIHByb21pbmVudGx5IGluc29sdWJsZSAofjQwJSkuIFRoZSBjZWxsIGx5c2F0ZSBzcGVjaWZpYyBhY3Rpdml0eSBvZiBMbVN1Y1Agd2FzIDIuOOKAkWZvbGQgKHBFVDIxOyA3MCZhbXA7cGx1c21uOzI0IFUvbWc7IE49NSkgYW5kIDEuNOKAkWZvbGQgKHBRRTMwOyA1NCZhbXA7cGx1c21uOzkgVS9tZywgTj01KSBoaWdoZXIgdGhhbiB0aGF0IG9mIEJhU3VjUC4gU3ludGhlc2lzIHJlYWN0aW9ucyByZXZlYWxlZCBMbVN1Y1Agd2FzIG1vcmUgcmVnaW9zZWxlY3RpdmUgZm9yIGdseWNlcm9sIGdseWNvc3lsYXRpb24gKH44OCU7IHBvc2l0aW9uIE8yIGNvbXBhcmVkIHRvIE8xKSB0aGFuIEJhU3VjUCAofjY2JSksIHRodXMgaWRlbnRpZnlpbmcgTG1TdWNQIGFzIHRoZSBlbnp5bWUgb2YgY2hvaWNlIGZvciBHRyBwcm9kdWN0aW9uLiBGZWTigJFiYXRjaCBiaW9yZWFjdG9yIGN1bHRpdmF0aW9ucyBhdCBjb250cm9sbGVkIGxvdyBzcGVjaWZpYyBncm93dGggcmF0ZSAoJmFtcDttaWNybzs9MC4wNSBoJmx0O3N1cCZndDsmYW1wO21pbnVzOzEmbHQ7L3N1cCZndDs7IDI4JmFtcDtkZWc7QykgZm9yIExtU3VjUCBwcm9kdWN0aW9uIChwRVQyMSkgeWllbGRlZCB+NDAgZyBjZWxsIGRyeSBtYXNzIChDRE0pL0wgd2l0aCBhbiBhY3Rpdml0eSBvZiAyLjAmYW1wO3RpbWVzOzEwJmx0O3N1cCZndDs0Jmx0Oy9zdXAmZ3Q7IFUvZyBDRE0sIGNvcnJlc3BvbmRpbmcgdG8gMzkgVS9tZyBwcm90ZWluLiBUaGUgc2FtZSBwcm9kdWN0aW9uIGZyb20gdGhlIHBRRTMwIHBsYXNtaWQgZ2F2ZSBhIGxvd2VyIHlpZWxkIG9mIDYuNSZhbXA7dGltZXM7MTAmbHQ7c3VwJmd0OzMmbHQ7L3N1cCZndDsgVS9nIENETSwgZXF1aXZhbGVudCB0byAxMyBVL21nLiBBIHNpbmdsZSBmcmVlemUmYW1wO25kYXNoO3RoYXcgY3ljbGUgZXhwb3NlZCB+NzAlIG9mIHRoZSBpbnRyYWNlbGx1bGFyIGVuenltZSBhY3Rpdml0eSBmb3IgR0cgcHJvZHVjdGlvbiAofjY1IGcvTCwgfjkwJSB5aWVsZCBmcm9tIHN1Y3Jvc2UpLCB3aXRob3V0IHJlbGVhc2luZyBpdCBmcm9tIHRoZSBjZWxscyBkdXJpbmcgdGhlIHJlYWN0aW9uLiZsdDticiZndDsKJmx0O3N0cm9uZyZndDtDb25jbHVzaW9uczombHQ7L3N0cm9uZyZndDsgQ29tcGFyZWQgdG8gQmFTdWNQLCBMbVN1Y1AgaXMgcHJlZmVycmVkIGZvciByZWdpb3NlbGVjdGl2ZSBHRyBwcm9kdWN0aW9uLiBFeHByZXNzaW9uIGZyb20gcEVUMjEgYW5kIHBRRTMwIHBsYXNtaWRzIGVuYWJsZXMgaGlnaOKAkXlpZWxkIGJpb3JlYWN0b3IgcHJvZHVjdGlvbiBvZiB0aGUgZW56eW1lIGFzIGEgd2hvbGUgY2VsbCBjYXRhbHlzdC4gVGhlIGZyZWV6ZSZhbXA7bmRhc2g7IHRoYXcgdHJlYXRlZCBjZWxscyByZXByZXNlbnQgYSBoaWdobHkgYWN0aXZlLCBzb2xpZCBmb3JtdWxhdGlvbiBvZiB0aGUgTG1TdWNQIGZvciBwcmFjdGljYWwgc3ludGhlc2lzLiZsdDsvcCZndDs8L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgogIDxmdW5kaW5nUmVmZXJlbmNlcz4KICAgIDxmdW5kaW5nUmVmZXJlbmNlPgogICAgICA8ZnVuZGVyTmFtZT5FdXJvcGVhbiBDb21taXNzaW9uPC9mdW5kZXJOYW1lPgogICAgICA8ZnVuZGVySWRlbnRpZmllciBmdW5kZXJJZGVudGlmaWVyVHlwZT0iQ3Jvc3NyZWYgRnVuZGVyIElEIj4xMC4xMzAzOS81MDExMDAwMDA3ODA8L2Z1bmRlcklkZW50aWZpZXI+CiAgICAgIDxhd2FyZE51bWJlciBhd2FyZFVSST0iaW5mbzpldS1yZXBvL2dyYW50QWdyZWVtZW50L0VDL0gyMDIwLzc2MTAzMC8iPjc2MTAzMDwvYXdhcmROdW1iZXI+CiAgICAgIDxhd2FyZFRpdGxlPkNhcmJvaHlkcmF0ZS1iYXNlZCBmaW5lIGNoZW1pY2FsczogRGV2ZWxvcG1lbnQgb2YgYSBnbHljb3N5bGF0aW9uIHBsYXRmb3JtIGNlbGwgZmFjdG9yeSBhbmQgb3B0aW1pemF0aW9uIG9mIGRvd25zdHJlYW0gcHJvY2Vzc2luZyBmb3IgdGhlIHN1c3RhaW5hYmxlIHByb2R1Y3Rpb24gb2YgZ2x5Y29zaWRlcy48L2F3YXJkVGl0bGU+CiAgICA8L2Z1bmRpbmdSZWZlcmVuY2U+CiAgPC9mdW5kaW5nUmVmZXJlbmNlcz4KPC9yZXNvdXJjZT4=",
+    "url": "https://zenodo.org/record/4361383",
+    "contentUrl": null,
+    "metadataVersion": 0,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "viewsOverTime": [],
+    "downloadCount": 0,
+    "downloadsOverTime": [],
+    "referenceCount": 0,
+    "citationCount": 0,
+    "citationsOverTime": [],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2021-11-25T08:11:52.000Z",
+    "registered": "2021-11-25T08:11:53.000Z",
+    "published": "2021",
+    "updated": "2021-11-25T08:11:53.000Z"
+  }
+}

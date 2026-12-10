@@ -1,0 +1,1247 @@
+{
+  "doi": "10.1186/s13036-025-00488-x",
+  "api_url": "https://api.crossref.org/works/10.1186%2Fs13036-025-00488-x",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T05:09:33Z",
+      "timestamp": 1796447373241,
+      "version": "4.11.3"
+    },
+    "reference-count": 76,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              2,
+              20
+            ]
+          ],
+          "date-time": "2025-02-20T00:00:00Z",
+          "timestamp": 1740009600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              2,
+              20
+            ]
+          ],
+          "date-time": "2025-02-20T00:00:00Z",
+          "timestamp": 1740009600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100000780",
+        "name": "European Comission",
+        "doi-asserted-by": "crossref",
+        "award": [
+          "101000441"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "101000441"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000780",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100000780",
+        "name": "European Comission",
+        "doi-asserted-by": "crossref",
+        "award": [
+          "101000441"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "101000441"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000780",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100000780",
+        "name": "European Comission",
+        "doi-asserted-by": "crossref",
+        "award": [
+          "101000441"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "101000441"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000780",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003030",
+        "name": "Agència de Gestió d'Ajuts Universitaris i de Recerca",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2022FI_B1_00173"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2022FI_B1_00173"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003030",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003030",
+        "name": "Agència de Gestió d'Ajuts Universitaris i de Recerca",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2021-SGR-00143"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2021-SGR-00143"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003030",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003030",
+        "name": "Agència de Gestió d'Ajuts Universitaris i de Recerca",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2021-SGR-00143"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2021-SGR-00143"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003030",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "J Biol Eng"
+    ],
+    "DOI": "10.1186/s13036-025-00488-x",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          20
+        ]
+      ],
+      "date-time": "2025-02-20T15:36:56Z",
+      "timestamp": 1740065816000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 17,
+    "title": [
+      "Metabolic engineering of Komagataella phaffii for enhanced 3-hydroxypropionic acid (3-HP) production from methanol"
+    ],
+    "prefix": "10.1186",
+    "volume": "19",
+    "author": [
+      {
+        "given": "Sílvia",
+        "family": "Àvila-Cabré",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joan",
+        "family": "Albiol",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pau",
+        "family": "Ferrer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          20
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "488_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "2636",
+        "DOI": "10.1002/anie.200462121",
+        "volume": "44",
+        "author": "GA Olah",
+        "year": "2005",
+        "unstructured": "Olah GA. Beyond oil and gas: the methanol economy. Angew Chem Int Ed. 2005;44:2636–9.",
+        "journal-title": "Angew Chem Int Ed"
+      },
+      {
+        "key": "488_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "396",
+        "DOI": "10.1016/j.synbio.2023.06.001",
+        "volume": "8",
+        "author": "A Sarwar",
+        "year": "2023",
+        "unstructured": "Sarwar A, Lee EY. Methanol-based biomanufacturing of fuels and chemicals using native and synthetic methylotrophs. Synth Syst Biotechnol. 2023;8:396–415.",
+        "journal-title": "Synth Syst Biotechnol"
+      },
+      {
+        "key": "488_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "6978",
+        "DOI": "10.1038/s41467-023-42790-6",
+        "volume": "14",
+        "author": "S Bachleitner",
+        "year": "2023",
+        "unstructured": "Bachleitner S, Ata Ö, Mattanovich D. The potential of CO2-based production cycles in biotechnology to fight the climate crisis. Nat Commun. 2023;14:6978.",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "488_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "583",
+        "DOI": "10.1002/yea.3909",
+        "volume": "40",
+        "author": "E Vásquez Castro",
+        "year": "2023",
+        "unstructured": "Vásquez Castro E, Memari G, Ata Ö, Mattanovich D. Carbon efficient production of chemicals with yeasts. Yeast. 2023;40:583–93.",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "488_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "128259",
+        "DOI": "10.1016/j.biortech.2022.128259",
+        "volume": "367",
+        "author": "X Lv",
+        "year": "2023",
+        "unstructured": "Lv X, Yu W, Zhang C, Ning P, Li J, Liu Y, Du G, Liu L. C1-based biomanufacturing: advances, challenges and perspectives. Bioresour Technol. 2023;367:128259.",
+        "journal-title": "Bioresour Technol"
+      },
+      {
+        "key": "488_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "995",
+        "DOI": "10.1007/s00253-009-1898-7",
+        "volume": "82",
+        "author": "X Jiang",
+        "year": "2009",
+        "unstructured": "Jiang X, Meng X, Xian M. Biosynthetic pathways for 3-hydroxypropionic acid production. Appl Microbiol Biotechnol. 2009;82:995–1003.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "488_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "729",
+        "DOI": "10.1002/bit.22429",
+        "volume": "104",
+        "author": "C Rathnasingh",
+        "year": "2009",
+        "unstructured": "Rathnasingh C, Raj SM, Jo JE, Park S. Development and evaluation of efficient recombinant Escherichia coli strains for the production of 3-hydroxypropionic acid from glycerol. Biotechnol Bioeng. 2009;104:729–39.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "488_CR8",
+        "volume-title": "Top value added chemicals from biomass: volume I — results of screening for potential candidates from sugars and synthesis gas",
+        "author": "T Werpy",
+        "year": "2004",
+        "unstructured": "Werpy T, Petersen G. Top value added chemicals from biomass: volume I — results of screening for potential candidates from sugars and synthesis gas. Springfield (VA): US Department of Energy; 2004. Report No. DOE/GO-102004-1992."
+      },
+      {
+        "key": "488_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "539",
+        "DOI": "10.1039/b922014c",
+        "volume": "12",
+        "author": "JJ Bozell",
+        "year": "2010",
+        "unstructured": "Bozell JJ, Petersen GR. Technology development for the production of biobased products from biorefinery carbohydrates—the US Department of Energy’s top 10 revisited. Green Chem. 2010;12:539–55.",
+        "journal-title": "Green Chem"
+      },
+      {
+        "key": "488_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "1624",
+        "DOI": "10.1039/c1gc15052a",
+        "volume": "13",
+        "author": "C Della Pina",
+        "year": "2011",
+        "unstructured": "Della Pina C, Falletta E, Rossi M. A green approach to chemical building blocks. The case of 3-hydroxypropanoic acid. Green Chem. 2011;13:1624–32.",
+        "journal-title": "Green Chem"
+      },
+      {
+        "key": "488_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "945",
+        "DOI": "10.1016/j.biotechadv.2013.02.008",
+        "volume": "31",
+        "author": "V Kumar",
+        "year": "2013",
+        "unstructured": "Kumar V, Ashok S, Park S. Recent advances in biological production of 3-hydroxypropionic acid. Biotechnol Adv. 2013;31:945–61.",
+        "journal-title": "Biotechnol Adv"
+      },
+      {
+        "key": "488_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "1207",
+        "DOI": "10.1016/j.biotechadv.2018.03.020",
+        "volume": "36",
+        "author": "F de Fouchécour",
+        "year": "2018",
+        "unstructured": "de Fouchécour F, Sánchez-Castañeda AK, Saulou-Bérion C, Spinnler HÉ. Process engineering for microbial production of 3-hydroxypropionic acid. Biotechnol Adv. 2018;36:1207–22.",
+        "journal-title": "Biotechnol Adv"
+      },
+      {
+        "key": "488_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "124",
+        "DOI": "10.3389/fbioe.2019.00124",
+        "volume": "7",
+        "author": "C Jers",
+        "year": "2019",
+        "unstructured": "Jers C, Kalantari A, Garg A, Mijakovic I. Production of 3-hydroxypropanoic acid from glycerol by metabolically engineered bacteria. Front Bioeng Biotechnol. 2019;7:124.",
+        "journal-title": "Front Bioeng Biotechnol"
+      },
+      {
+        "key": "488_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "2139",
+        "DOI": "10.1002/bit.27344",
+        "volume": "117",
+        "author": "JW Kim",
+        "year": "2020",
+        "unstructured": "Kim JW, Ko YS, Chae TU, Lee SY. High-level production of 3-hydroxypropionic acid from glycerol as a sole carbon source using metabolically engineered Escherichia coli. Biotechnol Bioeng. 2020;117:2139–52.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "488_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "4017",
+        "DOI": "10.1007/s00253-019-09772-5",
+        "volume": "103",
+        "author": "P Zhao",
+        "year": "2019",
+        "unstructured": "Zhao P, Ma C, Xu L, Tian P. Exploiting tandem repetitive promoters for high-level production of 3-hydroxypropionic acid. Appl Microbiol Biotechnol. 2019;103:4017–31.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "488_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "2185",
+        "DOI": "10.3389/fmicb.2018.02185",
+        "volume": "9",
+        "author": "RY Ji",
+        "year": "2018",
+        "unstructured": "Ji RY, Ding Y, Shi TQ, Lin L, Huang H, Gao Z, Ji XJ. Metabolic engineering of yeast for the production of 3-hydroxypropionic acid. Front Microbiol. 2018;9:2185.",
+        "journal-title": "Front Microbiol"
+      },
+      {
+        "key": "488_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "53",
+        "DOI": "10.1186/s12934-016-0451-5",
+        "volume": "15",
+        "author": "KR Kildegaard",
+        "year": "2016",
+        "unstructured": "Kildegaard KR, Jensen NB, Schneider K, Czarnotta E, Özdemir E, Klein T, Maury J, Ebert BE, Christensen HB, Chen Y, Kim IK, Herrgård MJ, Blank LM, Forster J, Nielsen J, Borodina I. Engineering and systems-level analysis of Saccharomyces cerevisiae for production of 3-hydroxypropionic acid via malonyl-CoA reductase-dependent pathway. Microb Cell Fact. 2016;15:53.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "488_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "127690",
+        "DOI": "10.1016/j.biortech.2022.127690",
+        "volume": "361",
+        "author": "W Yu",
+        "year": "2022",
+        "unstructured": "Yu W, Cao X, Gao J, Zhou YJ. Overproduction of 3-hydroxypropionate in a super yeast chassis. Bioresour Technol. 2022;361:127690.",
+        "journal-title": "Bioresour Technol"
+      },
+      {
+        "key": "488_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "392",
+        "DOI": "10.1016/j.jbiosc.2017.04.015",
+        "volume": "124",
+        "author": "A Suyama",
+        "year": "2017",
+        "unstructured": "Suyama A, Higuchi Y, Urushihara M, Maeda Y, Takegawa K. Production of 3-hydroxypropionic acid via the malonyl-CoA pathway using recombinant fission yeast strains. J Biosci Bioeng. 2017;124:392–9.",
+        "journal-title": "J Biosci Bioeng"
+      },
+      {
+        "key": "488_CR20",
+        "doi-asserted-by": "publisher",
+        "first-page": "176",
+        "DOI": "10.1186/s12934-018-1025-5",
+        "volume": "17",
+        "author": "S Takayama",
+        "year": "2018",
+        "unstructured": "Takayama S, Ozaki A, Konishi R, Otomo C, Kishida M, Hirata Y, Matsumoto T, Tanaka T, Kondo A. Enhancing 3-hydroxypropionic acid production in combination with sugar supply engineering by cell surface-display and metabolic engineering of Schizosaccharomyces Pombe. Microb Cell Fact. 2018;17:176.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "488_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "942304",
+        "DOI": "10.3389/fbioe.2022.942304",
+        "volume": "10",
+        "author": "A Fina",
+        "year": "2022",
+        "unstructured": "Fina A, Heux S, Albiol J, Ferrer P. Combining metabolic engineering and multiplexed screening methods for 3-hydroxyprionic acid production in Pichia pastoris. Front Bioeng Biotechnol. 2022;10:942304.",
+        "journal-title": "Front Bioeng Biotechnol"
+      },
+      {
+        "key": "488_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "132",
+        "DOI": "10.1016/j.meteno.2015.10.001",
+        "volume": "2",
+        "author": "KR Kildegaard",
+        "year": "2015",
+        "unstructured": "Kildegaard KR, Wang Z, Chen Y, Nielsen J, Borodina I. Production of 3-hydroxypropionic acid from glucose and xylose by metabolically engineered Saccharomyces cerevisiae. Metab Eng Commun. 2015;2:132–6.",
+        "journal-title": "Metab Eng Commun"
+      },
+      {
+        "key": "488_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "57",
+        "DOI": "10.1016/j.ymben.2014.10.003",
+        "volume": "27",
+        "author": "I Borodina",
+        "year": "2015",
+        "unstructured": "Borodina I, Kildegaard KR, Jensen NB, Blicher TH, Maury J, Sherstyk S, Schneider K, Lamosa P, Herrgård MJ, Rosenstand I, Öberg F, Forster J, Nielsen J. Establishing a synthetic pathway for high-level production of 3-hydroxypropionic acid in Saccharomyces cerevisiae via β-alanine. Metab Eng. 2015;27:57–64.",
+        "journal-title": "Metab Eng"
+      },
+      {
+        "key": "488_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "50",
+        "DOI": "10.1186/s12934-019-1101-5",
+        "volume": "18",
+        "author": "AV Lis",
+        "year": "2019",
+        "unstructured": "Lis AV, Schneider K, Weber J, Keasling JD, Jensen MK, Klein T. Exploring small-scale chemostats to scale up microbial processes: 3-hydroxypropionic acid production in S. Cerevisiae. Microb Cell Fact. 2019;18:50.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "488_CR25",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Boob AG, Tan SI, Zaidi A, Singh N, Xue X, Zhou S, Martin TA, Chen LQ, Zhao H. Design of diverse, functional mitochondrial targeting sequences across eukaryotic organisms using variational autoencoder. BioRxiv. 2024; preprint under review.",
+        "DOI": "10.1101/2024.08.28.610205"
+      },
+      {
+        "key": "488_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "147",
+        "DOI": "10.1007/s00284-024-03654-4",
+        "volume": "81",
+        "author": "R Kayalvizhi",
+        "year": "2024",
+        "unstructured": "Kayalvizhi R, Sanjana J, Jacob S, Kumar V. An eclectic review on dicarboxylic acid production through yeast cell factories and its industrial prominence. Curr Microbiol. 2024;81:147.",
+        "journal-title": "Curr Microbiol"
+      },
+      {
+        "key": "488_CR27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.tibtech.2024.12.004",
+        "author": "Y Wang",
+        "year": "2025",
+        "unstructured": "Wang Y, Wang Y, Cui J, Wu C, Yu B, Wang L. Non-conventional yeasts: promising cell factories for organic acid bioproduction. Trends Biotechnol. 2025. https://doi.org/10.1016/j.tibtech.2024.12.004. online ahead of print.",
+        "journal-title": "Trends Biotechnol"
+      },
+      {
+        "key": "488_CR28",
+        "volume-title": "The Merck index: an encyclopedia of chemicals, drugs, and biologicals",
+        "author": "S Budavari",
+        "year": "1989",
+        "unstructured": "Budavari S. The Merck index: an encyclopedia of chemicals, drugs, and biologicals. 11th ed. Rahway: Merck; 1989.",
+        "edition": "11"
+      },
+      {
+        "key": "488_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "245",
+        "DOI": "10.1016/j.ymben.2004.05.001",
+        "volume": "6",
+        "author": "AJ van Maris",
+        "year": "2004",
+        "unstructured": "van Maris AJ, Konings WN, Dijken JPV, Pronk JT. Microbial export of lactic and 3-hydroxypropanoic acid: implications for industrial fermentation processes. Metab Eng. 2004;6:245–55.",
+        "journal-title": "Metab Eng"
+      },
+      {
+        "key": "488_CR30",
+        "doi-asserted-by": "publisher",
+        "first-page": "1066",
+        "DOI": "10.1016/j.tibtech.2023.03.006",
+        "volume": "41",
+        "author": "F Guo",
+        "year": "2023",
+        "unstructured": "Guo F, Qiao Y, Xin F, Zhang W, Jiang M. Bioconversion of C1 feedstocks for chemical production using Pichia pastoris. Trends Biotechnol. 2023;41:1066–79.",
+        "journal-title": "Trends Biotechnol"
+      },
+      {
+        "key": "488_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "47",
+        "DOI": "10.1016/j.jbiotec.2015.10.005",
+        "volume": "216",
+        "author": "XB Liu",
+        "year": "2015",
+        "unstructured": "Liu XB, Liu M, Tao XY, Zhang ZX, Wang FQ, Wei DZ. Metabolic engineering of Pichia pastoris for the production of dammarenediol-II. J Biotechnol. 2015;216:47–55.",
+        "journal-title": "J Biotechnol"
+      },
+      {
+        "key": "488_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "231",
+        "DOI": "10.1038/s44160-022-00205-2",
+        "volume": "2",
+        "author": "J Gao",
+        "year": "2023",
+        "unstructured": "Gao J, Zuo Y, Xiao F, Wang Y, Li D, Xu J, Ye C, Feng L, Jiang L, Liu T, Gao D, Ma B, Huang L, Xu Z, Lian J. Biosynthesis of catharanthine in engineered Pichia pastoris. Nat Synth. 2023;2:231–42.",
+        "journal-title": "Nat Synth"
+      },
+      {
+        "key": "488_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "58",
+        "DOI": "10.1186/s40643-022-00551-1",
+        "volume": "9",
+        "author": "P Cai",
+        "year": "2022",
+        "unstructured": "Cai P, Li Y, Zhai X, Yao L, Ma X, Jia L, Zhou YJ. Microbial synthesis of long-chain α-alkenes from methanol by engineering Pichia pastoris. Bioresour Bioprocess. 2022;9:58.",
+        "journal-title": "Bioresour Bioprocess"
+      },
+      {
+        "key": "488_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "e2201711119",
+        "DOI": "10.1073/pnas.2201711119",
+        "volume": "119",
+        "author": "P Cai",
+        "year": "2022",
+        "unstructured": "Cai P, Wu X, Deng J, Gao L, Shen Y, Yao L, Zhou YJ. Methanol biotransformation toward high-level production of fatty acid derivatives by engineering the industrial yeast Pichia pastoris. Proc Natl Acad Sci U S A. 2022;119:e2201711119.",
+        "journal-title": "Proc Natl Acad Sci U S A"
+      },
+      {
+        "key": "488_CR35",
+        "doi-asserted-by": "publisher",
+        "first-page": "357",
+        "DOI": "10.1002/bit.27575",
+        "volume": "118",
+        "author": "F Guo",
+        "year": "2021",
+        "unstructured": "Guo F, Dai Z, Peng W, Zhang S, Zhou J, Ma J, Dong W, Xin F, Zhang W, Jiang M. Metabolic engineering of Pichia pastoris for malic acid production from methanol. Biotechnol Bioeng. 2021;118:357–71.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "488_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "37",
+        "DOI": "10.1007/s11274-019-2610-4",
+        "volume": "35",
+        "author": "R Yamada",
+        "year": "2019",
+        "unstructured": "Yamada R, Ogura K, Kimoto Y, Ogino H. Toward the construction of a technology platform for chemicals production from methanol: D-lactic acid production from methanol by an engineered yeast Pichia pastoris. World J Microbiol Biotechnol. 2019;35:37.",
+        "journal-title": "World J Microbiol Biotechnol"
+      },
+      {
+        "key": "488_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "98",
+        "DOI": "10.1186/s13068-024-02541-1",
+        "volume": "17",
+        "author": "MM Severinsen",
+        "year": "2024",
+        "unstructured": "Severinsen MM, Bachleitner S, Modenese V, Ata Ö, Mattanovich D. Efficient production of itaconic acid from the single-carbon substrate methanol with engineered Komagataella Phaffii. Biotechnol Biofuels Bioprod. 2024;17:98.",
+        "journal-title": "Biotechnol Biofuels Bioprod"
+      },
+      {
+        "key": "488_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "6445",
+        "DOI": "10.1021/acssuschemeng.3c00410",
+        "volume": "11",
+        "author": "X Wu",
+        "year": "2023",
+        "unstructured": "Wu X, Cai P, Gao L, Li Y, Yao L, Zhou YJ. Efficient bioproduction of 3-hydroxypropionic acid from methanol by a synthetic yeast cell factory. ACS Sustain Chem Eng. 2023;11:6445–53.",
+        "journal-title": "ACS Sustain Chem Eng"
+      },
+      {
+        "key": "488_CR39",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Àvila-Cabré S, Pérez-Trujillo M, Albiol J, Ferrer P. Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid. Microb Cell Fact. 2023;22:237. Erratum in Microb Cell Fact. 2024;23:235.",
+        "DOI": "10.1186/s12934-023-02241-9"
+      },
+      {
+        "key": "488_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "248",
+        "DOI": "10.3390/fermentation7040248",
+        "volume": "7",
+        "author": "R Mazzoli",
+        "year": "2021",
+        "unstructured": "Mazzoli R. Current progress in production of building-block organic acids by consolidated bioprocessing of lignocellulose. Fermentation. 2021;7:248.",
+        "journal-title": "Fermentation"
+      },
+      {
+        "key": "488_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "fnaa118",
+        "DOI": "10.1093/femsle/fnaa118",
+        "volume": "367",
+        "author": "I Soares-Silva",
+        "year": "2020",
+        "unstructured": "Soares-Silva I, Ribas D, Sousa-Silva M, Azevedo-Silva J, Rendulić T, Casal M. Membrane transporters in the bioproduction of organic acids: state of the art and future perspectives for industrial applications. FEMS Microbiol Lett. 2020;367:fnaa118.",
+        "journal-title": "FEMS Microbiol Lett"
+      },
+      {
+        "key": "488_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "5909",
+        "DOI": "10.1007/s00253-023-12720-z",
+        "volume": "107",
+        "author": "T Wu",
+        "year": "2023",
+        "unstructured": "Wu T, Li J, Tian C. Fungal carboxylate transporters: recent manipulations and applications. Appl Microbiol Biotechnol. 2023;107:5909–22.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "488_CR43",
+        "doi-asserted-by": "publisher",
+        "first-page": "1131",
+        "DOI": "10.1002/yea.763",
+        "volume": "18",
+        "author": "J Makuc",
+        "year": "2001",
+        "unstructured": "Makuc J, Paiva S, Schauen M, Krämer R, André B, Casal M, Leão C, Boles E. The putative monocarboxylate permeases of the yeast Saccharomyces cerevisiae do not transport monocarboxylic acids across the plasma membrane. Yeast. 2001;18:1131–43.",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "488_CR44",
+        "doi-asserted-by": "publisher",
+        "first-page": "2620",
+        "DOI": "10.1128/JB.181.8.2620-2623.1999",
+        "volume": "181",
+        "author": "M Casal",
+        "year": "1999",
+        "unstructured": "Casal M, Paiva S, Andrade RP, Gancedo C. The lactate-proton symport of Saccharomyces cerevisiae is encoded by JEN1. J Bacteriol. 1999;181:2620–3.",
+        "journal-title": "J Bacteriol"
+      },
+      {
+        "key": "488_CR45",
+        "doi-asserted-by": "publisher",
+        "first-page": "415",
+        "DOI": "10.1016/j.jbiosc.2016.03.010",
+        "volume": "122",
+        "author": "M Sugiyama",
+        "year": "2016",
+        "unstructured": "Sugiyama M, Akase S, pei, Nakanishi R, Kaneko Y, Harashima S. Overexpression of ESBP6 improves lactic acid resistance and production in Saccharomyces cerevisiae. J Biosci Bioeng. 2016;122:415–20.",
+        "journal-title": "J Biosci Bioeng"
+      },
+      {
+        "key": "488_CR46",
+        "doi-asserted-by": "publisher",
+        "first-page": "1591",
+        "DOI": "10.1038/s41467-024-45557-9",
+        "volume": "15",
+        "author": "N Qin",
+        "year": "2024",
+        "unstructured": "Qin N, Li L, Wan X, Ji X, Chen Y, Li C, Liu P, Zhang Y, Yang W, Jiang J, Xia J, Shi S, Tan T, Nielsen J, Chen Y, Liu Z. Increased CO2 fixation enables high carbon-yield production of 3-hydroxypropionic acid in yeast. Nat Commun. 2024;15:1591.",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "488_CR47",
+        "unstructured": "Porro D, Bianchi M, Ranzi B, Frontali L, Vai M, Winkler A, Alberghina L. Yeast strains for the production of lactic acid. Patent WO1999014335A1; 1999."
+      },
+      {
+        "key": "488_CR48",
+        "doi-asserted-by": "publisher",
+        "first-page": "4",
+        "DOI": "10.1186/1475-2859-5-4",
+        "volume": "5",
+        "author": "P Branduardi",
+        "year": "2006",
+        "unstructured": "Branduardi P, Sauer M, De Gioia L, Zampella G, Valli M, Mattanovich D, Porro D. Lactate production yield from engineered yeasts is dependent from the host background, the lactate dehydrogenase source and the lactate export. Microb Cell Fact. 2006;5:4.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "488_CR49",
+        "doi-asserted-by": "publisher",
+        "first-page": "375",
+        "DOI": "10.1111/j.1567-1364.2012.00790.x",
+        "volume": "12",
+        "author": "A Pacheco",
+        "year": "2012",
+        "unstructured": "Pacheco A, Talaia G, Sá-Pessoa J, Bessa D, Gonçalves MJ, Moreira R, Paiva S, Casal M, Queirós O. Lactic acid production in Saccharomyces cerevisiae is modulated by expression of the monocarboxylate transporters Jen1 and Ady2. FEMS Yeast Res. 2012;12:375–81.",
+        "journal-title": "FEMS Yeast Res"
+      },
+      {
+        "key": "488_CR50",
+        "doi-asserted-by": "publisher",
+        "first-page": "e0227722",
+        "DOI": "10.1128/spectrum.02277-22",
+        "volume": "10",
+        "author": "P Zhu",
+        "year": "2022",
+        "unstructured": "Zhu P, Luo R, Li Y, Chen X. Metabolic engineering and adaptive evolution for efficient production of L-lactic acid in Saccharomyces cerevisiae. Microbiol Spectr. 2022;10:e0227722.",
+        "journal-title": "Microbiol Spectr"
+      },
+      {
+        "key": "488_CR51",
+        "doi-asserted-by": "publisher",
+        "first-page": "158",
+        "DOI": "10.1186/s12934-016-0557-9",
+        "volume": "15",
+        "author": "PBA Lima",
+        "year": "2016",
+        "unstructured": "Lima PBA, Mulder KCL, Melo NTM, Carvalho LS, Menino GS, Mulinari E, de Castro VH, Dos Reis TF, Goldman GH, Magalhães BS, Parachin NS. Novel homologous lactate transporter improves L-lactic acid production from glycerol in recombinant strains of Pichia pastoris. Microb Cell Fact. 2016;15:158.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "488_CR52",
+        "doi-asserted-by": "publisher",
+        "first-page": "211",
+        "DOI": "10.1007/978-1-4939-9024-5_9",
+        "volume": "1923",
+        "author": "T Gassler",
+        "year": "2019",
+        "unstructured": "Gassler T, Heistinger L, Mattanovich D, Gasser B, Prielhofer R. CRISPR/Cas9-mediated homology-directed genome editing in Pichia pastoris. Methods Mol Biol. 2019;1923:211–25.",
+        "journal-title": "Methods Mol Biol"
+      },
+      {
+        "key": "488_CR53",
+        "doi-asserted-by": "publisher",
+        "first-page": "W272",
+        "DOI": "10.1093/nar/gkw398",
+        "volume": "44",
+        "author": "K Labun",
+        "year": "2016",
+        "unstructured": "Labun K, Montague TG, Gagnon JA, Thyme SB, Valen E. CHOPCHOP v2: a web tool for the next generation of CRISPR genome engineering. Nucleic Acids Res. 2016;44:W272–6.",
+        "journal-title": "Nucleic Acids Res"
+      },
+      {
+        "key": "488_CR54",
+        "doi-asserted-by": "publisher",
+        "first-page": "109556",
+        "DOI": "10.1016/j.enzmictec.2020.109556",
+        "volume": "138",
+        "author": "Y Yang",
+        "year": "2020",
+        "unstructured": "Yang Y, Liu G, Chen X, Liu M, Zhan C, Liu X, Bai Z. High efficiency CRISPR/Cas9 genome editing system with an eliminable episomal sgRNA plasmid in Pichia pastoris. Enzyme Microb Technol. 2020;138:109556.",
+        "journal-title": "Enzyme Microb Technol"
+      },
+      {
+        "key": "488_CR55",
+        "doi-asserted-by": "publisher",
+        "first-page": "783",
+        "DOI": "10.1002/(SICI)1097-0061(19980615)14:8<783::AID-YEA272>3.0.CO;2-Y",
+        "volume": "14",
+        "author": "IB Sears",
+        "year": "1998",
+        "unstructured": "Sears IB, O’connor J, Rossanese OW, Glick BS. A versatile set of vectors for constitutive and regulated gene expression in Pichia pastoris. Yeast. 1998;14:783–90.",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "488_CR56",
+        "doi-asserted-by": "publisher",
+        "first-page": "144",
+        "DOI": "10.1186/s12934-019-1194-x",
+        "volume": "18",
+        "author": "Q Liu",
+        "year": "2019",
+        "unstructured": "Liu Q, Shi X, Song L, Liu H, Zhou X, Wang Q, Zhang Y, Cai M. CRISPR—Cas9-mediated genomic multiloci integration in Pichia pastoris. Microb Cell Fact. 2019;18:144.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "488_CR57",
+        "doi-asserted-by": "publisher",
+        "first-page": "123",
+        "DOI": "10.1186/s12918-017-0492-3",
+        "volume": "11",
+        "author": "R Prielhofer",
+        "year": "2017",
+        "unstructured": "Prielhofer R, Barrero JJ, Steuer S, Gassler T, Zahrl R, Baumann K, Sauer M, Mattanovich D, Gasser B, Marx H. GoldenPiCS: a Golden Gate-derived modular cloning system for applied synthetic biology in the yeast Pichia pastoris. BMC Syst Biol. 2017;11:123.",
+        "journal-title": "BMC Syst Biol"
+      },
+      {
+        "key": "488_CR58",
+        "doi-asserted-by": "publisher",
+        "first-page": "238",
+        "DOI": "10.1111/1567-1364.12118",
+        "volume": "14",
+        "author": "NB Jensen",
+        "year": "2014",
+        "unstructured": "Jensen NB, Strucko T, Kildegaard KR, David F, Maury J, Mortensen UH, Forster J, Nielsen J, Borodina I. EasyClone: method for iterative chromosomal integration of multiple genes in Saccharomyces cerevisiae. FEMS Yeast Res. 2014;14:238–48.",
+        "journal-title": "FEMS Yeast Res"
+      },
+      {
+        "key": "488_CR59",
+        "doi-asserted-by": "publisher",
+        "first-page": "37",
+        "DOI": "10.1186/1475-2859-5-37",
+        "volume": "5",
+        "author": "M Maurer",
+        "year": "2006",
+        "unstructured": "Maurer M, Kühleitner M, Gasser B, Mattanovich D. Versatile modeling and optimization of fed batch processes for the production of secreted heterologous proteins with Pichia pastoris. Microb Cell Fact. 2006;5:37.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "488_CR60",
+        "doi-asserted-by": "publisher",
+        "first-page": "224",
+        "DOI": "10.1111/1751-7915.12871",
+        "volume": "11",
+        "author": "M Tomàs-Gamisans",
+        "year": "2018",
+        "unstructured": "Tomàs-Gamisans M, Ferrer P, Albiol J. Fine-tuning the P. pastoris iMT1026 genome-scale metabolic model for improved prediction of growth on methanol or glycerol as sole carbon sources. Microb Biotechnol. 2018;11:224–37.",
+        "journal-title": "Microb Biotechnol"
+      },
+      {
+        "key": "488_CR61",
+        "doi-asserted-by": "publisher",
+        "first-page": "364",
+        "DOI": "10.1002/(SICI)1097-0290(19960220)49:4<364::AID-BIT2>3.0.CO;2-N",
+        "volume": "49",
+        "author": "HJ Noorman",
+        "year": "1996",
+        "unstructured": "Noorman HJ, Rornein B, Ch M, Luyben KA, Heijnen JJ. Classification, error detection, and reconciliation of process information in complex biochemical systems. Biotechnol Bioeng. 1996;49:364–76.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "488_CR62",
+        "doi-asserted-by": "publisher",
+        "first-page": "3",
+        "DOI": "10.1002/bit.260430103",
+        "volume": "43",
+        "author": "RT van der Heijden",
+        "year": "1994",
+        "unstructured": "van der Heijden RT, Heijnen JJ, Hellinga C, Romein B, Luyben KC. Linear constraint relations in biochemical reaction systems: I. classification of the calculability and the balanceability of conversion rates. Biotechnol Bioeng. 1994;43:3–10.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "488_CR63",
+        "doi-asserted-by": "publisher",
+        "first-page": "1954",
+        "DOI": "10.1016/j.procbio.2016.08.030",
+        "volume": "51",
+        "author": "X Ponte",
+        "year": "2016",
+        "unstructured": "Ponte X, Montesinos-Seguí JL, Valero F. Bioprocess efficiency in Rhizopus oryzae lipase production by Pichia pastoris under the control of PAOX1 is oxygen tension dependent. Process Biochem. 2016;51:1954–63.",
+        "journal-title": "Process Biochem"
+      },
+      {
+        "key": "488_CR64",
+        "doi-asserted-by": "publisher",
+        "first-page": "727",
+        "DOI": "10.1038/nprot.2007.99",
+        "volume": "2",
+        "author": "SA Becker",
+        "year": "2007",
+        "unstructured": "Becker SA, Feist AM, Mo ML, Hannum G, Palsson B, Herrgard MJ. Quantitative prediction of cellular metabolism with constraint-based models: the COBRA Toolbox. Nat Protoc. 2007;2:727–38.",
+        "journal-title": "Nat Protoc"
+      },
+      {
+        "key": "488_CR65",
+        "doi-asserted-by": "publisher",
+        "first-page": "89",
+        "DOI": "10.1186/s40643-021-00444-9",
+        "volume": "8",
+        "author": "L Miao",
+        "year": "2021",
+        "unstructured": "Miao L, Li Y, Zhu T. Metabolic engineering of methylotrophic Pichia pastoris for the production of β-alanine. Bioresour Bioprocess. 2021;8:89.",
+        "journal-title": "Bioresour Bioprocess"
+      },
+      {
+        "key": "488_CR66",
+        "doi-asserted-by": "publisher",
+        "first-page": "4502",
+        "DOI": "10.1039/D0GC04431H",
+        "volume": "23",
+        "author": "T Tong",
+        "year": "2021",
+        "unstructured": "Tong T, Tao Z, Chen X, Gao C, Liu H, Wang X, Liu GQ, Liu L. A biosynthesis pathway for 3-hydroxypropionic acid production in genetically engineered Saccharomyces cerevisiae. Green Chem. 2021;23:4502–9.",
+        "journal-title": "Green Chem"
+      },
+      {
+        "key": "488_CR67",
+        "doi-asserted-by": "publisher",
+        "first-page": "102",
+        "DOI": "10.1186/s12934-022-01817-1",
+        "volume": "21",
+        "author": "Z Malubhoy",
+        "year": "2022",
+        "unstructured": "Malubhoy Z, Bahia FM, de Valk SC, de Hulster E, Rendulić T, Ortiz JPR, Xiberras J, Klein M, Mans R, Nevoigt E. Carbon dioxide fixation via production of succinic acid from glycerol in engineered Saccharomyces cerevisiae. Microb Cell Fact. 2022;21:102.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "488_CR68",
+        "doi-asserted-by": "publisher",
+        "first-page": "117",
+        "DOI": "10.1186/s12934-023-02123-0",
+        "volume": "22",
+        "author": "A Fina",
+        "year": "2023",
+        "unstructured": "Fina A, Millard P, Albiol J, Ferrer P, Heux S. High throughput 13C-metabolic flux analysis of 3-hydroxypropionic acid producing Pichia pastoris reveals limited availability of acetyl-CoA and ATP due to tight control of the glycolytic flux. Microb Cell Fact. 2023;22:117.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "488_CR69",
+        "doi-asserted-by": "publisher",
+        "first-page": "111",
+        "DOI": "10.15698/mic2021.06.751",
+        "volume": "8",
+        "author": "A Peetermans",
+        "year": "2021",
+        "unstructured": "Peetermans A, Foulquié-Moreno MR, Thevelein JM. Mechanisms underlying lactic acid tolerance and its influence on lactic acid production in Saccharomyces cerevisiae. Microb Cell. 2021;8:111–30.",
+        "journal-title": "Microb Cell"
+      },
+      {
+        "key": "488_CR70",
+        "doi-asserted-by": "publisher",
+        "first-page": "2635",
+        "DOI": "10.1099/00221287-147-10-2635",
+        "volume": "147",
+        "author": "P Piper",
+        "year": "2001",
+        "unstructured": "Piper P, Calderon CO, Hatzixanthis K, Mollapour M. Weak acid adaptation: the stress response that confers yeasts with resistance to organic acid food preservatives. Microbiol (Reading). 2001;147:2635–42.",
+        "journal-title": "Microbiol (Reading)"
+      },
+      {
+        "key": "488_CR71",
+        "doi-asserted-by": "publisher",
+        "first-page": "721",
+        "DOI": "10.1002/bit.27210",
+        "volume": "117",
+        "author": "X Hakkaart",
+        "year": "2020",
+        "unstructured": "Hakkaart X, Liu Y, Hulst M, el Masoudi A, Peuscher E, Pronk J, et al. Physiological responses of Saccharomyces cerevisiae to industrially relevant conditions: slow growth, low pH, and high CO2 levels. Biotechnol Bioeng. 2020;117:721–35.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "488_CR72",
+        "doi-asserted-by": "publisher",
+        "first-page": "367",
+        "DOI": "10.1002/tcr.20056",
+        "volume": "5",
+        "author": "H Yurimoto",
+        "year": "2005",
+        "unstructured": "Yurimoto H, Kato N, Sakai Y. Assimilation, dissimilation, and detoxification of formaldehyde, a central metabolic intermediate of methylotrophic metabolism. Chem Rec. 2005;5:367–75.",
+        "journal-title": "Chem Rec"
+      },
+      {
+        "key": "488_CR73",
+        "doi-asserted-by": "publisher",
+        "first-page": "4480",
+        "DOI": "10.1128/jb.179.14.4480-4485.1997",
+        "volume": "179",
+        "author": "Y Sakai",
+        "year": "1997",
+        "unstructured": "Sakai Y, Murdanoto AP, Konishi T, Iwamatsu A, Kato N. Regulation of the formate dehydrogenase gene, FDH1, in the methylotrophic yeast Candida boidinii and growth characteristics of an FDH1-disrupted strain on methanol, methylamine, and choline. J Bacteriol. 1997;179:4480–5.",
+        "journal-title": "J Bacteriol"
+      },
+      {
+        "key": "488_CR74",
+        "doi-asserted-by": "publisher",
+        "first-page": "366",
+        "DOI": "10.1186/s12864-022-08592-8",
+        "volume": "23",
+        "author": "YF Yu",
+        "year": "2022",
+        "unstructured": "Yu YF, Yang J, Zhao F, Lin Y, Han S. Comparative transcriptome and metabolome analyses reveal the methanol dissimilation pathway of Pichia pastoris. BMC Genomics. 2022;23:366.",
+        "journal-title": "BMC Genomics"
+      },
+      {
+        "key": "488_CR75",
+        "doi-asserted-by": "publisher",
+        "first-page": "5521",
+        "DOI": "10.1021/acs.chemrev.2c00403",
+        "volume": "123",
+        "author": "MJ Volk",
+        "year": "2023",
+        "unstructured": "Volk MJ, Tran VG, Tan SI, Mishra S, Fatma Z, Boob A, Li H, Xue P, Martin TA, Zhao H. Metabolic engineering: methodologies and applications. Chem Rev. 2023;123:5521–70.",
+        "journal-title": "Chem Rev"
+      },
+      {
+        "key": "488_CR76",
+        "doi-asserted-by": "publisher",
+        "first-page": "46",
+        "DOI": "10.3390/microorganisms13010046",
+        "volume": "13",
+        "author": "A Fina",
+        "year": "2025",
+        "unstructured": "Fina A, Àvila-Cabré S, Vázquez-Pereira E, Albiol J, Ferrer P. A rewired NADPH-dependent redox shuttle for testing peroxisomal compartmentalization of synthetic metabolic pathways in Komagataella Phaffii. Microorganisms. 2025;13:46.",
+        "journal-title": "Microorganisms"
+      }
+    ],
+    "container-title": [
+      "Journal of Biological Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1186/s13036-025-00488-x.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1186/s13036-025-00488-x/fulltext.html",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1186/s13036-025-00488-x.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          20
+        ]
+      ],
+      "date-time": "2025-02-20T16:13:59Z",
+      "timestamp": 1740068039000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://jbioleng.biomedcentral.com/articles/10.1186/s13036-025-00488-x"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          20
+        ]
+      ]
+    },
+    "references-count": 76,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "488"
+    ],
+    "URL": "https://doi.org/10.1186/s13036-025-00488-x",
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.21203/rs.3.rs-5386323/v1",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "1754-1611"
+    ],
+    "issn-type": [
+      {
+        "value": "1754-1611",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          20
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "4 November 2024",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "10 February 2025",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "20 February 2025",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Declarations"
+        }
+      },
+      {
+        "value": "Not applicable.",
+        "order": 2,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Ethics approval and consent to participate"
+        }
+      },
+      {
+        "value": "Not applicable.",
+        "order": 3,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Consent for publication"
+        }
+      },
+      {
+        "value": "The authors declare no competing interests.",
+        "order": 4,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "19"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "doi": "10.5281/zenodo.17540316",
+  "api_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.17540316",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.5281/zenodo.17540316",
+    "prefix": "10.5281",
+    "suffix": "zenodo.17540316",
+    "identifiers": [
+      {
+        "identifier": "oai:zenodo.org:17540316",
+        "identifierType": "oai"
+      }
+    ],
+    "alternateIdentifiers": [
+      {
+        "alternateIdentifierType": "oai",
+        "alternateIdentifier": "oai:zenodo.org:17540316"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Del Hierro, Ana",
+        "nameType": "Personal",
+        "givenName": "Ana",
+        "familyName": "Del Hierro",
+        "affiliation": [
+          "University College Dublin"
+        ],
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0000-0002-9487-8337",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Checa-Barrera, José Luis",
+        "nameType": "Personal",
+        "givenName": "José Luis",
+        "familyName": "Checa-Barrera",
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0001-9668-3031",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ],
+        "affiliation": []
+      },
+      {
+        "name": "Casey, Eoin",
+        "nameType": "Personal",
+        "givenName": "Eoin",
+        "familyName": "Casey",
+        "affiliation": [
+          "University College Dublin"
+        ],
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0000-0002-6471-7356",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "titles": [
+      {
+        "title": "Supporting Information_Real‐Time Biomass Estimation in High‐Density Yeast Fermentations Using Soft Sensor Modeling"
+      }
+    ],
+    "publisher": "Zenodo",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [
+      {
+        "subject": "biomass estimation"
+      },
+      {
+        "subject": "soft sensor"
+      },
+      {
+        "subject": "yeast fermentation"
+      },
+      {
+        "subject": "optical density"
+      },
+      {
+        "subject": "regression-modelling"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Del Hierro C, Ana G.",
+        "nameType": "Personal",
+        "givenName": "Ana G.",
+        "familyName": "Del Hierro C",
+        "contributorType": "DataManager",
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0000-0002-9487-8337",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ],
+        "affiliation": []
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026",
+        "dateType": "Issued"
+      },
+      {
+        "date": "2026",
+        "dateType": "Accepted",
+        "dateInformation": "Supporting Information "
+      }
+    ],
+    "language": "en",
+    "types": {
+      "ris": "RPRT",
+      "bibtex": "article",
+      "citeproc": "article-journal",
+      "schemaOrg": "ScholarlyArticle",
+      "resourceType": "Software documentation",
+      "resourceTypeGeneral": "Text"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.17540315",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": "V1",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "This record contains the supplementary materials and reproducible analysis assets for the manuscript “Real-time biomass estimation in high-density yeast fermentations using soft-sensor modeling”.\n\nWe provide paired online–offline biomass datasets and the full statistical workflow used to develop and validate regression-based soft sensors that translate nonlinear OD₈₆₀ (online, in situ) into conventional biomass indicators (DCW and OD₆₀₀) for high-density fed-batch fermentations of three yeast species: Pichia pastoris,  Yarrowia lipolytica and Kluyveromyces marxianus. Model performance was assessed using nested leave-one-batch-out cross-validation (LOBO-CV) to avoid information leakage across batch-correlated observations, and model selection prioritized parsimony using a practical equivalence tolerance consistent with typical measurement uncertainty.\n\nThe deposit includes: (i) raw paired measurements (173 points from 19 independent fed-batch runs), (ii) breakpoint stability summaries across cross-validation folds, (iii) tolerance sensitivity analyses supporting robust model selection, (iv) baseline linear model benchmarking, (v) complete cross-validated performance tables for all candidate models, (vi) residual/heteroscedasticity diagnostics, and (vii) an annotated R script to reproduce all tables and figures reported in the manuscript.\n\nAuthors: Ana G. Del Hierro; José Luis Checa-Barrera; Juan A. Moreno-Cid; Eoin Casey (corresponding).Affiliations: University College Dublin; BiOrbic (Research Ireland Centre for Bioeconomy); Bionet (Spain).",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTI4MS9aRU5PRE8uMTc1NDAzMTY8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkRlbCBIaWVycm8sIEFuYTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+QW5hPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkRlbCBIaWVycm88L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iIj4wMDAwLTAwMDItOTQ4Ny04MzM3PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uPlVuaXZlcnNpdHkgQ29sbGVnZSBEdWJsaW48L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkNoZWNhLUJhcnJlcmEsIEpvc8OpIEx1aXM8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkpvc8OpIEx1aXM8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+Q2hlY2EtQmFycmVyYTwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSIiPjAwMDktMDAwMS05NjY4LTMwMzE8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkNhc2V5LCBFb2luPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Fb2luPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkNhc2V5PC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+MDAwMC0wMDAyLTY0NzEtNzM1NjwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNW03cGpmNDciIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5Vbml2ZXJzaXR5IENvbGxlZ2UgRHVibGluPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+U3VwcG9ydGluZyBJbmZvcm1hdGlvbl9SZWFs4oCQVGltZSBCaW9tYXNzIEVzdGltYXRpb24gaW4gSGlnaOKAkERlbnNpdHkgWWVhc3QgRmVybWVudGF0aW9ucyBVc2luZyBTb2Z0IFNlbnNvciBNb2RlbGluZzwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5aZW5vZG88L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjY8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPlNvZnR3YXJlIGRvY3VtZW50YXRpb248L3Jlc291cmNlVHlwZT4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdD5iaW9tYXNzIGVzdGltYXRpb248L3N1YmplY3Q+CiAgICA8c3ViamVjdD5zb2Z0IHNlbnNvcjwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnllYXN0IGZlcm1lbnRhdGlvbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pm9wdGljYWwgZGVuc2l0eTwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnJlZ3Jlc3Npb24tbW9kZWxsaW5nPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IkRhdGFNYW5hZ2VyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkRlbCBIaWVycm8gQywgQW5hIEcuPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+QW5hIEcuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkRlbCBIaWVycm8gQzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSIiPjAwMDAtMDAwMi05NDg3LTgzMzc8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICA8L2NvbnRyaWJ1dG9ycz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iSXNzdWVkIj4yMDI2PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkFjY2VwdGVkIiBkYXRlSW5mb3JtYXRpb249IlN1cHBvcnRpbmcgSW5mb3JtYXRpb24gIj4yMDI2PC9kYXRlPgogIDwvZGF0ZXM+CiAgPGxhbmd1YWdlPmVuZzwvbGFuZ3VhZ2U+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9Im9haSI+b2FpOnplbm9kby5vcmc6MTc1NDAzMTY8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzVmVyc2lvbk9mIj4xMC41MjgxL3plbm9kby4xNzU0MDMxNTwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHNpemVzLz4KICA8Zm9ybWF0cy8+CiAgPHZlcnNpb24+VjE8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC9sZWdhbGNvZGUiIHJpZ2h0c0lkZW50aWZpZXI9ImNjLWJ5LTQuMCIgcmlnaHRzSWRlbnRpZmllclNjaGVtZT0ic3BkeCI+Q3JlYXRpdmUgQ29tbW9ucyBBdHRyaWJ1dGlvbiA0LjAgSW50ZXJuYXRpb25hbDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPlRoaXMgcmVjb3JkIGNvbnRhaW5zIHRoZSBzdXBwbGVtZW50YXJ5IG1hdGVyaWFscyBhbmQgcmVwcm9kdWNpYmxlIGFuYWx5c2lzIGFzc2V0cyBmb3IgdGhlIG1hbnVzY3JpcHQg4oCcUmVhbC10aW1lIGJpb21hc3MgZXN0aW1hdGlvbiBpbiBoaWdoLWRlbnNpdHkgeWVhc3QgZmVybWVudGF0aW9ucyB1c2luZyBzb2Z0LXNlbnNvciBtb2RlbGluZ+KAnS4KCldlIHByb3ZpZGUgcGFpcmVkIG9ubGluZeKAk29mZmxpbmUgYmlvbWFzcyBkYXRhc2V0cyBhbmQgdGhlIGZ1bGwgc3RhdGlzdGljYWwgd29ya2Zsb3cgdXNlZCB0byBkZXZlbG9wIGFuZCB2YWxpZGF0ZSByZWdyZXNzaW9uLWJhc2VkIHNvZnQgc2Vuc29ycyB0aGF0IHRyYW5zbGF0ZSBub25saW5lYXIgT0TigojigobigoAgKG9ubGluZSwgaW4gc2l0dSkgaW50byBjb252ZW50aW9uYWwgYmlvbWFzcyBpbmRpY2F0b3JzIChEQ1cgYW5kIE9E4oKG4oKA4oKAKSBmb3IgaGlnaC1kZW5zaXR5IGZlZC1iYXRjaCBmZXJtZW50YXRpb25zIG9mIHRocmVlIHllYXN0IHNwZWNpZXM6IFBpY2hpYSBwYXN0b3JpcywgwqBZYXJyb3dpYSBsaXBvbHl0aWNhIGFuZCBLbHV5dmVyb215Y2VzIG1hcnhpYW51cy7CoE1vZGVsIHBlcmZvcm1hbmNlIHdhcyBhc3Nlc3NlZCB1c2luZyBuZXN0ZWQgbGVhdmUtb25lLWJhdGNoLW91dCBjcm9zcy12YWxpZGF0aW9uIChMT0JPLUNWKSB0byBhdm9pZCBpbmZvcm1hdGlvbiBsZWFrYWdlIGFjcm9zcyBiYXRjaC1jb3JyZWxhdGVkIG9ic2VydmF0aW9ucywgYW5kIG1vZGVsIHNlbGVjdGlvbiBwcmlvcml0aXplZCBwYXJzaW1vbnkgdXNpbmcgYSBwcmFjdGljYWwgZXF1aXZhbGVuY2UgdG9sZXJhbmNlIGNvbnNpc3RlbnQgd2l0aCB0eXBpY2FsIG1lYXN1cmVtZW50IHVuY2VydGFpbnR5LgoKVGhlIGRlcG9zaXQgaW5jbHVkZXM6IChpKSByYXcgcGFpcmVkIG1lYXN1cmVtZW50cyAoMTczIHBvaW50cyBmcm9tIDE5IGluZGVwZW5kZW50IGZlZC1iYXRjaCBydW5zKSwgKGlpKSBicmVha3BvaW50IHN0YWJpbGl0eSBzdW1tYXJpZXMgYWNyb3NzIGNyb3NzLXZhbGlkYXRpb24gZm9sZHMsIChpaWkpIHRvbGVyYW5jZSBzZW5zaXRpdml0eSBhbmFseXNlcyBzdXBwb3J0aW5nIHJvYnVzdCBtb2RlbCBzZWxlY3Rpb24sIChpdikgYmFzZWxpbmUgbGluZWFyIG1vZGVsIGJlbmNobWFya2luZywgKHYpIGNvbXBsZXRlIGNyb3NzLXZhbGlkYXRlZCBwZXJmb3JtYW5jZSB0YWJsZXMgZm9yIGFsbCBjYW5kaWRhdGUgbW9kZWxzLCAodmkpIHJlc2lkdWFsL2hldGVyb3NjZWRhc3RpY2l0eSBkaWFnbm9zdGljcywgYW5kICh2aWkpIGFuIGFubm90YXRlZCBSIHNjcmlwdCB0byByZXByb2R1Y2UgYWxsIHRhYmxlcyBhbmQgZmlndXJlcyByZXBvcnRlZCBpbiB0aGUgbWFudXNjcmlwdC4KCkF1dGhvcnM6IEFuYSBHLiBEZWwgSGllcnJvOyBKb3PDqSBMdWlzIENoZWNhLUJhcnJlcmE7IEp1YW4gQS4gTW9yZW5vLUNpZDsgRW9pbiBDYXNleSAoY29ycmVzcG9uZGluZykuQWZmaWxpYXRpb25zOiBVbml2ZXJzaXR5IENvbGxlZ2UgRHVibGluOyBCaU9yYmljIChSZXNlYXJjaCBJcmVsYW5kIENlbnRyZSBmb3IgQmlvZWNvbm9teSk7IEJpb25ldCAoU3BhaW4pLjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+Cg==",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.17540316",
+    "contentUrl": null,
+    "metadataVersion": 3,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "api",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "viewsOverTime": [],
+    "downloadCount": 0,
+    "downloadsOverTime": [],
+    "referenceCount": 0,
+    "citationCount": 0,
+    "citationsOverTime": [],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 1,
+    "created": "2026-06-07T17:03:36.000Z",
+    "registered": "2026-06-07T17:03:36.000Z",
+    "published": "2026",
+    "updated": "2026-08-18T09:14:25.000Z"
+  }
+}

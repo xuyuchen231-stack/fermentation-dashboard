@@ -1,0 +1,33 @@
+﻿task,title,observations,traces,groups,unit,status,doi,persistence_mae,selected_baseline_mae,guarded_model_mae
+bach3_lactate,Bachleitner 图3 乳酸,14,2,1,g/L,仅因果基线评估,10.6084/m9.figshare.26181083.v1,0.940440999,,
+bach5b_lactate,Bachleitner 图5B 乳酸,49,7,1,g/L,仅因果基线评估,10.6084/m9.figshare.26181083.v1,0.1037787305714285,,
+bach5d_lactate,Bachleitner 图5D 乳酸,63,7,1,g/L,仅因果基线评估,10.6084/m9.figshare.26181083.v1,4.297265010612245,,
+bach6b_lactate,Bachleitner 图6B 乳酸,24,4,1,g/L,仅因果基线评估,10.6084/m9.figshare.26181083.v1,1.5146379058333332,,
+bach6d_lactate,Bachleitner 图6D 乳酸,15,3,1,g/L,仅因果基线评估,10.6084/m9.figshare.26181083.v1,0.3200976788888889,,
+bach6d_meoh,Bachleitner 图6D 甲醇,15,3,1,g/L,仅因果基线评估,10.6084/m9.figshare.26181083.v1,7.24976232611111,,
+bach6f_lactate,Bachleitner 图6F 乳酸,15,3,1,g/L,仅因果基线评估,10.6084/m9.figshare.26181083.v1,0.2567172833333334,,
+bach6f_meoh,Bachleitner 图6F 甲醇,15,3,1,g/L,仅因果基线评估,10.6084/m9.figshare.26181083.v1,11.135051772777778,,
+bach7a_lactate,Bachleitner 图7A 乳酸,16,2,1,g/L,仅因果基线评估,10.6084/m9.figshare.26181083.v1,2.5169199999999994,,
+berlin19528_fluo_gfp,TU Berlin GFP荧光,280,24,1,RFU,仅因果基线评估,10.14279/depositonce-19528,45955.14384920635,,
+berlin24508_acetate,TU Berlin F10/F11 乙酸,37,2,1,source sheet scale,仅因果基线评估,10.14279/depositonce-24508,0.2654473684210526,,
+berlin24508_fab_extracellular,TU Berlin F10/F11 胞外Fab,4,1,1,source sheet scale,仅因果基线评估,10.14279/depositonce-24508,0.0543,,
+berlin24508_fab_total,TU Berlin F10/F11 Fab总量,4,1,1,source sheet scale,仅因果基线评估,10.14279/depositonce-24508,0.0786698511422321,,
+berlin24508_protein,TU Berlin F10/F11 总蛋白,37,2,1,source sheet scale,仅因果基线评估,10.14279/depositonce-24508,0.4892085263157894,,
+berlin24508_substrate,TU Berlin F10/F11 底物,37,2,1,source sheet scale,仅因果基线评估,10.14279/depositonce-24508,5.026052631578947,,
+berlin24508_viscosity,TU Berlin F10/F11 黏度,1,1,1,source sheet scale,常数记录，仅作描述,10.14279/depositonce-24508,,,
+sev2b_itaconate_mass,Severinsen 图2B 衣康酸质量,28,4,1,g,仅因果基线评估,10.6084/m9.figshare.25913494.v1,0.24875,,
+sev2b_viable_od,Severinsen 图2B 活细胞校正OD600,28,4,1,viability-adjusted OD600,仅因果基线评估,10.6084/m9.figshare.25913494.v1,4.414513,,
+uab1104_3hp,UAB1104 3-HP,48,6,3,g/L,分组留出评估,10.34810/data1104,2.7390316750648176,0.2804345088934414,0.2804345088934414
+uab1104_glycerol,UAB1104 甘油,48,6,3,g/L,分组留出评估,10.34810/data1104,0.0,0.0,0.0
+uab1118_activity_calb,UAB1118 CalB酶活性,12,2,1,AU/mL,仅因果基线评估,10.34810/data1118,1.0875362622953444,,
+uab1118_activity_growth_series,UAB1118 生长速率系列酶活性,48,8,1,AU/mL,仅因果基线评估,10.34810/data1118,54.15304590625,,
+uab1118_activity_prorol,UAB1118 proROL酶活性,12,2,1,AU/mL,仅因果基线评估,10.34810/data1118,1.9905790375,,
+uab1118_arabitol,UAB1118 阿拉伯糖醇,72,12,12,g/L,分组留出评估,10.34810/data1118,0.3534224738958333,0.1991030973097387,0.1991030973097387
+uab1118_glucose,UAB1118 葡萄糖,72,12,12,g/L,分组留出评估,10.34810/data1118,0.1668521712431125,0.1668521712431125,0.1668521712431125
+uab1118_succinate,UAB1118 琥珀酸,72,12,12,g/L,常数记录，仅作描述,10.34810/data1118,0.0,0.0,0.0
+uab1807_3hp,UAB1807 3-HP,34,6,3,g/L,分组留出评估,10.34810/data1807,3.560518333333333,0.7419561178974703,0.7419561178974703
+uab2286_acetate,UAB2286 乙酸,52,5,5,g/L,分组留出评估,10.34810/data2286,0.6715015281501342,0.7082672919542312,0.7082672919542312
+uab2286_glucose,UAB2286 葡萄糖,71,5,5,g/L,分组留出评估,10.34810/data2286,4.29854820896634,3.181144321211568,3.392583237253417
+uab2286_protein,UAB2286 蛋白浓度,20,3,3,mg/mL,分组留出评估,10.34810/data2286,2.537804676388889,3.995658133418944,3.995658133418944
+uab2286_vol_activity,UAB2286 体积酶活性,33,5,5,AU/L,分组留出评估,10.34810/data2286,11195.760625379478,6313.013062026649,8648.076341302176
+yu_s5_od,Yu 补充图S5 OD600,50,10,1,OD600,仅因果基线评估,10.1038/s41467-025-65793-x,1.1036666666666668,,

@@ -1,0 +1,754 @@
+{
+  "doi": "10.1002/btpr.2665",
+  "api_url": "https://api.crossref.org/works/10.1002%2Fbtpr.2665",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          17
+        ]
+      ],
+      "date-time": "2026-08-17T14:32:03Z",
+      "timestamp": 1786977123253,
+      "version": "build-2736575974"
+    },
+    "reference-count": 64,
+    "publisher": "Wiley",
+    "issue": "6",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              8,
+              6
+            ]
+          ],
+          "date-time": "2018-08-06T00:00:00Z",
+          "timestamp": 1533513600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100005876",
+        "name": "Biotieteiden ja Ympäristön Tutkimuksen Toimikunta",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "1292253 H2020"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "1292253 H2020"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100005876",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100010665",
+        "name": "H2020 Marie Skłodowska-Curie Actions",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100010665",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "aiche.onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Biotechnology Progress"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          11
+        ]
+      ]
+    },
+    "abstract": "<jats:p>\n                    The application of Raman spectroscopy as a monitoring technique for bioprocesses is severely limited by a large background signal originating from fluorescing compounds in the culture media. Here, we compare time‐gated Raman (TG‐Raman)‐, continuous wave NIR‐process Raman (NIR‐Raman), and continuous wave micro‐Raman (micro‐Raman) approaches in combination with surface enhanced Raman spectroscopy (SERS) for their potential to overcome this limit. For that purpose, we monitored metabolite concentrations of\n                    <jats:italic>Escherichia coli</jats:italic>\n                    bioreactor cultivations in cell‐free supernatant samples. We investigated concentration transients of glucose, acetate, AMP, and cAMP at alternating substrate availability, from deficiency to excess. Raman and SERS signals were compared to off‐line metabolite analysis of carbohydrates, carboxylic acids, and nucleotides. Results demonstrate that SERS, in almost all cases, led to a higher number of identifiable signals and better resolved spectra. Spectra derived from the TG‐Raman were comparable to those of micro‐Raman resulting in well‐discernable Raman peaks, which allowed for the identification of a higher number of compounds. In contrast, NIR‐Raman provided a superior performance for the quantitative evaluation of analytes, both with and without SERS nanoparticles when using multivariate data analysis. © 2018 American Institute of Chemical Engineers\n                    <jats:italic>Biotechnol. Prog</jats:italic>\n                    ., 34:1533–1542, 2018\n                  </jats:p>",
+    "DOI": "10.1002/btpr.2665",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2018,
+          6,
+          8
+        ]
+      ],
+      "date-time": "2018-06-08T04:40:54Z",
+      "timestamp": 1528432854000
+    },
+    "page": "1533-1542",
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 12,
+    "title": [
+      "Comparison of time‐gated surface‐enhanced raman spectroscopy (TG‐SERS) and classical SERS based monitoring of\n                    <i>Escherichia coli</i>\n                    cultivation samples"
+    ],
+    "prefix": "10.1002",
+    "volume": "34",
+    "author": [
+      {
+        "given": "Martin",
+        "family": "Kögler",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering, Department of Biotechnology Technische Universität Berlin, Ackerstr. 76 ACK24 Berlin, D‐13355 Germany"
+          },
+          {
+            "name": "Drug Research Program, Faculty of Pharmacy, Division of Pharmaceutical Biosciences University of Helsinki Helsinki Finland, 00014"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrea",
+        "family": "Paul",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bundesanstalt für Materialforschung und ‐prüfung (BAM), Richard‐Willstätter‐Straße 11 Berlin, D‐12489 Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emmanuel",
+        "family": "Anane",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering, Department of Biotechnology Technische Universität Berlin, Ackerstr. 76 ACK24 Berlin, D‐13355 Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mario",
+        "family": "Birkholz",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "IHP, Im Technologiepark 25 Frankfurt Oder, 15236 Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alex",
+        "family": "Bunker",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Drug Research Program, Faculty of Pharmacy, Division of Pharmaceutical Biosciences University of Helsinki Helsinki Finland, 00014"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tapani",
+        "family": "Viitala",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Drug Research Program, Faculty of Pharmacy, Division of Pharmaceutical Biosciences University of Helsinki Helsinki Finland, 00014"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Maiwald",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bundesanstalt für Materialforschung und ‐prüfung (BAM), Richard‐Willstätter‐Straße 11 Berlin, D‐12489 Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefan",
+        "family": "Junne",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering, Department of Biotechnology Technische Universität Berlin, Ackerstr. 76 ACK24 Berlin, D‐13355 Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1214-9713",
+        "authenticated-orcid": false,
+        "given": "Peter",
+        "family": "Neubauer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chair of Bioprocess Engineering, Department of Biotechnology Technische Universität Berlin, Ackerstr. 76 ACK24 Berlin, D‐13355 Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          6
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_7_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/btpr.2604"
+      },
+      {
+        "key": "e_1_2_7_3_1",
+        "volume-title": "Modern Raman Sectroscopy ‐ A Practical Approach",
+        "author": "Smith E",
+        "year": "2005"
+      },
+      {
+        "key": "e_1_2_7_4_1",
+        "first-page": "1",
+        "article-title": "Spectroscopic sensors for in‐line bioprocess monitoring in research and pharmaceutical industrial application",
+        "author": "Classen J",
+        "year": "2016",
+        "journal-title": "Anal Bioanal Chem."
+      },
+      {
+        "key": "e_1_2_7_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.vibspec.2003.12.015"
+      },
+      {
+        "key": "e_1_2_7_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/btpr.2430"
+      },
+      {
+        "key": "e_1_2_7_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00216-015-9156-6"
+      },
+      {
+        "key": "e_1_2_7_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nprot.2016.036"
+      },
+      {
+        "key": "e_1_2_7_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/cphc.200390004"
+      },
+      {
+        "key": "e_1_2_7_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/05704928.2014.999936"
+      },
+      {
+        "key": "e_1_2_7_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1155/2012/808079"
+      },
+      {
+        "key": "e_1_2_7_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00340-012-5160-0"
+      },
+      {
+        "key": "e_1_2_7_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1021/ac9026737"
+      },
+      {
+        "key": "e_1_2_7_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.89189"
+      },
+      {
+        "key": "e_1_2_7_15_1",
+        "first-page": "659",
+        "article-title": "Coherent Anti‐Stokes Raman scattering microscopy: a biological review",
+        "volume": "69",
+        "author": "Rodriguez LG",
+        "year": "2006",
+        "journal-title": "J Int Soc Anal Cytol."
+      },
+      {
+        "key": "e_1_2_7_16_1",
+        "first-page": "1",
+        "article-title": "Rejection of fluorescence background in resonance and spontaneous Raman microspectroscopy",
+        "volume": "51",
+        "author": "Smith ZJ",
+        "year": "2011",
+        "journal-title": "J Vis Exp."
+      },
+      {
+        "key": "e_1_2_7_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.78.1667"
+      },
+      {
+        "key": "e_1_2_7_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0301-0104(99)00165-2"
+      },
+      {
+        "key": "e_1_2_7_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/9781119325161"
+      },
+      {
+        "key": "e_1_2_7_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1039/C7CS00207F"
+      },
+      {
+        "key": "e_1_2_7_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.snb.2016.02.079"
+      },
+      {
+        "key": "e_1_2_7_22_1",
+        "first-page": "1542",
+        "article-title": "Article A Reproducible surface‐enhanced raman spectroscopy approach. Online SERS measurements in a segmented microfluidic system",
+        "volume": "79",
+        "author": "Strehle KR",
+        "year": "2007",
+        "journal-title": "Microscopy."
+      },
+      {
+        "key": "e_1_2_7_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1366/11-06365"
+      },
+      {
+        "key": "e_1_2_7_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1364/OE.21.031632"
+      },
+      {
+        "key": "e_1_2_7_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1039/C6RA08313G"
+      },
+      {
+        "key": "e_1_2_7_26_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1117/1.OE.56.3.037102"
+      },
+      {
+        "key": "e_1_2_7_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1021/ac400245j"
+      },
+      {
+        "key": "e_1_2_7_28_1",
+        "unstructured": "RenishawP.Brochure: inVia confocal Raman microscope.2017:1.http://www.renishaw.com/en/invia-confocal-raman-microscope–6260."
+      },
+      {
+        "key": "e_1_2_7_29_1",
+        "unstructured": "Kaiser Optical Systems I. RXN1 instrument specifications.http://www.kosi.com/na_en/products/raman-spectroscopy/raman-analyzers/raman-rxn1-analyzer.php. Published 2015. Accessed August 10 2017."
+      },
+      {
+        "key": "e_1_2_7_30_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.snb.2016.10.021"
+      },
+      {
+        "key": "e_1_2_7_31_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.201100293"
+      },
+      {
+        "key": "e_1_2_7_32_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0378-4347(91)80202-N"
+      },
+      {
+        "key": "e_1_2_7_33_1",
+        "unstructured": "Timegate Instruments Oy F. Timegate Instruments Oy products.http://www.timegate.fi/products/. Published2017. Accessed July 10 2017."
+      },
+      {
+        "key": "e_1_2_7_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.watres.2007.12.013"
+      },
+      {
+        "key": "e_1_2_7_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1366/0003702963905592"
+      },
+      {
+        "key": "e_1_2_7_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.4319/lo.1989.34.8.1389"
+      },
+      {
+        "key": "e_1_2_7_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.2752498"
+      },
+      {
+        "key": "e_1_2_7_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/jrs.2586"
+      },
+      {
+        "key": "e_1_2_7_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1039/C5AY02638E"
+      },
+      {
+        "key": "e_1_2_7_40_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1021/nn405495q"
+      },
+      {
+        "key": "e_1_2_7_41_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1074/jbc.M209026200"
+      },
+      {
+        "key": "e_1_2_7_42_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.watres.2015.09.037"
+      },
+      {
+        "key": "e_1_2_7_43_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1039/B506636K"
+      },
+      {
+        "key": "e_1_2_7_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1039/C6AN00306K"
+      },
+      {
+        "key": "e_1_2_7_45_1",
+        "first-page": "1",
+        "article-title": "The biochemical origins of the surface‐enhanced Raman spectra of bacteria: a metabolomics profiling by SERS",
+        "author": "Premasiri WR",
+        "year": "2016",
+        "journal-title": "Anal Bioanal Chem."
+      },
+      {
+        "key": "e_1_2_7_46_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.vibspec.2005.02.019"
+      },
+      {
+        "key": "e_1_2_7_47_1",
+        "first-page": "1",
+        "article-title": "Surface‐enhanced Raman spectroscopy for identification and discrimination of beverage spoilage yeasts using patterned substrates and gold nanoparticles",
+        "volume": "2017",
+        "author": "Uusitalo S",
+        "journal-title": "J Food Eng"
+      },
+      {
+        "key": "e_1_2_7_48_1",
+        "first-page": "36",
+        "article-title": "Surface‐enhanced Raman scattering for biofilm characterization",
+        "volume": "28",
+        "author": "Efeoglu E",
+        "year": "2013",
+        "journal-title": "Spectroscopy."
+      },
+      {
+        "key": "e_1_2_7_49_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00216-016-0090-z"
+      },
+      {
+        "key": "e_1_2_7_50_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1021/acs.analchem.6b04913"
+      },
+      {
+        "key": "e_1_2_7_51_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF03039052"
+      },
+      {
+        "key": "e_1_2_7_52_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00253-011-3634-3"
+      },
+      {
+        "key": "e_1_2_7_53_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1021/acs.analchem.7b00985"
+      },
+      {
+        "key": "e_1_2_7_54_1",
+        "unstructured": "HamptonC DemoinD.Vibrational Spectroscopy Tutorial: Sulfur and phosphorus.https://faculty.missouri.edu/~glaserr/8160f10/A03_Silver.pdf. Published 2010. Accessed July 12 2017."
+      },
+      {
+        "key": "e_1_2_7_55_1",
+        "unstructured": "DavidC.Raman Spectroscopy for proteins. Raman Spectroscopy.http://www.horiba.com/fileadmin/uploads/Scientific/Documents/Raman/HORIBA_webinar_proteins.pdf. Published 2012. Accessed July 13 2017."
+      },
+      {
+        "key": "e_1_2_7_56_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00216-011-4819-4"
+      },
+      {
+        "key": "e_1_2_7_57_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1366/12-06896"
+      },
+      {
+        "key": "e_1_2_7_58_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1366/0003702963904908"
+      },
+      {
+        "key": "e_1_2_7_59_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/btpr.2459"
+      },
+      {
+        "key": "e_1_2_7_60_1",
+        "first-page": "1",
+        "article-title": "Monitoring mAb Cultivations with In‐Situ Raman Spectroscopy: The influence of spectral selectivity on calibration models and industrial use as reliable PAT Tool",
+        "author": "Santos RM",
+        "year": "2018",
+        "journal-title": "Biotechnol Prog."
+      },
+      {
+        "key": "e_1_2_7_61_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/btpr.2633"
+      },
+      {
+        "key": "e_1_2_7_62_1",
+        "first-page": "1909",
+        "article-title": "The relationship between external glucose concentration and cAMP levels inside",
+        "volume": "143",
+        "author": "Notley‐McRobb L",
+        "year": "1997",
+        "journal-title": "Biochem J."
+      },
+      {
+        "key": "e_1_2_7_63_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.20152"
+      },
+      {
+        "key": "e_1_2_7_64_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00216-015-9045-z"
+      },
+      {
+        "key": "e_1_2_7_65_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/jbio.201700225"
+      }
+    ],
+    "container-title": [
+      "Biotechnology Progress"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fbtpr.2665",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/btpr.2665",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/btpr.2665",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://aiche.onlinelibrary.wiley.com/doi/pdf/10.1002/btpr.2665",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          27
+        ]
+      ],
+      "date-time": "2025-10-27T11:21:12Z",
+      "timestamp": 1761564072000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://aiche.onlinelibrary.wiley.com/doi/10.1002/btpr.2665"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          6
+        ]
+      ]
+    },
+    "references-count": 64,
+    "journal-issue": {
+      "issue": "6",
+      "published-print": {
+        "date-parts": [
+          [
+            2018,
+            11
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/btpr.2665"
+    ],
+    "URL": "https://doi.org/10.1002/btpr.2665",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "8756-7938",
+      "1520-6033"
+    ],
+    "issn-type": [
+      {
+        "value": "8756-7938",
+        "type": "print"
+      },
+      {
+        "value": "1520-6033",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          6
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2017-12-08",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2018-08-06",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  }
+}

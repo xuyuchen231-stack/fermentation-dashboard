@@ -1,0 +1,440 @@
+{
+  "doi": "10.34810/data1807",
+  "api_url": "https://api.datacite.org/dois/10.34810%2Fdata1807",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.34810/data1807",
+    "prefix": "10.34810",
+    "suffix": "data1807",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "Àvila-Cabré, Sílvia",
+        "nameType": "Personal",
+        "givenName": "Sílvia",
+        "familyName": "Àvila-Cabré",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-6179-4877",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Albiol, Joan",
+        "nameType": "Personal",
+        "givenName": "Joan",
+        "familyName": "Albiol",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-5626-429X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Ferrer, Pau",
+        "nameType": "Personal",
+        "givenName": "Pau",
+        "familyName": "Ferrer",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-5287-4127",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "titles": [
+      {
+        "title": "Replication data for \"'Metabolic engineering of Komagataella phaffii for enhanced 3-hydroxypropionic acid production from methanol\""
+      },
+      {
+        "title": "Replication data for \"Leveraging lactate transporters for superior 3-hydroxypropionic (3-HP) acid production from methanol in Komagataella phaffii\"",
+        "titleType": "AlternativeTitle"
+      }
+    ],
+    "publisher": "CORA.Repositori de Dades de Recerca",
+    "container": {},
+    "publicationYear": 2025,
+    "subjects": [
+      {
+        "subject": "Engineering"
+      },
+      {
+        "subject": "Other"
+      },
+      {
+        "subject": "3-hydroxypropionic acid"
+      },
+      {
+        "subject": "Pichia pastoris"
+      },
+      {
+        "subject": "Methanol"
+      },
+      {
+        "subject": "Metabolic engineering"
+      },
+      {
+        "subject": "Lactate transporters"
+      },
+      {
+        "subject": "β-alanine pathway"
+      },
+      {
+        "subject": "Komagataella phaffii"
+      },
+      {
+        "subject": "Hydracrylic acid",
+        "schemeUri": "https://www.ncbi.nlm.nih.gov/mesh/C031601",
+        "subjectScheme": "MESH"
+      },
+      {
+        "subject": "Pichia pastoris",
+        "schemeUri": "http://id.loc.gov/authorities/subjects/sh98001690",
+        "subjectScheme": "LCSH"
+      },
+      {
+        "subject": "Methanol",
+        "schemeUri": "https://www.ncbi.nlm.nih.gov/mesh/68000432",
+        "subjectScheme": "MESH"
+      },
+      {
+        "subject": "Metabolic engineering",
+        "schemeUri": "https://www.ncbi.nlm.nih.gov/mesh/68060847",
+        "subjectScheme": "MESH"
+      },
+      {
+        "subject": "Komagataella phaffii",
+        "schemeUri": "https://www.ncbi.nlm.nih.gov/mesh/C000694571",
+        "subjectScheme": "MESH"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Universitat Autònoma Barcelona",
+        "nameType": "Personal",
+        "affiliation": [],
+        "contributorType": "Producer",
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Universitat Autònoma Barcelona",
+        "nameType": "Personal",
+        "affiliation": [],
+        "contributorType": "Distributor",
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Ferrer, Pau",
+        "nameType": "Personal",
+        "givenName": "Pau",
+        "familyName": "Ferrer",
+        "affiliation": [
+          "Universitat Autònoma de Barcelona"
+        ],
+        "contributorType": "ContactPerson",
+        "nameIdentifiers": []
+      }
+    ],
+    "dates": [
+      {
+        "date": "2024-10-28",
+        "dateType": "Submitted"
+      },
+      {
+        "date": "2025-01-08",
+        "dateType": "Available"
+      },
+      {
+        "date": "2025-07-11",
+        "dateType": "Updated"
+      },
+      {
+        "date": "2023-01-11/2024-09-09",
+        "dateType": "Collected"
+      },
+      {
+        "date": "2025",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Experimental data;Other",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "10.1186/s13036-025-00488-x",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [
+      "55996",
+      "2554268",
+      "99494",
+      "210743",
+      "13894",
+      "57139",
+      "210743",
+      "96948",
+      "8466431",
+      "13861"
+    ],
+    "formats": [
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "text/tab-separated-values",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "text/tab-separated-values",
+      "text/plain",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "text/tab-separated-values",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "text/plain"
+    ],
+    "version": "2.1",
+    "rightsList": [
+      {
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      },
+      {
+        "rights": "Creative Commons Zero v1.0 Universal",
+        "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc0-1.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Supplementary files of research article \"Metabolic engineering of Komagataella phaffii for enhanced 3-hydroxypropionic acid production from methanol\". This research paper describes a combinatorial metabolic engineering strategy aiming at increasing metabolic precursors supply and 3-HP export, applied to the original 3-HP producing K. phaffii strain harboring the synthetic β-alanine pathway and a heterologous NADP-dependent formate dehydrogenase. \n\nSeveral strains overexpressing the genes encoding for enzymes catalyzing reactions immediately upstream of the β-alanine pathway were constructed. To further channel flux through the heterologous NADP-dependent formate dehydrogenase, we performed the deletion of the endogenous NAD-dependent analogous enzyme. Finally, we sought to promote 3-HP export by overexpressing two monocarboxylate permeases. The constructed strains were tested on 24 deep-well plate cultivations containing buffered minimal medium (BMM) with methanol.Three independent transformants from each strain were tested. Final biomass concentration as well as methanol and 3-HP quantification were determined at the end of the cultures.\n\nThe best performing strains were further characterized in aerobic fed-batch reactors following a pre-programmed exponential feeding strategy for controlled growth rate at pH values 5 and 3.5. Offline and online state variables during the fed-batch phase of the bioreactor-scale experiments were monitored and recorded. Experiments at pH 5 were carried in duplicates, while a single cultivation replicate for each strain was performed at pH 3.5.\n\nThe files attached herein contain: the description of the molecular cloning materials and methods, the raw and processed data obtained from the bioreactor-scale experiments, the raw data of the online monitored standard process parameters, and the raw data obtained from the 24 deep-well plate cultivations.",
+        "descriptionType": "Abstract"
+      },
+      {
+        "description": "Additional files of research article \"Metabolic engineering of Komagataella phaffii for enhanced 3-hydroxypropionic acid (3-HP) production from methanol\". This research paper describes a combinatorial metabolic engineering strategy aiming at increasing the supply of metabolic precursors and 3-HP export, applied to the original 3-HP producing K. phaffii strain harboring the synthetic β-alanine pathway and a heterologous NADP-dependent formate dehydrogenase. \n\nSeveral strains overexpressing the genes encoding enzymes catalyzing reactions immediately upstream of the β-alanine pathway were constructed. To further channel flux through the heterologous NADP-dependent formate dehydrogenase, we deleted the endogenous NAD-dependent analogous enzyme. Finally, we sought to promote 3-HP export by overexpressing two monocarboxylate permeases. The constructed strains were tested on 24 deep-well plate cultivations containing buffered minimal medium (BMM) with methanol. Three independent transformants from each strain were tested. Final biomass concentration as well as methanol and 3-HP quantification were determined at the end of the cultures.\n\nThe best-performing strains were further characterized in aerobic fed-batch reactors following a pre-programmed exponential feeding strategy for controlled growth rate at pH 5 and 3.5. Offline and online state variables during the fed-batch phase of the bioreactor-scale experiments were monitored and recorded. Experiments at pH 5 were conducted in duplicate, while a single cultivation replicate for each strain was performed at pH 3.5.\n\nThe files attached herein contain: a description of the molecular cloning materials and methods, raw data obtained from the 24 deep-well plate cultivations, raw data of the online monitored standard process parameters, and raw and processed data obtained from the bioreactor-scale experiments.",
+        "descriptionType": "Abstract"
+      },
+      {
+        "description": "1. Description of methods used for collection-generation of data - For the small-scale screenings, three independent transformants from each strain were grown in 24-deep well plates containing BMM with methanol at a starting OD600 of 0.1. Cultures were grown for 48 h at 25 ºC, and a relative humidity (rh) in the incubation chamber of 80 %. After 24 h, 1 % v/v pure methanol pulse was added to the cultures. All clones were inoculated in triplicate. At the end of the culture, the final biomass concentration of each deep-well was determined in duplicate with a 96-well microtiter plate using a Multiskan FC Microplate Photometer (Thermo Fisher Scientific, Waltham, MA, USA) to ensure all the cultures were grown up to a similar endpoint OD600. 3-HP and methanol were quantified using an HPLC Dionex Ultimate 3000 (Dionex Thermo Fischer Scientific) equipped with an ionic exchange column ICSep ICE-COREGEL 87H3 (Transgenomic, Omaha, NE, USA) using 6 mM sulphuric acid as mobile phase at a flow rate of 0.6 ml/min. 3-HP and methanol were quantified from the RI spectrum. - For the bioreactor cultivations, samples were taken during the 39-h fed-batch phase to measure OD600, biomass dry cell weight and supernatant metabolites. The OD600 measurements were performed in triplicate using a Lange DR 3900 spectrophotometer (Hach, Loveland, CO, USA). For the biomass DCW determination, 10 ml of distilled water with 9 g/l NaCl were used to wet the pre-weighted glass microfiber filters (APFF04700, Merck Millipore) before filtering 2 ml of culture for each triplicate. After that, the filters were washed using the same volume of the NaCl solution and dried for 24 h at 105 °C. Filters containing the dry biomass were weighted to calculate the DCW. Biomass DCW was determined in three samples throughout the fed-batch cultivations at pH 5. For the rest of the samples, the biomass DCW values were calculated from the measured OD600 values, based on the calibration curve made for the given strain. In fed-batch cultivations at pH 3.5, a single DCW biomass determination was performed at the end of the cultures. To quantify the metabolites, 1 ml was taken from samples collected throughout the fed-batch cultivations at pH 5 and centrifuged 5 min at 13,400 rpm using a MiniSpin (Eppendorf, Germany) in duplicate. The supernatant was then filtered with a 0.2 μm pore size single-use syringe filter (SLLGX13NK, Merck Millipore, CA, USA). The filtered supernatant was stored at − 20 °C until HPLC analysis for 3-HP and residual methanol quantification from the RI spectrum. For cultivations at pH 3.5, samples for metabolites quantification were prepared in triplicate.",
+        "descriptionType": "Other"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [
+      {
+        "funderName": "https://ror.org/00k4n6c32",
+        "awardNumber": "101000441"
+      },
+      {
+        "schemeUri": "https://ror.org",
+        "funderName": "Government of Catalonia",
+        "awardNumber": "2022/FI_B1_00173",
+        "funderIdentifier": "https://ror.org/01bg62x04",
+        "funderIdentifierType": "ROR"
+      }
+    ],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4zNDgxMC9EQVRBMTgwNzwvaWRlbnRpZmllcj4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+w4B2aWxhLUNhYnLDqSwgU8OtbHZpYTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+U8OtbHZpYTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT7DgHZpbGEtQ2FicsOpPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDEtNjE3OS00ODc3PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA1Mmc4anE5NCIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgZGUgQmFyY2Vsb25hPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5BbGJpb2wsIEpvYW48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkpvYW48L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+QWxiaW9sPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDEtNTYyNi00MjlYPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA1Mmc4anE5NCIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgZGUgQmFyY2Vsb25hPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5GZXJyZXIsIFBhdTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+UGF1PC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkZlcnJlcjwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAyLTUyODctNDEyNzwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNTJnOGpxOTQiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiI+VW5pdmVyc2l0YXQgQXV0w7Jub21hIGRlIEJhcmNlbG9uYTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPlJlcGxpY2F0aW9uIGRhdGEgZm9yICInTWV0YWJvbGljIGVuZ2luZWVyaW5nIG9mIEtvbWFnYXRhZWxsYSBwaGFmZmlpIGZvciBlbmhhbmNlZCAzLWh5ZHJveHlwcm9waW9uaWMgYWNpZCBwcm9kdWN0aW9uIGZyb20gbWV0aGFub2wiPC90aXRsZT4KICAgIDx0aXRsZSB0aXRsZVR5cGU9IkFsdGVybmF0aXZlVGl0bGUiPlJlcGxpY2F0aW9uIGRhdGEgZm9yICJMZXZlcmFnaW5nIGxhY3RhdGUgdHJhbnNwb3J0ZXJzIGZvciBzdXBlcmlvciAzLWh5ZHJveHlwcm9waW9uaWMgKDMtSFApIGFjaWQgcHJvZHVjdGlvbiBmcm9tIG1ldGhhbm9sIGluIEtvbWFnYXRhZWxsYSBwaGFmZmlpIjwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5DT1JBLlJlcG9zaXRvcmkgZGUgRGFkZXMgZGUgUmVjZXJjYTwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNTwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0PkVuZ2luZWVyaW5nPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+T3RoZXI8L3N1YmplY3Q+CiAgICA8c3ViamVjdD4zLWh5ZHJveHlwcm9waW9uaWMgYWNpZDwvc3ViamVjdD4KICAgIDxzdWJqZWN0PlBpY2hpYSBwYXN0b3Jpczwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pk1ldGhhbm9sPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+TWV0YWJvbGljIGVuZ2luZWVyaW5nPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+TGFjdGF0ZSB0cmFuc3BvcnRlcnM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD7Osi1hbGFuaW5lIHBhdGh3YXk8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5Lb21hZ2F0YWVsbGEgcGhhZmZpaTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHNjaGVtZVVSST0iaHR0cHM6Ly93d3cubmNiaS5ubG0ubmloLmdvdi9tZXNoL0MwMzE2MDEiIHN1YmplY3RTY2hlbWU9Ik1FU0giPkh5ZHJhY3J5bGljIGFjaWQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzY2hlbWVVUkk9Imh0dHA6Ly9pZC5sb2MuZ292L2F1dGhvcml0aWVzL3N1YmplY3RzL3NoOTgwMDE2OTAiIHN1YmplY3RTY2hlbWU9IkxDU0giPlBpY2hpYSBwYXN0b3Jpczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHNjaGVtZVVSST0iaHR0cHM6Ly93d3cubmNiaS5ubG0ubmloLmdvdi9tZXNoLzY4MDAwNDMyIiBzdWJqZWN0U2NoZW1lPSJNRVNIIj5NZXRoYW5vbDwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHNjaGVtZVVSST0iaHR0cHM6Ly93d3cubmNiaS5ubG0ubmloLmdvdi9tZXNoLzY4MDYwODQ3IiBzdWJqZWN0U2NoZW1lPSJNRVNIIj5NZXRhYm9saWMgZW5naW5lZXJpbmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzY2hlbWVVUkk9Imh0dHBzOi8vd3d3Lm5jYmkubmxtLm5paC5nb3YvbWVzaC9DMDAwNjk0NTcxIiBzdWJqZWN0U2NoZW1lPSJNRVNIIj5Lb21hZ2F0YWVsbGEgcGhhZmZpaTwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxjb250cmlidXRvcnM+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJQcm9kdWNlciI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5Vbml2ZXJzaXRhdCBBdXTDsm5vbWEgQmFyY2Vsb25hPC9jb250cmlidXRvck5hbWU+CiAgICA8L2NvbnRyaWJ1dG9yPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iRGlzdHJpYnV0b3IiPgogICAgICA8Y29udHJpYnV0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+VW5pdmVyc2l0YXQgQXV0w7Jub21hIEJhcmNlbG9uYTwvY29udHJpYnV0b3JOYW1lPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IkNvbnRhY3RQZXJzb24iPgogICAgICA8Y29udHJpYnV0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+RmVycmVyLCBQYXU8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5QYXU8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+RmVycmVyPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+VW5pdmVyc2l0YXQgQXV0w7Jub21hIGRlIEJhcmNlbG9uYTwvYWZmaWxpYXRpb24+CiAgICA8L2NvbnRyaWJ1dG9yPgogIDwvY29udHJpYnV0b3JzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiPjIwMjQtMTAtMjg8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIj4yMDI1LTAxLTA4PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiPjIwMjUtMDctMTE8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQ29sbGVjdGVkIj4yMDIzLTAxLTExLzIwMjQtMDktMDk8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkV4cGVyaW1lbnRhbCBkYXRhO090aGVyPC9yZXNvdXJjZVR5cGU+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGlvblR5cGU9IklzU3VwcGxlbWVudFRvIiByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMTE4Ni9zMTMwMzYtMDI1LTAwNDg4LXg8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxzaXplcz4KICAgIDxzaXplPjU1OTk2PC9zaXplPgogICAgPHNpemU+MjU1NDI2ODwvc2l6ZT4KICAgIDxzaXplPjk5NDk0PC9zaXplPgogICAgPHNpemU+MjEwNzQzPC9zaXplPgogICAgPHNpemU+MTM4OTQ8L3NpemU+CiAgICA8c2l6ZT41NzEzOTwvc2l6ZT4KICAgIDxzaXplPjIxMDc0Mzwvc2l6ZT4KICAgIDxzaXplPjk2OTQ4PC9zaXplPgogICAgPHNpemU+ODQ2NjQzMTwvc2l6ZT4KICAgIDxzaXplPjEzODYxPC9zaXplPgogIDwvc2l6ZXM+CiAgPGZvcm1hdHM+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL3ZuZC5vcGVueG1sZm9ybWF0cy1vZmZpY2Vkb2N1bWVudC53b3JkcHJvY2Vzc2luZ21sLmRvY3VtZW50PC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQvdGFiLXNlcGFyYXRlZC12YWx1ZXM8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vdm5kLm9wZW54bWxmb3JtYXRzLW9mZmljZWRvY3VtZW50LnNwcmVhZHNoZWV0bWwuc2hlZXQ8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+dGV4dC90YWItc2VwYXJhdGVkLXZhbHVlczwvZm9ybWF0PgogICAgPGZvcm1hdD50ZXh0L3BsYWluPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL3ZuZC5vcGVueG1sZm9ybWF0cy1vZmZpY2Vkb2N1bWVudC53b3JkcHJvY2Vzc2luZ21sLmRvY3VtZW50PC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQvdGFiLXNlcGFyYXRlZC12YWx1ZXM8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vdm5kLm9wZW54bWxmb3JtYXRzLW9mZmljZWRvY3VtZW50LnNwcmVhZHNoZWV0bWwuc2hlZXQ8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vdm5kLm9wZW54bWxmb3JtYXRzLW9mZmljZWRvY3VtZW50LnNwcmVhZHNoZWV0bWwuc2hlZXQ8L2Zvcm1hdD4KICAgIDxmb3JtYXQ+dGV4dC9wbGFpbjwvZm9ybWF0PgogIDwvZm9ybWF0cz4KICA8dmVyc2lvbj4yLjE8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaW5mbzpldS1yZXBvL3NlbWFudGljcy9vcGVuQWNjZXNzIi8+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cDovL2NyZWF0aXZlY29tbW9ucy5vcmcvcHVibGljZG9tYWluL3plcm8vMS4wIj5DQzAgMS4wPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+U3VwcGxlbWVudGFyeSBmaWxlcyBvZiByZXNlYXJjaCBhcnRpY2xlICZhbXA7cXVvdDtNZXRhYm9saWMgZW5naW5lZXJpbmcgb2YgS29tYWdhdGFlbGxhIHBoYWZmaWkgZm9yIGVuaGFuY2VkIDMtaHlkcm94eXByb3Bpb25pYyBhY2lkIHByb2R1Y3Rpb24gZnJvbSBtZXRoYW5vbCZhbXA7cXVvdDsuIFRoaXMgcmVzZWFyY2ggcGFwZXIgZGVzY3JpYmVzIGEgY29tYmluYXRvcmlhbCBtZXRhYm9saWMgZW5naW5lZXJpbmcgc3RyYXRlZ3kgYWltaW5nIGF0IGluY3JlYXNpbmcgbWV0YWJvbGljIHByZWN1cnNvcnMgc3VwcGx5IGFuZCAzLUhQIGV4cG9ydCwgYXBwbGllZCB0byB0aGUgb3JpZ2luYWwgMy1IUCBwcm9kdWNpbmcgSy4gcGhhZmZpaSBzdHJhaW4gaGFyYm9yaW5nIHRoZSBzeW50aGV0aWMgzrItYWxhbmluZSBwYXRod2F5IGFuZCBhIGhldGVyb2xvZ291cyBOQURQLWRlcGVuZGVudCBmb3JtYXRlIGRlaHlkcm9nZW5hc2UuIAoKU2V2ZXJhbCBzdHJhaW5zIG92ZXJleHByZXNzaW5nIHRoZSBnZW5lcyBlbmNvZGluZyBmb3IgZW56eW1lcyBjYXRhbHl6aW5nIHJlYWN0aW9ucyBpbW1lZGlhdGVseSB1cHN0cmVhbSBvZiB0aGUgzrItYWxhbmluZSBwYXRod2F5IHdlcmUgY29uc3RydWN0ZWQuIFRvIGZ1cnRoZXIgY2hhbm5lbCBmbHV4IHRocm91Z2ggdGhlIGhldGVyb2xvZ291cyBOQURQLWRlcGVuZGVudCBmb3JtYXRlIGRlaHlkcm9nZW5hc2UsIHdlIHBlcmZvcm1lZCB0aGUgZGVsZXRpb24gb2YgdGhlIGVuZG9nZW5vdXMgTkFELWRlcGVuZGVudCBhbmFsb2dvdXMgZW56eW1lLiBGaW5hbGx5LCB3ZSBzb3VnaHQgdG8gcHJvbW90ZSAzLUhQIGV4cG9ydCBieSBvdmVyZXhwcmVzc2luZyB0d28gbW9ub2NhcmJveHlsYXRlIHBlcm1lYXNlcy4gVGhlIGNvbnN0cnVjdGVkIHN0cmFpbnMgd2VyZSB0ZXN0ZWQgb24gMjQgZGVlcC13ZWxsIHBsYXRlIGN1bHRpdmF0aW9ucyBjb250YWluaW5nIGJ1ZmZlcmVkIG1pbmltYWwgbWVkaXVtIChCTU0pIHdpdGggbWV0aGFub2wuVGhyZWUgaW5kZXBlbmRlbnQgdHJhbnNmb3JtYW50cyBmcm9tIGVhY2ggc3RyYWluIHdlcmUgdGVzdGVkLiBGaW5hbCBiaW9tYXNzIGNvbmNlbnRyYXRpb24gYXMgd2VsbCBhcyBtZXRoYW5vbCBhbmQgMy1IUCBxdWFudGlmaWNhdGlvbiB3ZXJlIGRldGVybWluZWQgYXQgdGhlIGVuZCBvZiB0aGUgY3VsdHVyZXMuCgpUaGUgYmVzdCBwZXJmb3JtaW5nIHN0cmFpbnMgd2VyZSBmdXJ0aGVyIGNoYXJhY3Rlcml6ZWQgaW4gYWVyb2JpYyBmZWQtYmF0Y2ggcmVhY3RvcnMgZm9sbG93aW5nIGEgcHJlLXByb2dyYW1tZWQgZXhwb25lbnRpYWwgZmVlZGluZyBzdHJhdGVneSBmb3IgY29udHJvbGxlZCBncm93dGggcmF0ZSBhdCBwSCB2YWx1ZXMgNSBhbmQgMy41LiBPZmZsaW5lIGFuZCBvbmxpbmUgc3RhdGUgdmFyaWFibGVzIGR1cmluZyB0aGUgZmVkLWJhdGNoIHBoYXNlIG9mIHRoZSBiaW9yZWFjdG9yLXNjYWxlIGV4cGVyaW1lbnRzIHdlcmUgbW9uaXRvcmVkIGFuZCByZWNvcmRlZC4gRXhwZXJpbWVudHMgYXQgcEggNSB3ZXJlIGNhcnJpZWQgaW4gZHVwbGljYXRlcywgd2hpbGUgYSBzaW5nbGUgY3VsdGl2YXRpb24gcmVwbGljYXRlIGZvciBlYWNoIHN0cmFpbiB3YXMgcGVyZm9ybWVkIGF0IHBIIDMuNS4KClRoZSBmaWxlcyBhdHRhY2hlZCBoZXJlaW4gY29udGFpbjogdGhlIGRlc2NyaXB0aW9uIG9mIHRoZSBtb2xlY3VsYXIgY2xvbmluZyBtYXRlcmlhbHMgYW5kIG1ldGhvZHMsIHRoZSByYXcgYW5kIHByb2Nlc3NlZCBkYXRhIG9idGFpbmVkIGZyb20gdGhlIGJpb3JlYWN0b3Itc2NhbGUgZXhwZXJpbWVudHMsIHRoZSByYXcgZGF0YSBvZiB0aGUgb25saW5lIG1vbml0b3JlZCBzdGFuZGFyZCBwcm9jZXNzIHBhcmFtZXRlcnMsIGFuZCB0aGUgcmF3IGRhdGEgb2J0YWluZWQgZnJvbSB0aGUgMjQgZGVlcC13ZWxsIHBsYXRlIGN1bHRpdmF0aW9ucy48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPkFkZGl0aW9uYWwgZmlsZXMgb2YgcmVzZWFyY2ggYXJ0aWNsZSAmYW1wO3F1b3Q7TWV0YWJvbGljIGVuZ2luZWVyaW5nIG9mIEtvbWFnYXRhZWxsYSBwaGFmZmlpIGZvciBlbmhhbmNlZCAzLWh5ZHJveHlwcm9waW9uaWMgYWNpZCAoMy1IUCkgcHJvZHVjdGlvbiBmcm9tIG1ldGhhbm9sJmFtcDtxdW90Oy4gVGhpcyByZXNlYXJjaCBwYXBlciBkZXNjcmliZXMgYSBjb21iaW5hdG9yaWFsIG1ldGFib2xpYyBlbmdpbmVlcmluZyBzdHJhdGVneSBhaW1pbmcgYXQgaW5jcmVhc2luZyB0aGUgc3VwcGx5IG9mIG1ldGFib2xpYyBwcmVjdXJzb3JzIGFuZCAzLUhQIGV4cG9ydCwgYXBwbGllZCB0byB0aGUgb3JpZ2luYWwgMy1IUCBwcm9kdWNpbmcgSy4gcGhhZmZpaSBzdHJhaW4gaGFyYm9yaW5nIHRoZSBzeW50aGV0aWMgzrItYWxhbmluZSBwYXRod2F5IGFuZCBhIGhldGVyb2xvZ291cyBOQURQLWRlcGVuZGVudCBmb3JtYXRlIGRlaHlkcm9nZW5hc2UuIAoKU2V2ZXJhbCBzdHJhaW5zIG92ZXJleHByZXNzaW5nIHRoZSBnZW5lcyBlbmNvZGluZyBlbnp5bWVzIGNhdGFseXppbmcgcmVhY3Rpb25zIGltbWVkaWF0ZWx5IHVwc3RyZWFtIG9mIHRoZSDOsi1hbGFuaW5lIHBhdGh3YXkgd2VyZSBjb25zdHJ1Y3RlZC4gVG8gZnVydGhlciBjaGFubmVsIGZsdXggdGhyb3VnaCB0aGUgaGV0ZXJvbG9nb3VzIE5BRFAtZGVwZW5kZW50IGZvcm1hdGUgZGVoeWRyb2dlbmFzZSwgd2UgZGVsZXRlZCB0aGUgZW5kb2dlbm91cyBOQUQtZGVwZW5kZW50IGFuYWxvZ291cyBlbnp5bWUuIEZpbmFsbHksIHdlIHNvdWdodCB0byBwcm9tb3RlIDMtSFAgZXhwb3J0IGJ5IG92ZXJleHByZXNzaW5nIHR3byBtb25vY2FyYm94eWxhdGUgcGVybWVhc2VzLiBUaGUgY29uc3RydWN0ZWQgc3RyYWlucyB3ZXJlIHRlc3RlZCBvbiAyNCBkZWVwLXdlbGwgcGxhdGUgY3VsdGl2YXRpb25zIGNvbnRhaW5pbmcgYnVmZmVyZWQgbWluaW1hbCBtZWRpdW0gKEJNTSkgd2l0aCBtZXRoYW5vbC4gVGhyZWUgaW5kZXBlbmRlbnQgdHJhbnNmb3JtYW50cyBmcm9tIGVhY2ggc3RyYWluIHdlcmUgdGVzdGVkLiBGaW5hbCBiaW9tYXNzIGNvbmNlbnRyYXRpb24gYXMgd2VsbCBhcyBtZXRoYW5vbCBhbmQgMy1IUCBxdWFudGlmaWNhdGlvbiB3ZXJlIGRldGVybWluZWQgYXQgdGhlIGVuZCBvZiB0aGUgY3VsdHVyZXMuCgpUaGUgYmVzdC1wZXJmb3JtaW5nIHN0cmFpbnMgd2VyZSBmdXJ0aGVyIGNoYXJhY3Rlcml6ZWQgaW4gYWVyb2JpYyBmZWQtYmF0Y2ggcmVhY3RvcnMgZm9sbG93aW5nIGEgcHJlLXByb2dyYW1tZWQgZXhwb25lbnRpYWwgZmVlZGluZyBzdHJhdGVneSBmb3IgY29udHJvbGxlZCBncm93dGggcmF0ZSBhdCBwSCA1IGFuZCAzLjUuIE9mZmxpbmUgYW5kIG9ubGluZSBzdGF0ZSB2YXJpYWJsZXMgZHVyaW5nIHRoZSBmZWQtYmF0Y2ggcGhhc2Ugb2YgdGhlIGJpb3JlYWN0b3Itc2NhbGUgZXhwZXJpbWVudHMgd2VyZSBtb25pdG9yZWQgYW5kIHJlY29yZGVkLiBFeHBlcmltZW50cyBhdCBwSCA1IHdlcmUgY29uZHVjdGVkIGluIGR1cGxpY2F0ZSwgd2hpbGUgYSBzaW5nbGUgY3VsdGl2YXRpb24gcmVwbGljYXRlIGZvciBlYWNoIHN0cmFpbiB3YXMgcGVyZm9ybWVkIGF0IHBIIDMuNS4KClRoZSBmaWxlcyBhdHRhY2hlZCBoZXJlaW4gY29udGFpbjogYSBkZXNjcmlwdGlvbiBvZiB0aGUgbW9sZWN1bGFyIGNsb25pbmcgbWF0ZXJpYWxzIGFuZCBtZXRob2RzLCByYXcgZGF0YSBvYnRhaW5lZCBmcm9tIHRoZSAyNCBkZWVwLXdlbGwgcGxhdGUgY3VsdGl2YXRpb25zLCByYXcgZGF0YSBvZiB0aGUgb25saW5lIG1vbml0b3JlZCBzdGFuZGFyZCBwcm9jZXNzIHBhcmFtZXRlcnMsIGFuZCByYXcgYW5kIHByb2Nlc3NlZCBkYXRhIG9idGFpbmVkIGZyb20gdGhlIGJpb3JlYWN0b3Itc2NhbGUgZXhwZXJpbWVudHMuPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9Ik90aGVyIj4xLiBEZXNjcmlwdGlvbiBvZiBtZXRob2RzIHVzZWQgZm9yIGNvbGxlY3Rpb24tZ2VuZXJhdGlvbiBvZiBkYXRhIC0gRm9yIHRoZSBzbWFsbC1zY2FsZSBzY3JlZW5pbmdzLCB0aHJlZSBpbmRlcGVuZGVudCB0cmFuc2Zvcm1hbnRzIGZyb20gZWFjaCBzdHJhaW4gd2VyZSBncm93biBpbiAyNC1kZWVwIHdlbGwgcGxhdGVzIGNvbnRhaW5pbmcgQk1NIHdpdGggbWV0aGFub2wgYXQgYSBzdGFydGluZyBPRDYwMCBvZiAwLjEuIEN1bHR1cmVzIHdlcmUgZ3Jvd24gZm9yIDQ4IGggYXQgMjUgwrpDLCBhbmQgYSByZWxhdGl2ZSBodW1pZGl0eSAocmgpIGluIHRoZSBpbmN1YmF0aW9uIGNoYW1iZXIgb2YgODAgJS4gQWZ0ZXIgMjQgaCwgMSAlIHYvdiBwdXJlIG1ldGhhbm9sIHB1bHNlIHdhcyBhZGRlZCB0byB0aGUgY3VsdHVyZXMuIEFsbCBjbG9uZXMgd2VyZSBpbm9jdWxhdGVkIGluIHRyaXBsaWNhdGUuIEF0IHRoZSBlbmQgb2YgdGhlIGN1bHR1cmUsIHRoZSBmaW5hbCBiaW9tYXNzIGNvbmNlbnRyYXRpb24gb2YgZWFjaCBkZWVwLXdlbGwgd2FzIGRldGVybWluZWQgaW4gZHVwbGljYXRlIHdpdGggYSA5Ni13ZWxsIG1pY3JvdGl0ZXIgcGxhdGUgdXNpbmcgYSBNdWx0aXNrYW4gRkMgTWljcm9wbGF0ZSBQaG90b21ldGVyIChUaGVybW8gRmlzaGVyIFNjaWVudGlmaWMsIFdhbHRoYW0sIE1BLCBVU0EpIHRvIGVuc3VyZSBhbGwgdGhlIGN1bHR1cmVzIHdlcmUgZ3Jvd24gdXAgdG8gYSBzaW1pbGFyIGVuZHBvaW50IE9ENjAwLiAzLUhQIGFuZCBtZXRoYW5vbCB3ZXJlIHF1YW50aWZpZWQgdXNpbmcgYW4gSFBMQyBEaW9uZXggVWx0aW1hdGUgMzAwMCAoRGlvbmV4IFRoZXJtbyBGaXNjaGVyIFNjaWVudGlmaWMpIGVxdWlwcGVkIHdpdGggYW4gaW9uaWMgZXhjaGFuZ2UgY29sdW1uIElDU2VwIElDRS1DT1JFR0VMIDg3SDMgKFRyYW5zZ2Vub21pYywgT21haGEsIE5FLCBVU0EpIHVzaW5nIDYgbU0gc3VscGh1cmljIGFjaWQgYXMgbW9iaWxlIHBoYXNlIGF0IGEgZmxvdyByYXRlIG9mIDAuNiBtbC9taW4uIDMtSFAgYW5kIG1ldGhhbm9sIHdlcmUgcXVhbnRpZmllZCBmcm9tIHRoZSBSSSBzcGVjdHJ1bS4gLSBGb3IgdGhlIGJpb3JlYWN0b3IgY3VsdGl2YXRpb25zLCBzYW1wbGVzIHdlcmUgdGFrZW4gZHVyaW5nIHRoZSAzOS1oIGZlZC1iYXRjaCBwaGFzZSB0byBtZWFzdXJlIE9ENjAwLCBiaW9tYXNzIGRyeSBjZWxsIHdlaWdodCBhbmQgc3VwZXJuYXRhbnQgbWV0YWJvbGl0ZXMuIFRoZSBPRDYwMCBtZWFzdXJlbWVudHMgd2VyZSBwZXJmb3JtZWQgaW4gdHJpcGxpY2F0ZSB1c2luZyBhIExhbmdlIERSIDM5MDAgc3BlY3Ryb3Bob3RvbWV0ZXIgKEhhY2gsIExvdmVsYW5kLCBDTywgVVNBKS4gRm9yIHRoZSBiaW9tYXNzIERDVyBkZXRlcm1pbmF0aW9uLCAxMCBtbCBvZiBkaXN0aWxsZWQgd2F0ZXIgd2l0aCA5IGcvbCBOYUNsIHdlcmUgdXNlZCB0byB3ZXQgdGhlIHByZS13ZWlnaHRlZCBnbGFzcyBtaWNyb2ZpYmVyIGZpbHRlcnMgKEFQRkYwNDcwMCwgTWVyY2sgTWlsbGlwb3JlKSBiZWZvcmUgZmlsdGVyaW5nIDIgbWwgb2YgY3VsdHVyZSBmb3IgZWFjaCB0cmlwbGljYXRlLiBBZnRlciB0aGF0LCB0aGUgZmlsdGVycyB3ZXJlIHdhc2hlZCB1c2luZyB0aGUgc2FtZSB2b2x1bWUgb2YgdGhlIE5hQ2wgc29sdXRpb24gYW5kIGRyaWVkIGZvciAyNCBoIGF0IDEwNSDCsEMuIEZpbHRlcnMgY29udGFpbmluZyB0aGUgZHJ5IGJpb21hc3Mgd2VyZSB3ZWlnaHRlZCB0byBjYWxjdWxhdGUgdGhlIERDVy4gQmlvbWFzcyBEQ1cgd2FzIGRldGVybWluZWQgaW4gdGhyZWUgc2FtcGxlcyB0aHJvdWdob3V0IHRoZSBmZWQtYmF0Y2ggY3VsdGl2YXRpb25zIGF0IHBIIDUuIEZvciB0aGUgcmVzdCBvZiB0aGUgc2FtcGxlcywgdGhlIGJpb21hc3MgRENXIHZhbHVlcyB3ZXJlIGNhbGN1bGF0ZWQgZnJvbSB0aGUgbWVhc3VyZWQgT0Q2MDAgdmFsdWVzLCBiYXNlZCBvbiB0aGUgY2FsaWJyYXRpb24gY3VydmUgbWFkZSBmb3IgdGhlIGdpdmVuIHN0cmFpbi4gSW4gZmVkLWJhdGNoIGN1bHRpdmF0aW9ucyBhdCBwSCAzLjUsIGEgc2luZ2xlIERDVyBiaW9tYXNzIGRldGVybWluYXRpb24gd2FzIHBlcmZvcm1lZCBhdCB0aGUgZW5kIG9mIHRoZSBjdWx0dXJlcy4gVG8gcXVhbnRpZnkgdGhlIG1ldGFib2xpdGVzLCAxIG1sIHdhcyB0YWtlbiBmcm9tIHNhbXBsZXMgY29sbGVjdGVkIHRocm91Z2hvdXQgdGhlIGZlZC1iYXRjaCBjdWx0aXZhdGlvbnMgYXQgcEggNSBhbmQgY2VudHJpZnVnZWQgNSBtaW4gYXQgMTMsNDAwIHJwbSB1c2luZyBhIE1pbmlTcGluIChFcHBlbmRvcmYsIEdlcm1hbnkpIGluIGR1cGxpY2F0ZS4gVGhlIHN1cGVybmF0YW50IHdhcyB0aGVuIGZpbHRlcmVkIHdpdGggYSAwLjIgzrxtIHBvcmUgc2l6ZSBzaW5nbGUtdXNlIHN5cmluZ2UgZmlsdGVyIChTTExHWDEzTkssIE1lcmNrIE1pbGxpcG9yZSwgQ0EsIFVTQSkuIFRoZSBmaWx0ZXJlZCBzdXBlcm5hdGFudCB3YXMgc3RvcmVkIGF0IOKIkiAyMCDCsEMgdW50aWwgSFBMQyBhbmFseXNpcyBmb3IgMy1IUCBhbmQgcmVzaWR1YWwgbWV0aGFub2wgcXVhbnRpZmljYXRpb24gZnJvbSB0aGUgUkkgc3BlY3RydW0uIEZvciBjdWx0aXZhdGlvbnMgYXQgcEggMy41LCBzYW1wbGVzIGZvciBtZXRhYm9saXRlcyBxdWFudGlmaWNhdGlvbiB3ZXJlIHByZXBhcmVkIGluIHRyaXBsaWNhdGUuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8ZnVuZGluZ1JlZmVyZW5jZXM+CiAgICA8ZnVuZGluZ1JlZmVyZW5jZT4KICAgICAgPGZ1bmRlck5hbWU+aHR0cHM6Ly9yb3Iub3JnLzAwazRuNmMzMjwvZnVuZGVyTmFtZT4KICAgICAgPGF3YXJkTnVtYmVyPjEwMTAwMDQ0MTwvYXdhcmROdW1iZXI+CiAgICA8L2Z1bmRpbmdSZWZlcmVuY2U+CiAgICA8ZnVuZGluZ1JlZmVyZW5jZT4KICAgICAgPGZ1bmRlck5hbWU+R292ZXJubWVudCBvZiBDYXRhbG9uaWE8L2Z1bmRlck5hbWU+CiAgICAgIDxmdW5kZXJJZGVudGlmaWVyIGZ1bmRlcklkZW50aWZpZXJUeXBlPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5odHRwczovL3Jvci5vcmcvMDFiZzYyeDA0PC9mdW5kZXJJZGVudGlmaWVyPgogICAgICA8YXdhcmROdW1iZXI+MjAyMi9GSV9CMV8wMDE3MzwvYXdhcmROdW1iZXI+CiAgICA8L2Z1bmRpbmdSZWZlcmVuY2U+CiAgPC9mdW5kaW5nUmVmZXJlbmNlcz4KPC9yZXNvdXJjZT4=",
+    "url": "https://dataverse.csuc.cat/citation?persistentId=doi:10.34810/data1807",
+    "contentUrl": null,
+    "metadataVersion": 4,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 1034,
+    "viewsOverTime": [
+      {
+        "yearMonth": "2025-01",
+        "total": 27
+      },
+      {
+        "yearMonth": "2025-02",
+        "total": 34
+      },
+      {
+        "yearMonth": "2025-03",
+        "total": 31
+      },
+      {
+        "yearMonth": "2025-04",
+        "total": 35
+      },
+      {
+        "yearMonth": "2025-05",
+        "total": 23
+      },
+      {
+        "yearMonth": "2025-06",
+        "total": 87
+      },
+      {
+        "yearMonth": "2025-07",
+        "total": 20
+      },
+      {
+        "yearMonth": "2025-08",
+        "total": 11
+      },
+      {
+        "yearMonth": "2025-09",
+        "total": 23
+      },
+      {
+        "yearMonth": "2025-10",
+        "total": 43
+      },
+      {
+        "yearMonth": "2025-11",
+        "total": 24
+      },
+      {
+        "yearMonth": "2025-12",
+        "total": 24
+      },
+      {
+        "yearMonth": "2026-01",
+        "total": 34
+      },
+      {
+        "yearMonth": "2026-02",
+        "total": 47
+      },
+      {
+        "yearMonth": "2026-03",
+        "total": 55
+      },
+      {
+        "yearMonth": "2026-04",
+        "total": 69
+      },
+      {
+        "yearMonth": "2026-05",
+        "total": 26
+      },
+      {
+        "yearMonth": "2026-06",
+        "total": 103
+      },
+      {
+        "yearMonth": "2026-07",
+        "total": 49
+      },
+      {
+        "yearMonth": "2026-08",
+        "total": 133
+      },
+      {
+        "yearMonth": "2026-09",
+        "total": 40
+      },
+      {
+        "yearMonth": "2026-10",
+        "total": 19
+      },
+      {
+        "yearMonth": "2026-11",
+        "total": 65
+      },
+      {
+        "yearMonth": "2026-12",
+        "total": 12
+      }
+    ],
+    "downloadCount": 51,
+    "downloadsOverTime": [
+      {
+        "yearMonth": "2025-02",
+        "total": 2
+      },
+      {
+        "yearMonth": "2025-03",
+        "total": 1
+      },
+      {
+        "yearMonth": "2025-07",
+        "total": 1
+      },
+      {
+        "yearMonth": "2025-09",
+        "total": 3
+      },
+      {
+        "yearMonth": "2025-12",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-01",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-06",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-07",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-08",
+        "total": 8
+      },
+      {
+        "yearMonth": "2026-09",
+        "total": 2
+      },
+      {
+        "yearMonth": "2026-10",
+        "total": 5
+      },
+      {
+        "yearMonth": "2026-11",
+        "total": 21
+      },
+      {
+        "yearMonth": "2026-12",
+        "total": 4
+      }
+    ],
+    "referenceCount": 0,
+    "citationCount": 1,
+    "citationsOverTime": [
+      {
+        "year": "2025",
+        "total": 1
+      }
+    ],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2024-10-28T10:36:51.000Z",
+    "registered": "2025-01-08T11:49:42.000Z",
+    "published": "2025",
+    "updated": "2025-10-10T13:22:38.000Z"
+  }
+}

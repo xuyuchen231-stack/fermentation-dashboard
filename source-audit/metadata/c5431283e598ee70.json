@@ -1,0 +1,902 @@
+{
+  "doi": "10.1016/j.ceja.2026.101201",
+  "api_url": "https://api.crossref.org/works/10.1016%2Fj.ceja.2026.101201",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          18
+        ]
+      ],
+      "date-time": "2026-11-18T14:06:08Z",
+      "timestamp": 1795010768424,
+      "version": "4.9.1"
+    },
+    "reference-count": 41,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2026-05-01T00:00:00Z",
+          "timestamp": 1777593600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2026-05-01T00:00:00Z",
+          "timestamp": 1777593600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              14
+            ]
+          ],
+          "date-time": "2026-04-14T00:00:00Z",
+          "timestamp": 1776124800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100004837",
+        "name": "Ministerio de Ciencia e Innovación",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2021-SGR-00143"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2021-SGR-00143"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100004837",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100010661",
+        "name": "Horizon 2020 Framework Programme",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "101000441"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "101000441"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100010661",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100010661",
+        "name": "Horizon 2020 Framework Programme",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "PID2019-104666GB-I00"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "PID2019-104666GB-I00"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100010661",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100010661",
+        "name": "Horizon 2020 Framework Programme",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "PID2022-136936OB-I00"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "PID2022-136936OB-I00"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100010661",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100014440",
+        "name": "Ministerio de Ciencia, Innovación y Universidades",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100014440",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003030",
+        "name": "Agència de Gestió d'Ajuts Universitaris i de Recerca",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100003030",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100002809",
+        "name": "Generalitat de Catalunya",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2022FI_B1_00173"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2022FI_B1_00173"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100002809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Chemical Engineering Journal Advances"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          5
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ceja.2026.101201",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          15
+        ]
+      ],
+      "date-time": "2026-04-15T07:37:38Z",
+      "timestamp": 1776238658000
+    },
+    "page": "101201",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "special_numbering": "C",
+    "title": [
+      "Bioprocess intensification for 3-hydroxypropionic acid production from methanol using engineered Komagataella phaffii"
+    ],
+    "prefix": "10.1016",
+    "volume": "26",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-7621-852X",
+        "authenticated-orcid": false,
+        "given": "Giovanni",
+        "family": "Covaleda-Cortés",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Silvia",
+        "family": "Àvila-Cabré",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2583-6416",
+        "authenticated-orcid": false,
+        "given": "Arnau",
+        "family": "Gasset",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7833-3655",
+        "authenticated-orcid": false,
+        "given": "Xavier",
+        "family": "García-Ortega",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9941-0832",
+        "authenticated-orcid": false,
+        "given": "José Luis",
+        "family": "Montesinos-Seguí",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5287-4127",
+        "authenticated-orcid": false,
+        "given": "Pau",
+        "family": "Ferrer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0429-9620",
+        "authenticated-orcid": false,
+        "given": "Francisco",
+        "family": "Valero",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0001",
+        "doi-asserted-by": "crossref",
+        "first-page": "1992",
+        "DOI": "10.1021/acsenergylett.3c00489",
+        "article-title": "Electroreduction of CO2: advances in the continuous production of formic acid and formate",
+        "volume": "8",
+        "author": "Fernández-Caso",
+        "year": "2023",
+        "journal-title": "ACS. Energy Lett."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.ceja.2026.101201_bib0002",
+        "doi-asserted-by": "crossref",
+        "first-page": "1066",
+        "DOI": "10.1016/j.tibtech.2023.03.006",
+        "article-title": "Bioconversion of C1 feedstocks for chemical production using Pichia pastoris",
+        "volume": "41",
+        "author": "Guo",
+        "year": "2023",
+        "journal-title": "Trends Biotechnol."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.ceja.2026.101201_bib0003",
+        "doi-asserted-by": "crossref",
+        "first-page": "293",
+        "DOI": "10.1042/EBC20200138",
+        "article-title": "Established tools and emerging trends for the production of recombinant proteins and metabolites in Pichia pastoris",
+        "volume": "65",
+        "author": "De",
+        "year": "2021",
+        "journal-title": "Essays Biochem."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0004",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.biotechadv.2025.108641",
+        "article-title": "Yeast as C1 cell factory: transforming methanol and formate into high-value compounds",
+        "volume": "83",
+        "author": "Vasudevan",
+        "year": "2025",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "399",
+        "DOI": "10.1007/BF00131280",
+        "article-title": "A continuous culture study of methanol and formate utilization by the yeast pichia pastoris",
+        "volume": "5",
+        "author": "Hazeu",
+        "year": "1983",
+        "journal-title": "Biotechnol. Lett."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0006",
+        "doi-asserted-by": "crossref",
+        "first-page": "7754",
+        "DOI": "10.1038/s41467-023-43610-7",
+        "article-title": "The oxygen-tolerant reductive glycine pathway assimilates methanol, formate and CO2 in the yeast Komagataella phaffii",
+        "volume": "14",
+        "author": "Mitic",
+        "year": "2023",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0007",
+        "doi-asserted-by": "crossref",
+        "first-page": "141",
+        "DOI": "10.2174/2212711901666140415200133",
+        "article-title": "New trends in microbial production of 3-hydroxypropionic acid",
+        "volume": "1",
+        "author": "Matsakas",
+        "year": "2014",
+        "journal-title": "Curr. Biochem. Eng."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0008",
+        "series-title": "Top Value Added Chemicals from biomass: Volume I – Results of Screening For Potential Candidates from Sugars and Synthesis Gas",
+        "first-page": "76",
+        "author": "Werpy",
+        "year": "2004"
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0009",
+        "doi-asserted-by": "crossref",
+        "first-page": "539",
+        "DOI": "10.1039/b922014c",
+        "article-title": "Technology development for the production of biobased products from biorefinery carbohydrates—the US Department of Energy’s “Top 10” revisited",
+        "volume": "12",
+        "author": "Bozell",
+        "year": "2010",
+        "journal-title": "Green. Chem."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "945",
+        "DOI": "10.1016/j.biotechadv.2013.02.008",
+        "article-title": "Recent advances in biological production of 3-hydroxypropionic acid",
+        "volume": "31",
+        "author": "Kumar",
+        "year": "2013",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0012",
+        "doi-asserted-by": "crossref",
+        "first-page": "53",
+        "DOI": "10.1186/s12934-016-0451-5",
+        "article-title": "Engineering and systems-level analysis of Saccharomyces cerevisiae for production of 3-hydroxypropionic acid via malonyl-CoA reductase-dependent pathway",
+        "volume": "15",
+        "author": "Kildegaard",
+        "year": "2016",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0013",
+        "article-title": "Combining metabolic engineering and multiplexed screening methods for 3-hydroxypropionic acid production in Pichia pastoris",
+        "volume": "10",
+        "author": "Fina",
+        "year": "2022",
+        "journal-title": "Front. Bioeng. Biotechnol."
+      },
+      {
+        "issue": "16",
+        "key": "10.1016/j.ceja.2026.101201_bib0014",
+        "doi-asserted-by": "crossref",
+        "first-page": "6445",
+        "DOI": "10.1021/acssuschemeng.3c00410",
+        "article-title": "Efficient bioproduction of 3-hydroxypropionic acid from methanol by a synthetic yeast cell factory",
+        "volume": "11",
+        "author": "Wu",
+        "year": "2023",
+        "journal-title": "ACS Sustain. Chem. Eng."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "57",
+        "DOI": "10.1016/j.ymben.2014.10.003",
+        "article-title": "Establishing a synthetic pathway for high-level production of 3-hydroxypropionic acid in Saccharomyces cerevisiae via β-alanine",
+        "volume": "27",
+        "author": "Borodina",
+        "year": "2015",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ceja.2026.101201_bib0016",
+        "doi-asserted-by": "crossref",
+        "first-page": "235",
+        "DOI": "10.1186/s12934-024-02507-w",
+        "article-title": "Engineering the synthetic β-alanine pathway in Komagataella phaffii for conversion of methanol into 3-hydroxypropionic acid. Microb. Cell fact. 22(1):237 (2023)",
+        "volume": "23",
+        "author": "Àvila-Cabré",
+        "year": "2024",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0017",
+        "doi-asserted-by": "crossref",
+        "first-page": "248",
+        "DOI": "10.3390/fermentation7040248",
+        "article-title": "Current progress in production of building-block organic acids by consolidated bioprocessing of lignocellulose",
+        "volume": "7",
+        "author": "Mazzoli",
+        "year": "2021",
+        "journal-title": "Fermentation"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.ceja.2026.101201_bib0018",
+        "doi-asserted-by": "crossref",
+        "first-page": "1177",
+        "DOI": "10.1016/j.biotechadv.2015.05.008",
+        "article-title": "Cultivation strategies to enhance productivity of Pichia pastoris: a review",
+        "volume": "33",
+        "author": "Looser",
+        "year": "2014",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0019",
+        "doi-asserted-by": "crossref",
+        "first-page": "24",
+        "DOI": "10.1016/j.nbt.2019.06.002",
+        "article-title": "Rational development of bioprocess engineering strategies for recombinant protein production in Pichia pastoris (Komagataella phaffii) using the methanol-free GAP promoter. where do we stand?",
+        "volume": "53",
+        "author": "García-Ortega",
+        "year": "2019",
+        "journal-title": "New Biotechnol."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0020",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.biotechadv.2023.108121",
+        "article-title": "Challenges and progress towards industrial recombinant protein production in yeasts: a review",
+        "volume": "64",
+        "author": "De Brabander",
+        "year": "2023",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0021",
+        "doi-asserted-by": "crossref",
+        "first-page": "47",
+        "DOI": "10.1016/j.bej.2013.03.018",
+        "article-title": "Searching the best operational strategies for rhizopus oryzae lipase production in Pichia pastoris Mut+ phenotype: methanol limited or methanol non-limited fed-batch cultures?",
+        "volume": "75",
+        "author": "Barrigón",
+        "year": "2013",
+        "journal-title": "Biochem. Eng. J."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0022",
+        "doi-asserted-by": "crossref",
+        "first-page": "1954",
+        "DOI": "10.1016/j.procbio.2016.08.030",
+        "article-title": "Bioprocess efficiency in Rhizopus oryzae lipase production by Pichia pastoris under the control of PAOX1 is oxygen tension dependent",
+        "volume": "51",
+        "author": "Ponte",
+        "year": "2016",
+        "journal-title": "Proc. Biochem."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0023",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.bej.2025.109702",
+        "article-title": "Biochemical production from sustainable carbon sources by Komagataella phaffii",
+        "volume": "219",
+        "author": "Raja",
+        "year": "2025",
+        "journal-title": "Biochem. Eng. J."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.ceja.2026.101201_bib0024",
+        "doi-asserted-by": "crossref",
+        "first-page": "238",
+        "DOI": "10.1111/1567-1364.12118",
+        "article-title": "EasyClone: method for iterative chromosomal integration of multiple genes in Saccharomyces cerevisiae",
+        "volume": "14",
+        "author": "Jensen",
+        "year": "2014",
+        "journal-title": "FEMS. Yeast. Res."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ceja.2026.101201_bib0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "117",
+        "DOI": "10.1186/s12934-017-0730-9",
+        "article-title": "Biomarkers allow detection of nutrient limitations and respective supplementation for elimination in Pichia pastoris fed-batch cultures",
+        "volume": "16",
+        "author": "Burgard",
+        "year": "2017",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0026",
+        "doi-asserted-by": "crossref",
+        "first-page": "123",
+        "DOI": "10.1016/j.bej.2016.11.018",
+        "article-title": "Production of recombinant lipase B from Candida antarctica in Pichia pastoris under control of the promoter PGK using crude glycerol from biodiesel production as carbon source",
+        "volume": "118",
+        "author": "Robert",
+        "year": "2017",
+        "journal-title": "Biochem. Eng. J."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.ceja.2026.101201_bib0027",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1111/1751-7915.14411",
+        "article-title": "Synergic kinetic and physiological control to improve the efficiency of Komagataella phaffii recombinant protein production bioprocesses",
+        "volume": "17",
+        "author": "Sales-Vallverdú",
+        "year": "2024",
+        "journal-title": "Microb. Biotechnol."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0028",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3389/fbioe.2024.1439638",
+        "article-title": "Continuous process verification 4.0 application in upstream: adaptiveness implementation managed by AI in the hypoxic bioprocess of the Pichia pastoris cell factory",
+        "volume": "12",
+        "author": "Gasset",
+        "year": "2024",
+        "journal-title": "Front. Bioeng. Biotechnol."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0029",
+        "doi-asserted-by": "crossref",
+        "first-page": "1953",
+        "DOI": "10.1023/B:BILE.0000003993.76731.9c",
+        "article-title": "Calculation of fermentation parameters from the results of a batch test taking account of the volume of biomass in the fermenting medium",
+        "volume": "25",
+        "author": "Borzani",
+        "year": "2003",
+        "journal-title": "Biotechnol. Lett."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "187",
+        "DOI": "10.1186/s12934-019-1240-8",
+        "article-title": "Specific growth rate governs AOX1 gene expression, affecting the production kinetics of Pichia pastoris (Komagataella phaffii) PAOX1-driven recombinant producer strains with different target gene dosage",
+        "volume": "18",
+        "author": "Garrigós-Martínez",
+        "year": "2019",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.ceja.2026.101201_bib0031",
+        "doi-asserted-by": "crossref",
+        "first-page": "1671",
+        "DOI": "10.1111/1751-7915.13833",
+        "article-title": "Benchmarking recombinant Pichia pastoris for 3-hydroxypropionic acid production from glycerol",
+        "volume": "14",
+        "author": "Fina",
+        "year": "2021",
+        "journal-title": "Microb. Biotechnol."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0032",
+        "doi-asserted-by": "crossref",
+        "first-page": "57",
+        "DOI": "10.1016/j.ymben.2014.09.004",
+        "article-title": "Evolution reveals a glutathione-dependent mechanism of 3-hydroxypropionic acid tolerance",
+        "volume": "26",
+        "author": "Kildegaard",
+        "year": "2014",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ceja.2026.101201_bib0033",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-020-76120-3",
+        "article-title": "Systems evaluation reveals novel transporter YohJK renders 3-hydroxypropionate tolerance in Escherichia coli",
+        "volume": "10",
+        "author": "Nguyen-Vo",
+        "year": "2020",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ceja.2026.101201_bib0034",
+        "doi-asserted-by": "crossref",
+        "first-page": "1591",
+        "DOI": "10.1038/s41467-024-45557-9",
+        "article-title": "Increased CO2 fixation enables high carbon-yield production of 3-hydroxypropionic acid in yeast",
+        "volume": "15",
+        "author": "Qin",
+        "year": "2024",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "19",
+        "DOI": "10.1186/s13036-025-00488-x",
+        "article-title": "Metabolic engineering of Komagataella phaffii for enhanced 3-hydroxypropionic acid (3-HP) production from methanol",
+        "volume": "19",
+        "author": "Àvila-Cabré",
+        "year": "2025",
+        "journal-title": "J. Biol. Eng."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.ceja.2026.101201_bib0036",
+        "doi-asserted-by": "crossref",
+        "first-page": "245",
+        "DOI": "10.1016/j.ymben.2004.05.001",
+        "article-title": "Microbial export of lactic and 3-hydroxypropanoic acid: implications for industrial fermentation processes",
+        "volume": "6",
+        "author": "van Maris",
+        "year": "2004",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0037",
+        "doi-asserted-by": "crossref",
+        "first-page": "17",
+        "DOI": "10.1186/1475-2859-5-17",
+        "article-title": "Operational strategies, monitoring and control of heterologous protein production in the methylotrophic yeast Pichia pastoris under different promoters: a review",
+        "volume": "5",
+        "author": "Cos",
+        "year": "2006",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0038",
+        "doi-asserted-by": "crossref",
+        "first-page": "1132",
+        "DOI": "10.1002/bit.25518",
+        "article-title": "A macrokinetic model-based comparative meta-analysis of recombinant protein production by Pichia pastoris under AOX1 promoter",
+        "volume": "112",
+        "author": "Barrigón",
+        "year": "2015",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "10.1016/j.ceja.2026.101201_bib0039",
+        "series-title": "Coupling Bio/Electrochemistry and Fermentation For the Production of 3-Hydroxypropionic Acid",
+        "author": "Kausar",
+        "year": "2025"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.ceja.2026.101201_bib0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "fow072",
+        "DOI": "10.1093/femsyr/fow072",
+        "article-title": "Physiological responses to acid stress by saccharomyces cerevisiae when applying high initial cell density",
+        "volume": "16",
+        "author": "Guo",
+        "year": "2016",
+        "journal-title": "FEMS. Yeast. Res."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.ceja.2026.101201_bib0041",
+        "doi-asserted-by": "crossref",
+        "first-page": "916",
+        "DOI": "10.1016/j.synbio.2025.04.013",
+        "article-title": "Promoter engineering for enhanced 3-hydroxypropionic acid production in Pichia pastoris",
+        "volume": "10",
+        "author": "Chen",
+        "year": "2025",
+        "journal-title": "Synth. Sys. Biotechnol."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ceja.2026.101201_bib0042",
+        "doi-asserted-by": "crossref",
+        "first-page": "98",
+        "DOI": "10.1186/s13068-024-02541-1",
+        "article-title": "Efficient production of itaconic acid from the single-carbon substrate methanol with engineered Komagataella phaffii",
+        "volume": "15",
+        "author": "Severinsen",
+        "year": "2024",
+        "journal-title": "Biotechnol. Biofuels. Bioprod."
+      }
+    ],
+    "container-title": [
+      "Chemical Engineering Journal Advances"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2666821126001699?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2666821126001699?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          28
+        ]
+      ],
+      "date-time": "2026-07-28T02:49:11Z",
+      "timestamp": 1785206951000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2666821126001699"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5
+        ]
+      ]
+    },
+    "references-count": 41,
+    "alternative-id": [
+      "S2666821126001699"
+    ],
+    "URL": "https://doi.org/10.1016/j.ceja.2026.101201",
+    "relation": {},
+    "ISSN": [
+      "2666-8211"
+    ],
+    "issn-type": [
+      {
+        "value": "2666-8211",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          5
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Bioprocess intensification for 3-hydroxypropionic acid production from methanol using engineered Komagataella phaffii",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Chemical Engineering Journal Advances",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.ceja.2026.101201",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2026 The Authors. Published by Elsevier B.V.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "101201"
+  }
+}

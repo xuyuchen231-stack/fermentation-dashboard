@@ -1,0 +1,535 @@
+{
+  "doi": "10.1111/1751-7915.14411",
+  "api_url": "https://api.crossref.org/works/10.1111%2F1751-7915.14411",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ],
+      "date-time": "2026-12-10T00:50:42Z",
+      "timestamp": 1796863842946,
+      "version": "4.11.3"
+    },
+    "reference-count": 34,
+    "publisher": "Wiley",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              20
+            ]
+          ],
+          "date-time": "2024-02-20T00:00:00Z",
+          "timestamp": 1708387200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 19,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100014440",
+        "name": "Ministerio de Ciencia, Innovación y Universidades",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "PID2019‐104666GB‐100"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "PID2019‐104666GB‐100"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100014440",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100014440",
+        "name": "Ministerio de Ciencia, Innovación y Universidades",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "PID2022‐136936OB‐I00"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "PID2022‐136936OB‐I00"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100014440",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "enviromicro-journals.onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Microbial Biotechnology"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          2
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    The yeast\n                    <jats:italic>Komagataella phaffii</jats:italic>\n                    (\n                    <jats:italic>Pichia pastoris</jats:italic>\n                    ) is currently considered a versatile and highly efficient host for recombinant protein production (\n                    <jats:italic>RPP</jats:italic>\n                    ). Interestingly, the regulated application of specific stress factors as part of bioprocess engineering strategies has proven potential for increasing the production of recombinant products. This study aims to evaluate the impact of controlled oxygen‐limiting conditions on the performance of\n                    <jats:italic>K. phaffii</jats:italic>\n                    bioprocesses for\n                    <jats:italic>RPP</jats:italic>\n                    in combination with the specific growth rate (\n                    <jats:italic>μ</jats:italic>\n                    ) in fed‐batch cultivations. In this work,\n                    <jats:italic>Candida rugosa</jats:italic>\n                    lipase 1 (Crl1) production, regulated by the constitutive\n                    <jats:italic>GAP</jats:italic>\n                    promoter, growing at different nominal\n                    <jats:italic>μ</jats:italic>\n                    (0.030, 0.065, 0.100 and 0.120 h\n                    <jats:sup>−1</jats:sup>\n                    ) under both normoxic and hypoxic conditions in carbon‐limiting fed‐batch cultures is analysed. Hypoxic fermentations were controlled at a target respiratory quotient (\n                    <jats:italic>RQ</jats:italic>\n                    ) of 1.4, with excellent performance, using an innovative automated control based on the stirring rate as the manipulated variable developed during this study. The results conclude that oxygen limitation positively affects bioprocess efficiency under all growing conditions compared. The shift from respiratory to respiro‐fermentative metabolism increases bioprocess productivity by up to twofold for the specific growth rates evaluated. Moreover, the specific product generation rate (\n                    <jats:italic>q</jats:italic>\n                    <jats:sub>\n                      <jats:italic>p</jats:italic>\n                    </jats:sub>\n                    ) increases linearly with\n                    <jats:italic>μ</jats:italic>\n                    , regardless of oxygen availability. Furthermore, this hypoxic boosting effect was also observed in the production of\n                    <jats:italic>Candida antarctica</jats:italic>\n                    lipase B (CalB) and pro‐\n                    <jats:italic>Rhizopus oryzae</jats:italic>\n                    lipase (proRol), thus proving the synergic effect of kinetic and physiological stress control. Finally, the Crl1 production scale‐up was conducted successfully, confirming the strategy's scalability and the robustness of the results obtained at the bench‐scale level.\n                  </jats:p>",
+    "DOI": "10.1111/1751-7915.14411",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          20
+        ]
+      ],
+      "date-time": "2024-02-20T07:52:50Z",
+      "timestamp": 1708415570000
+    },
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 14,
+    "title": [
+      "Synergic kinetic and physiological control to improve the efficiency of\n                    <i>Komagataella phaffii</i>\n                    recombinant protein production bioprocesses"
+    ],
+    "prefix": "10.1111",
+    "volume": "17",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-0699-3045",
+        "authenticated-orcid": false,
+        "given": "Albert",
+        "family": "Sales‐Vallverdú",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Chemical, Biological and Environmental Engineering School of Engineering, Universitat Autònoma de Barcelona  Bellaterra (Barcelona) Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2583-6416",
+        "authenticated-orcid": false,
+        "given": "Arnau",
+        "family": "Gasset",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Chemical, Biological and Environmental Engineering School of Engineering, Universitat Autònoma de Barcelona  Bellaterra (Barcelona) Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0005-1231-4028",
+        "authenticated-orcid": false,
+        "given": "Guillermo",
+        "family": "Requena‐Moreno",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Chemical, Biological and Environmental Engineering School of Engineering, Universitat Autònoma de Barcelona  Bellaterra (Barcelona) Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0429-9620",
+        "authenticated-orcid": false,
+        "given": "Francisco",
+        "family": "Valero",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Chemical, Biological and Environmental Engineering School of Engineering, Universitat Autònoma de Barcelona  Bellaterra (Barcelona) Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9941-0832",
+        "authenticated-orcid": false,
+        "given": "José Luis",
+        "family": "Montesinos‐Seguí",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Chemical, Biological and Environmental Engineering School of Engineering, Universitat Autònoma de Barcelona  Bellaterra (Barcelona) Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7833-3655",
+        "authenticated-orcid": false,
+        "given": "Xavier",
+        "family": "Garcia‐Ortega",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Chemical, Biological and Environmental Engineering School of Engineering, Universitat Autònoma de Barcelona  Bellaterra (Barcelona) Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          20
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_8_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12934‐017‐0699‐4"
+      },
+      {
+        "key": "e_1_2_8_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1128/JB.184.5.1402‐1406.2002"
+      },
+      {
+        "key": "e_1_2_8_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.25916/abstract"
+      },
+      {
+        "key": "e_1_2_8_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/biom13030441"
+      },
+      {
+        "key": "e_1_2_8_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.25518"
+      },
+      {
+        "key": "e_1_2_8_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1752‐0509‐4‐141"
+      },
+      {
+        "key": "e_1_2_8_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/bit.21763"
+      },
+      {
+        "key": "e_1_2_8_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3389/fbioe.2021.722202"
+      },
+      {
+        "key": "e_1_2_8_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1021/jf052183k"
+      },
+      {
+        "key": "e_1_2_8_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.bej.2005.04.005"
+      },
+      {
+        "key": "e_1_2_8_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1385/MB:16:1:23"
+      },
+      {
+        "key": "e_1_2_8_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.biotechadv.2023.108121"
+      },
+      {
+        "key": "e_1_2_8_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.bej.2019.03.027"
+      },
+      {
+        "key": "e_1_2_8_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jbiosc.2013.02.016"
+      },
+      {
+        "key": "e_1_2_8_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/btpr.1548"
+      },
+      {
+        "key": "e_1_2_8_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1385/ABAB:95:3:221"
+      },
+      {
+        "key": "e_1_2_8_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.procbio.2016.02.018"
+      },
+      {
+        "key": "e_1_2_8_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.nbt.2019.06.002"
+      },
+      {
+        "key": "e_1_2_8_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/jctb.5272"
+      },
+      {
+        "key": "e_1_2_8_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12934‐019‐1240‐8"
+      },
+      {
+        "key": "e_1_2_8_22_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12934‐021‐01564‐9"
+      },
+      {
+        "key": "e_1_2_8_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3389/fbioe.2022.818434"
+      },
+      {
+        "key": "e_1_2_8_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10529‐007‐9473‐8"
+      },
+      {
+        "key": "e_1_2_8_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.biotechadv.2015.05.008"
+      },
+      {
+        "key": "e_1_2_8_26_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/catal10111277"
+      },
+      {
+        "key": "e_1_2_8_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/catal11101192"
+      },
+      {
+        "key": "e_1_2_8_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/1751‐7915.13498"
+      },
+      {
+        "key": "e_1_2_8_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.procbio.2016.08.030"
+      },
+      {
+        "key": "e_1_2_8_30_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.201300334"
+      },
+      {
+        "key": "e_1_2_8_31_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/1475‐2859‐6‐21"
+      },
+      {
+        "key": "e_1_2_8_32_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jbiotec.2011.03.015"
+      },
+      {
+        "key": "e_1_2_8_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jbiotec.2011.12.010"
+      },
+      {
+        "key": "e_1_2_8_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1021/acssuschemeng.9b03257"
+      },
+      {
+        "key": "e_1_2_8_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.201800694"
+      }
+    ],
+    "container-title": [
+      "Microbial Biotechnology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://sfamjournals.onlinelibrary.wiley.com/doi/pdf/10.1111/1751-7915.14411",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          4
+        ]
+      ],
+      "date-time": "2025-11-04T10:50:53Z",
+      "timestamp": 1762253453000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://sfamjournals.onlinelibrary.wiley.com/doi/10.1111/1751-7915.14411"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          2
+        ]
+      ]
+    },
+    "references-count": 34,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1111/1751-7915.14411"
+    ],
+    "URL": "https://doi.org/10.1111/1751-7915.14411",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1751-7915",
+      "1751-7915"
+    ],
+    "issn-type": [
+      {
+        "value": "1751-7915",
+        "type": "print"
+      },
+      {
+        "value": "1751-7915",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          2
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2023-11-03",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2024-01-07",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2024-02-20",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ],
+    "article-number": "e14411"
+  }
+}

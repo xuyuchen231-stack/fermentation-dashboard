@@ -1,0 +1,1169 @@
+{
+  "doi": "10.1016/j.compchemeng.2024.108720",
+  "api_url": "https://api.crossref.org/works/10.1016%2Fj.compchemeng.2024.108720",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T21:07:06Z",
+      "timestamp": 1796764026298,
+      "version": "4.11.3"
+    },
+    "reference-count": 76,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2024-08-01T00:00:00Z",
+          "timestamp": 1722470400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2024-08-01T00:00:00Z",
+          "timestamp": 1722470400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              15
+            ]
+          ],
+          "date-time": "2024-05-15T00:00:00Z",
+          "timestamp": 1715731200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100002347",
+        "name": "Bundesministerium für Bildung und Forschung",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "01DD20002A \\u2013 KIWI biolab"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "01DD20002A \\u2013 KIWI biolab"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100002347",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Computers &amp; Chemical Engineering"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          8
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.compchemeng.2024.108720",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          9
+        ]
+      ],
+      "date-time": "2024-05-09T11:17:55Z",
+      "timestamp": 1715253475000
+    },
+    "page": "108720",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 15,
+    "special_numbering": "C",
+    "title": [
+      "A workflow management system for reproducible and interoperable high-throughput self-driving experiments"
+    ],
+    "prefix": "10.1016",
+    "volume": "187",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-8272-478X",
+        "authenticated-orcid": false,
+        "given": "Federico M.",
+        "family": "Mione",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0006-3867-1354",
+        "authenticated-orcid": false,
+        "given": "Lucas",
+        "family": "Kaspersetz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Martin F.",
+        "family": "Luna",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Judit",
+        "family": "Aizpuru",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-1160-6537",
+        "authenticated-orcid": false,
+        "given": "Randolf",
+        "family": "Scholz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maxim",
+        "family": "Borisyak",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5125-9093",
+        "authenticated-orcid": false,
+        "given": "Annina",
+        "family": "Kemmer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M. Therese",
+        "family": "Schermeyer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ernesto C.",
+        "family": "Martinez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Peter",
+        "family": "Neubauer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9461-4414",
+        "authenticated-orcid": false,
+        "given": "M. Nicolas",
+        "family": "Cruz Bournazou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "11",
+        "key": "10.1016/j.compchemeng.2024.108720_b1",
+        "doi-asserted-by": "crossref",
+        "first-page": "2906",
+        "DOI": "10.1002/bit.27116",
+        "article-title": "A model-based framework for parallel scale-down fed-batch cultivations in mini-bioreactors for accelerated phenotyping",
+        "volume": "116",
+        "author": "Anane",
+        "year": "2019",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b2",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1016/j.bej.2017.05.013",
+        "article-title": "Modelling overflow metabolism in Escherichia coli by acetate cycling",
+        "volume": "125",
+        "author": "Anane",
+        "year": "2017",
+        "journal-title": "Biochem. Eng. J."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compchemeng.2024.108720_b3",
+        "doi-asserted-by": "crossref",
+        "first-page": "462",
+        "DOI": "10.1038/s41467-023-44599-9",
+        "article-title": "A dynamic knowledge graph approach to distributed self-driving laboratories",
+        "volume": "15",
+        "author": "Bai",
+        "year": "2024",
+        "journal-title": "Nature Commun."
+      },
+      {
+        "issue": "7604",
+        "key": "10.1016/j.compchemeng.2024.108720_b4",
+        "doi-asserted-by": "crossref",
+        "first-page": "452",
+        "DOI": "10.1038/533452a",
+        "article-title": "1,500 Scientists lift the lid on reproducibility",
+        "volume": "533",
+        "author": "Baker",
+        "year": "2016",
+        "journal-title": "Nature"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compchemeng.2024.108720_b5",
+        "doi-asserted-by": "crossref",
+        "first-page": "765",
+        "DOI": "10.1016/j.ifacol.2018.04.006",
+        "article-title": "Adaptive optimal operation of a parallel robotic liquid handling station",
+        "volume": "51",
+        "author": "Barz",
+        "year": "2018",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b6",
+        "first-page": "21325",
+        "article-title": "Neural flows: Efficient alternative to neural ODEs",
+        "volume": "vol. 34",
+        "author": "Biloš",
+        "year": "2021"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compchemeng.2024.108720_b7",
+        "doi-asserted-by": "crossref",
+        "first-page": "71",
+        "DOI": "10.1145/2723872.2723882",
+        "article-title": "An introduction to docker for reproducible research",
+        "volume": "49",
+        "author": "Boettiger",
+        "year": "2015",
+        "journal-title": "Oper. Syst. Rev."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b8",
+        "series-title": "JAX: composable transformations of Python+NumPy programs",
+        "author": "Bradbury",
+        "year": "2018"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.compchemeng.2024.108720_b9",
+        "doi-asserted-by": "crossref",
+        "first-page": "1927",
+        "DOI": "10.1007/s00449-022-02798-6",
+        "article-title": "Control of parallelized bioreactors I: dynamic scheduling software for efficient bioprocess management in high-throughput systems",
+        "volume": "45",
+        "author": "Bromig",
+        "year": "2022",
+        "journal-title": "Bioprocess Biosyst. Eng."
+      },
+      {
+        "issue": "7815",
+        "key": "10.1016/j.compchemeng.2024.108720_b10",
+        "doi-asserted-by": "crossref",
+        "first-page": "237",
+        "DOI": "10.1038/s41586-020-2442-2",
+        "article-title": "A mobile robotic chemist",
+        "volume": "583",
+        "author": "Burger",
+        "year": "2020",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b11",
+        "doi-asserted-by": "crossref",
+        "first-page": "273",
+        "DOI": "10.1016/j.compchemeng.2011.07.016",
+        "article-title": "Nonlinear fuzzy control of a fed-batch reactor for penicillin production",
+        "volume": "36",
+        "author": "Cosenza",
+        "year": "2012",
+        "journal-title": "Comput. Chem. Eng."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.compchemeng.2024.108720_b12",
+        "doi-asserted-by": "crossref",
+        "first-page": "610",
+        "DOI": "10.1002/bit.26192",
+        "article-title": "Online optimal experimental re-design in robotic parallel fed-batch cultivation facilities",
+        "volume": "114",
+        "author": "Cruz Bournazou",
+        "year": "2017",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compchemeng.2024.108720_b13",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pcbi.1003441",
+        "article-title": "VBA: A probabilistic treatment of nonlinear models for neurobiological and behavioural data",
+        "volume": "10",
+        "author": "Daunizeau",
+        "year": "2014",
+        "journal-title": "PLoS Comput. Biol."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b14",
+        "series-title": "Proceedings of the 2008 ACM SIGMOD International Conference on Management of Data",
+        "first-page": "1345",
+        "article-title": "Provenance and scientific workflows: challenges and opportunities",
+        "author": "Davidson",
+        "year": "2008"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compchemeng.2024.108720_b15",
+        "doi-asserted-by": "crossref",
+        "first-page": "159",
+        "DOI": "10.1177/1094342017704893",
+        "article-title": "The future of scientific workflows",
+        "volume": "32",
+        "author": "Deelman",
+        "year": "2018",
+        "journal-title": "Int. J. High Perform. Comput. Appl."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b16",
+        "doi-asserted-by": "crossref",
+        "first-page": "93",
+        "DOI": "10.1016/j.jconrel.2015.11.010",
+        "article-title": "Elastin-like polypeptides: Therapeutic applications for an emerging class of nanomedicines",
+        "volume": "240",
+        "author": "Despanie",
+        "year": "2016",
+        "journal-title": "J. Control Release"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compchemeng.2024.108720_b17",
+        "doi-asserted-by": "crossref",
+        "first-page": "316",
+        "DOI": "10.1038/nbt.3820",
+        "article-title": "Nextflow enables reproducible computational workflows",
+        "volume": "35",
+        "author": "Di Tommaso",
+        "year": "2017",
+        "journal-title": "Nature Biotechnol."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.compchemeng.2024.108720_b18",
+        "doi-asserted-by": "crossref",
+        "first-page": "1939",
+        "DOI": "10.1007/s00449-022-02797-7",
+        "article-title": "Control of parallelized bioreactors II: probabilistic quantification of carboxylic acid reductase activity for bioprocess optimization",
+        "volume": "45",
+        "author": "von den Eichen",
+        "year": "2022",
+        "journal-title": "Bioprocess. Biosyst. Eng."
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.compchemeng.2024.108720_b19",
+        "doi-asserted-by": "crossref",
+        "first-page": "1293",
+        "DOI": "10.1002/biot.201400346",
+        "article-title": "Feeding strategies enhance high cell density cultivation and protein expression in milliliter scale bioreactors",
+        "volume": "9",
+        "author": "Faust",
+        "year": "2014",
+        "journal-title": "Biotechnol. J."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compchemeng.2024.108720_b20",
+        "doi-asserted-by": "crossref",
+        "first-page": "108",
+        "DOI": "10.1162/dint_a_00033",
+        "article-title": "FAIR computational workflows",
+        "volume": "2",
+        "author": "Goble",
+        "year": "2020",
+        "journal-title": "Data Intell."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b21",
+        "series-title": "BOIS: Bayesian optimization of interconnected systems",
+        "author": "González",
+        "year": "2023"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compchemeng.2024.108720_b22",
+        "doi-asserted-by": "crossref",
+        "first-page": "1806",
+        "DOI": "10.1039/D3DD00166K",
+        "article-title": "Orchestrating nimble experiments across interconnected labs",
+        "volume": "2",
+        "author": "Guevarra",
+        "year": "2023",
+        "journal-title": "Digit. Discov."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compchemeng.2024.108720_b23",
+        "doi-asserted-by": "crossref",
+        "first-page": "569",
+        "DOI": "10.1177/2472630319860775",
+        "article-title": "Integrated robotic mini bioreactor platform for automated, parallel microbial cultivation with online data handling and process control",
+        "volume": "24",
+        "author": "Haby",
+        "year": "2019",
+        "journal-title": "SLAS Technol."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compchemeng.2024.108720_b24",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/bioengineering7040145",
+        "article-title": "Automated conditional screening of multiple escherichia coli strains in parallel adaptive fed-batch cultivations",
+        "volume": "7",
+        "author": "Hans",
+        "year": "2020",
+        "journal-title": "Bioengineering"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b25",
+        "series-title": "Data Pipelines with Apache Airflow",
+        "author": "Harenslak",
+        "year": "2021"
+      },
+      {
+        "issue": "7825",
+        "key": "10.1016/j.compchemeng.2024.108720_b26",
+        "doi-asserted-by": "crossref",
+        "first-page": "357",
+        "DOI": "10.1038/s41586-020-2649-2",
+        "article-title": "Array programming with NumPy",
+        "volume": "585",
+        "author": "Harris",
+        "year": "2020",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b27",
+        "doi-asserted-by": "crossref",
+        "unstructured": "He, K., Zhang, X., Ren, S., Sun, J., 2016. Deep residual learning for image recognition. In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. pp. 770–778.",
+        "DOI": "10.1109/CVPR.2016.90"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compchemeng.2024.108720_b28",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/biot.201700141",
+        "article-title": "Microbioreactor systems for accelerated bioprocess development",
+        "volume": "13",
+        "author": "Hemmerich",
+        "year": "2018",
+        "journal-title": "Biotechnol. J."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b29",
+        "article-title": "An autonomous chemically fueled artificial protein muscle",
+        "volume": "n/a",
+        "author": "Huber",
+        "year": "2022",
+        "journal-title": "Adv. Intell. Syst."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compchemeng.2024.108720_b30",
+        "doi-asserted-by": "crossref",
+        "first-page": "125",
+        "DOI": "10.1038/nmat4118",
+        "article-title": "Designer amphiphilic proteins as building blocks for the intracellular formation of organelle-like compartments",
+        "volume": "14",
+        "author": "Huber",
+        "year": "2015",
+        "journal-title": "Nature Mater."
+      },
+      {
+        "issue": "31",
+        "key": "10.1016/j.compchemeng.2024.108720_b31",
+        "doi-asserted-by": "crossref",
+        "first-page": "8767",
+        "DOI": "10.1016/j.biomaterials.2014.06.048",
+        "article-title": "Introducing a combinatorial DNA-toolbox platform constituting defined protein-based biohybrid-materials",
+        "volume": "35",
+        "author": "Huber",
+        "year": "2014",
+        "journal-title": "Biomaterials"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.compchemeng.2024.108720_b32",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/biot.201800625",
+        "article-title": "Implementation of a fully automated microbial cultivation platform for strain and process screening",
+        "volume": "14",
+        "author": "Janzen",
+        "year": "2019",
+        "journal-title": "Biotechnol. J."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b33",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3389/fceng.2022.812140",
+        "article-title": "Automated bioprocess feedback operation in a high-throughput facility via the integration of a mobile robotic lab assistant",
+        "volume": "4",
+        "author": "Kaspersetz",
+        "year": "2022",
+        "journal-title": "Front. Chem. Eng."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b34",
+        "series-title": "Inclusion Bodies - Methods and Protocols",
+        "article-title": "High-throughput expression of inclusion bodies on an automated platform",
+        "author": "Kemmer",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b35",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/bit.28509",
+        "article-title": "Nonlinear state estimation as tool for online monitoring and adaptive feed in high throughput cultivations",
+        "volume": "120",
+        "author": "Kemmer",
+        "year": "2023",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b36",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compchemeng.2023.108158",
+        "article-title": "Model predictive control and moving horizon estimation for adaptive optimal bolus feeding in high-throughput cultivation of E. coli",
+        "volume": "172",
+        "author": "Kim",
+        "year": "2023",
+        "journal-title": "Comput. Chem. Eng."
+      },
+      {
+        "issue": "5923",
+        "key": "10.1016/j.compchemeng.2024.108720_b37",
+        "doi-asserted-by": "crossref",
+        "first-page": "85",
+        "DOI": "10.1126/science.1165620",
+        "article-title": "The automation of science",
+        "volume": "324",
+        "author": "King",
+        "year": "2009",
+        "journal-title": "Science"
+      },
+      {
+        "issue": "6971",
+        "key": "10.1016/j.compchemeng.2024.108720_b38",
+        "doi-asserted-by": "crossref",
+        "first-page": "247",
+        "DOI": "10.1038/nature02236",
+        "article-title": "Functional genomic hypothesis generation and experimentation by a robot scientist",
+        "volume": "427",
+        "author": "King",
+        "year": "2004",
+        "journal-title": "Nature"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compchemeng.2024.108720_b39",
+        "doi-asserted-by": "crossref",
+        "first-page": "593",
+        "DOI": "10.1177/2211068214547231",
+        "article-title": "Robotic platform for parallelized cultivation and monitoring of microbial growth parameters in microwell plates",
+        "volume": "19",
+        "author": "Knepper",
+        "year": "2014",
+        "journal-title": "J. Lab. Autom."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b40",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/bit.28236",
+        "article-title": "High-throughput screening of optimal process conditions using model predictive control",
+        "volume": "119",
+        "author": "Krausch",
+        "year": "2022",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b41",
+        "series-title": "2023 Open Source Modelling and Simulation of Energy Systems",
+        "first-page": "1",
+        "article-title": "Introducing PROOF - a Process orchestration framework for the automation of computational scientific workflows and co-simulations",
+        "author": "Liu",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b42",
+        "series-title": "Computer Aided Chemical Engineering",
+        "doi-asserted-by": "crossref",
+        "first-page": "1111",
+        "DOI": "10.1016/B978-0-323-95879-0.50186-7",
+        "article-title": "Online Bayesian re-design of parallel experiments based on asynchronous posterior sampling",
+        "volume": "vol. 51",
+        "author": "Luna",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b43",
+        "doi-asserted-by": "crossref",
+        "first-page": "1644",
+        "DOI": "10.1039/D3DD00143A",
+        "article-title": "What is missing in autonomous discovery: open challenges for the community",
+        "volume": "2",
+        "author": "Maffettone",
+        "year": "2023",
+        "journal-title": "Digit. Discov."
+      },
+      {
+        "issue": "6512",
+        "key": "10.1016/j.compchemeng.2024.108720_b44",
+        "doi-asserted-by": "crossref",
+        "first-page": "101",
+        "DOI": "10.1126/science.abc2986",
+        "article-title": "A universal system for digitization and automatic execution of the chemical synthesis literature",
+        "volume": "370",
+        "author": "Mehr",
+        "year": "2020",
+        "journal-title": "Science"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compchemeng.2024.108720_b45",
+        "doi-asserted-by": "crossref",
+        "first-page": "1087",
+        "DOI": "10.1063/1.1699114",
+        "article-title": "Equation of state calculations by fast computing machines",
+        "volume": "21",
+        "author": "Metropolis",
+        "year": "1953",
+        "journal-title": "J. Chem. Phys."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b46",
+        "doi-asserted-by": "crossref",
+        "first-page": "25",
+        "DOI": "10.1016/j.websem.2017.01.002",
+        "article-title": "Using ontologies for verification and validation of workflow-based experiments",
+        "volume": "43",
+        "author": "Miksa",
+        "year": "2017",
+        "journal-title": "J. Web Semant."
+      },
+      {
+        "issue": "2233",
+        "key": "10.1016/j.compchemeng.2024.108720_b47",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1098/rsta.2021.0300",
+        "article-title": "FAIR data pipeline: provenance-driven data management for traceable scientific workflows",
+        "volume": "380",
+        "author": "Mitchell",
+        "year": "2022",
+        "journal-title": "Philos. Trans. R. Soc. A"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b48",
+        "first-page": "117",
+        "article-title": "The application of Bayesian methods for seeking the extremum",
+        "volume": "2",
+        "author": "Mockus",
+        "year": "1998",
+        "journal-title": "Towards Glob. Optim."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b49",
+        "series-title": "Sustainable data analysis with Snakemake",
+        "author": "Mölder",
+        "year": "2021"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.compchemeng.2024.108720_b50",
+        "doi-asserted-by": "crossref",
+        "first-page": "224",
+        "DOI": "10.1002/elsc.201200021",
+        "article-title": "Consistent development of bioprocesses from microliter cultures to the industrial scale",
+        "volume": "13",
+        "author": "Neubauer",
+        "year": "2013",
+        "journal-title": "Eng. Life Sci."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b51",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/bit.10645",
+        "article-title": "Metabolic load of recombinant protein production: Inhibition of cellular capacities for glucose uptake and respiration after induction of a heterologous gene in escherichia coli",
+        "author": "Neubauer",
+        "year": "2003",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.compchemeng.2024.108720_b52",
+        "doi-asserted-by": "crossref",
+        "first-page": "1195",
+        "DOI": "10.1002/elsc.201600035",
+        "article-title": "Online bioprocess data generation, analysis, and optimization for parallel fed-batch fermentations in milliliter scale",
+        "volume": "17",
+        "author": "Nickel",
+        "year": "2017",
+        "journal-title": "Eng. Life Sci."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b53",
+        "article-title": "PyTorch: An imperative style, high-performance deep learning library",
+        "volume": "vol. 32",
+        "author": "Paszke",
+        "year": "2019"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.compchemeng.2024.108720_b54",
+        "doi-asserted-by": "crossref",
+        "first-page": "846",
+        "DOI": "10.1557/mrc.2019.72",
+        "article-title": "Experiment specification, capture and laboratory automation technology (ESCALATE): a software pipeline for automated chemical experimentation and data management",
+        "volume": "9",
+        "author": "Pendleton",
+        "year": "2019",
+        "journal-title": "MRS Commun."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compchemeng.2024.108720_b55",
+        "doi-asserted-by": "crossref",
+        "first-page": "21",
+        "DOI": "10.1016/j.jbiotec.2003.10.038",
+        "article-title": "Transcription levels of key metabolic genes are the cause for different glucose utilization pathways in E. coli B (BL21) and E. coli K (JM109)",
+        "volume": "109",
+        "author": "Phue",
+        "year": "2004",
+        "journal-title": "J. Biotechnol."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.compchemeng.2024.108720_b56",
+        "doi-asserted-by": "crossref",
+        "first-page": "512",
+        "DOI": "10.1002/bit.20352",
+        "article-title": "Development, parallelization, and automation of a gas-inducing milliliter-scale bioreactor for high-throughput bioprocess design (HTBD)",
+        "volume": "89",
+        "author": "Puskeiler",
+        "year": "2005",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.compchemeng.2024.108720_b57",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/admi.202101987",
+        "article-title": "Enabling modular autonomous feedback-loops in materials science through hierarchical experimental laboratory automation and orchestration",
+        "volume": "9",
+        "author": "Rahmanian",
+        "year": "2022",
+        "journal-title": "Adv. Mater. Interfaces"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b58",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1093/bioadv/vbad102",
+        "article-title": "Genesis-DB: a database for autonomous laboratory systems",
+        "author": "Reder",
+        "year": "2023",
+        "journal-title": "Bioinform. Adv."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b59",
+        "doi-asserted-by": "crossref",
+        "first-page": "341",
+        "DOI": "10.2307/3318418",
+        "article-title": "Exponential convergence of langevin distributions and their discrete approximations",
+        "author": "Roberts",
+        "year": "1996",
+        "journal-title": "Bernoulli"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compchemeng.2024.108720_b60",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0229862",
+        "article-title": "ChemOS: An orchestration software to democratize autonomous discovery",
+        "volume": "15",
+        "author": "Roch",
+        "year": "2020",
+        "journal-title": "PLoS One"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compchemeng.2024.108720_b61",
+        "doi-asserted-by": "crossref",
+        "first-page": "411",
+        "DOI": "10.1002/bit.27980",
+        "article-title": "A transfer learning approach for predictive modeling of bioprocesses using small data",
+        "volume": "119",
+        "author": "Rogers",
+        "year": "2022",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compchemeng.2024.108720_b62",
+        "doi-asserted-by": "crossref",
+        "first-page": "144",
+        "DOI": "10.1186/1475-2859-11-144",
+        "article-title": "An automated workflow for enhancing microbial bioprocess optimization on a novel microbioreactor platform",
+        "volume": "11",
+        "author": "Rohe",
+        "year": "2012",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b63",
+        "doi-asserted-by": "crossref",
+        "first-page": "172",
+        "DOI": "10.3389/fmicb.2014.00172",
+        "article-title": "Recombinant protein expression in Escherichia coli: advances and challenges",
+        "volume": "5",
+        "author": "Rosano",
+        "year": "2014",
+        "journal-title": "Front. Microbiol."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b64",
+        "series-title": "Artificial Intelligence for Science",
+        "first-page": "627",
+        "article-title": "FAIR: Making data AI-ready",
+        "author": "Sansone",
+        "year": "2023"
+      },
+      {
+        "issue": "30",
+        "key": "10.1016/j.compchemeng.2024.108720_b65",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/smll.201900163",
+        "article-title": "Self-assembly toolbox of tailored supramolecular architectures based on an amphiphilic protein library",
+        "volume": "15",
+        "author": "Schreiber",
+        "year": "2019",
+        "journal-title": "Small"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b66",
+        "series-title": "ChemOS 2.0: an orchestration architecture for chemical self-driving laboratories",
+        "author": "Sim",
+        "year": "2023"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compchemeng.2024.108720_b67",
+        "doi-asserted-by": "crossref",
+        "first-page": "439",
+        "DOI": "10.1162/dint_a_00142",
+        "article-title": "A semantic approach to workflow management and reuse for research problem solving",
+        "volume": "4",
+        "author": "Skvortsov",
+        "year": "2022",
+        "journal-title": "Data Intell."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b68",
+        "article-title": "Practical Bayesian optimization of machine learning algorithms",
+        "volume": "25",
+        "author": "Snoek",
+        "year": "2012",
+        "journal-title": "Adv. Neural Inf. Process. Syst."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b69",
+        "series-title": "Gaussian process optimization in the bandit setting: No regret and experimental design",
+        "author": "Srinivas",
+        "year": "2009"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b70",
+        "series-title": "2021 IEEE 17th International Conference on EScience",
+        "first-page": "247",
+        "article-title": "A roadmap to robust science for high-throughput applications: The scientists’ perspective",
+        "author": "Taufer",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b71",
+        "series-title": "Ordinary Differential Equations and Dynamical Systems",
+        "author": "Teschl",
+        "year": "2012"
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b72",
+        "article-title": "Recent advances in fed-batch microscale bioreactor design",
+        "volume": "55",
+        "author": "Teworte",
+        "year": "2021",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "issue": "18",
+        "key": "10.1016/j.compchemeng.2024.108720_b73",
+        "doi-asserted-by": "crossref",
+        "first-page": "126",
+        "DOI": "10.1016/j.ifacol.2018.09.287",
+        "article-title": "Machine-learning for biopharmaceutical batch process monitoring with limited data",
+        "volume": "51",
+        "author": "Tulsyan",
+        "year": "2018",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compchemeng.2024.108720_b74",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/sdata.2016.18",
+        "article-title": "The FAIR guiding principles for scientific data management and stewardship",
+        "volume": "3",
+        "author": "Wilkinson",
+        "year": "2016",
+        "journal-title": "Sci. Data"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compchemeng.2024.108720_b75",
+        "doi-asserted-by": "crossref",
+        "first-page": "42",
+        "DOI": "10.1038/s41524-023-01000-z",
+        "article-title": "Small data machine learning in materials science",
+        "volume": "9",
+        "author": "Xu",
+        "year": "2023",
+        "journal-title": "NPJ Comput. Mater."
+      },
+      {
+        "key": "10.1016/j.compchemeng.2024.108720_b76",
+        "series-title": "The future of fundamental science led by generative closed-loop artificial intelligence",
+        "author": "Zenil",
+        "year": "2023"
+      }
+    ],
+    "container-title": [
+      "Computers &amp; Chemical Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0098135424001388?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0098135424001388?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T20:16:42Z",
+      "timestamp": 1796761002000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0098135424001388"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          8
+        ]
+      ]
+    },
+    "references-count": 76,
+    "alternative-id": [
+      "S0098135424001388"
+    ],
+    "URL": "https://doi.org/10.1016/j.compchemeng.2024.108720",
+    "relation": {},
+    "ISSN": [
+      "0098-1354"
+    ],
+    "issn-type": [
+      {
+        "value": "0098-1354",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          8
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "A workflow management system for reproducible and interoperable high-throughput self-driving experiments",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Computers & Chemical Engineering",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.compchemeng.2024.108720",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2024 The Authors. Published by Elsevier Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "108720"
+  }
+}

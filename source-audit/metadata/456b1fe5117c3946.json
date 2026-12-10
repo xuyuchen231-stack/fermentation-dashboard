@@ -1,0 +1,686 @@
+{
+  "doi": "10.3389/fbioe.2022.942304",
+  "api_url": "https://api.crossref.org/works/10.3389%2Ffbioe.2022.942304",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          25
+        ]
+      ],
+      "date-time": "2026-09-25T15:38:31Z",
+      "timestamp": 1790350711422,
+      "version": "4.1.0"
+    },
+    "reference-count": 42,
+    "publisher": "Frontiers Media SA",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2022,
+              7,
+              22
+            ]
+          ],
+          "date-time": "2022-07-22T00:00:00Z",
+          "timestamp": 1658448000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "frontiersin.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Front. Bioeng. Biotechnol."
+    ],
+    "abstract": "<jats:p>Production of 3-hydroxypropionic acid (3-HP) in <jats:italic>Pichia pastoris</jats:italic> (<jats:italic>syn. Komagataella phaffii</jats:italic>) <jats:italic>via</jats:italic> the malonyl-CoA pathway has been recently demonstrated using glycerol as a carbon source, but the reported metrics were not commercially relevant. The flux through the heterologous pathway from malonyl-CoA to 3-HP was hypothesized as the main bottleneck. In the present study, different metabolic engineering approaches have been combined to improve the productivity of the original 3-HP producing strains. To do so, an additional copy of the gene encoding for the potential rate-limiting step of the pathway, i.e., the C-terminal domain of the malonyl-CoA reductase, was introduced. In addition, a variant of the endogenous acetyl-CoA carboxylase (<jats:italic>ACC1</jats:italic><jats:sup><jats:italic>S1132A</jats:italic></jats:sup>) was overexpressed with the aim to increase the delivery of malonyl-CoA. Furthermore, the genes encoding for the pyruvate decarboxylase, aldehyde dehydrogenase and acetyl-CoA synthase, respectively, were overexpressed to enhance conversion of pyruvate into cytosolic acetyl-CoA, and the main gene responsible for the production of the by-product D-arabitol was deleted. Three different screening conditions were used to classify the performance of the different strains: 24-deep-well plates batch cultures, small-scale cultures in falcon tubes using FeedBeads® (i.e., slow release of glycerol over time), and mini bioreactor batch cultures. The best two strains from the FeedBeads® screening, PpHP8 and PpHP18, were tested in bioreactor fed-batch cultures using a pre-fixed exponentially increasing feeding rate. The strain PpHP18 produced up to 37.05 g L<jats:sup>−1</jats:sup> of 3-HP at 0.712 g L<jats:sup>−1</jats:sup> h<jats:sup>−1</jats:sup> with a final product yield on glycerol of 0.194 Cmol<jats:sup>−1</jats:sup> in fed-batch cultures. Remarkably, PpHP18 did not rank among the 2-top producer strains in small scale batch cultivations in deep-well plates and mini bioreactors, highlighting the importance of multiplexed screening conditions for adequate assessment of metabolic engineering strategies. These results represent a 50% increase in the product yield and final concentration, as well as over 30% increase in volumetric productivity compared to the previously obtained metrics for <jats:italic>P. pastoris</jats:italic>. Overall, the combination of glycerol as carbon source and a metabolically engineered <jats:italic>P. pastoris</jats:italic> strain resulted in the highest 3-HP concentration and productivity reported so far in yeast.</jats:p>",
+    "DOI": "10.3389/fbioe.2022.942304",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2022,
+          7,
+          22
+        ]
+      ],
+      "date-time": "2022-07-22T10:53:20Z",
+      "timestamp": 1658487200000
+    },
+    "update-policy": "https://doi.org/10.3389/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 18,
+    "title": [
+      "Combining Metabolic Engineering and Multiplexed Screening Methods for 3-Hydroxypropionic Acid Production in Pichia pastoris"
+    ],
+    "prefix": "10.3389",
+    "volume": "10",
+    "author": [
+      {
+        "given": "Albert",
+        "family": "Fina",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephanie",
+        "family": "Heux",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joan",
+        "family": "Albiol",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pau",
+        "family": "Ferrer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1965",
+    "published-online": {
+      "date-parts": [
+        [
+          2022,
+          7,
+          22
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "B1",
+        "doi-asserted-by": "publisher",
+        "first-page": "128",
+        "DOI": "10.1186/1475-2859-12-128",
+        "article-title": "Can Too Many Copies Spoil the Broth?",
+        "volume": "12",
+        "author": "Aw",
+        "year": "2013",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "key": "B2",
+        "doi-asserted-by": "publisher",
+        "first-page": "218",
+        "DOI": "10.1186/1471-2164-12-218",
+        "article-title": "The Impact of Oxygen on the Transcriptome of Recombinant S. cerevisiae and P. pastoris - A Comparative Analysis",
+        "volume": "12",
+        "author": "Baumann",
+        "year": "2011",
+        "journal-title": "BMC Genomics"
+      },
+      {
+        "key": "B3",
+        "doi-asserted-by": "publisher",
+        "first-page": "57",
+        "DOI": "10.1016/j.ymben.2014.10.003",
+        "article-title": "Establishing a Synthetic Pathway for High-Level Production of 3-hydroxypropionic Acid in Saccharomyces cerevisiae via β-alanine",
+        "volume": "27",
+        "author": "Borodina",
+        "year": "2015",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "B4",
+        "doi-asserted-by": "publisher",
+        "first-page": "1542",
+        "DOI": "10.1002/bit.25916",
+        "article-title": "Droplet Digital PCR-Aided Screening and Characterization of Pichia pastoris multiple Gene Copy Strains",
+        "volume": "113",
+        "author": "Cámara",
+        "year": "2016",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "B5",
+        "doi-asserted-by": "publisher",
+        "first-page": "964",
+        "DOI": "10.1002/jctb.5845",
+        "article-title": "Towards an In Situ Product Recovery of Bio-Based 3-hydroxypropionic Acid: Influence of Bioconversion Broth Components on Membrane-Assisted Reactive Extraction",
+        "volume": "94",
+        "author": "Chemarin",
+        "year": "2019",
+        "journal-title": "J. Chem. Technol. Biotechnol."
+      },
+      {
+        "key": "B6",
+        "doi-asserted-by": "publisher",
+        "first-page": "47",
+        "DOI": "10.3389/fmicb.2018.00047",
+        "article-title": "Screening Phosphorylation Site Mutations in Yeast Acetyl-CoA Carboxylase Using Malonyl-CoA Sensor to Improve Malonyl-CoA-Derived Product",
+        "volume": "9",
+        "author": "Chen",
+        "year": "2018",
+        "journal-title": "Front. Microbiol."
+      },
+      {
+        "key": "B7",
+        "doi-asserted-by": "publisher",
+        "first-page": "104",
+        "DOI": "10.1016/j.ymben.2014.01.005",
+        "article-title": "Coupled Incremental Precursor and Co-factor Supply Improves 3-hydroxypropionic Acid Production in Saccharomyces cerevisiae",
+        "volume": "22",
+        "author": "Chen",
+        "year": "2014",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "B8",
+        "doi-asserted-by": "publisher",
+        "first-page": "56",
+        "DOI": "10.1016/j.jbiotec.2014.07.430",
+        "article-title": "Improving Polyketide and Fatty Acid Synthesis by Engineering of the Yeast Acetyl-CoA Carboxylase",
+        "volume": "187",
+        "author": "Choi",
+        "year": "2014",
+        "journal-title": "J. Biotechnol."
+      },
+      {
+        "key": "B9",
+        "doi-asserted-by": "publisher",
+        "first-page": "905",
+        "DOI": "10.1038/nbt0893-905",
+        "article-title": "Recent Advances in the Expression of Foreign Genes in Pichia pastoris",
+        "volume": "11",
+        "author": "Cregg",
+        "year": "1993",
+        "journal-title": "Nat. Biotechnol."
+      },
+      {
+        "key": "B10",
+        "doi-asserted-by": "publisher",
+        "first-page": "1207",
+        "DOI": "10.1016/j.biotechadv.2018.03.020",
+        "article-title": "Process Engineering for Microbial Production of 3-Hydroxypropionic Acid",
+        "volume": "36",
+        "author": "de Fouchécour",
+        "year": "2018",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "B11",
+        "doi-asserted-by": "publisher",
+        "first-page": "1624",
+        "DOI": "10.1039/c1gc15052a",
+        "article-title": "A Green Approach to Chemical Building Blocks. The Case of 3-Hydroxypropanoic Acid",
+        "volume": "13",
+        "author": "della Pina",
+        "year": "2011",
+        "journal-title": "Green Chem."
+      },
+      {
+        "key": "B12",
+        "doi-asserted-by": "publisher",
+        "first-page": "4917",
+        "DOI": "10.1038/s41467-018-07412-6",
+        "article-title": "Metabolic Engineering of Escherichia coli for De Novo Biosynthesis of Vitamin B12",
+        "volume": "9",
+        "author": "Fang",
+        "year": "2018",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "B13",
+        "doi-asserted-by": "publisher",
+        "first-page": "1671",
+        "DOI": "10.1111/1751-7915.13833",
+        "article-title": "Benchmarking Recombinant Pichia pastoris For 3‐Hydroxypropionic Acid Production from Glycerol",
+        "volume": "14",
+        "author": "Fina",
+        "year": "2021",
+        "journal-title": "Microb. Biotechnol."
+      },
+      {
+        "key": "B14",
+        "doi-asserted-by": "publisher",
+        "first-page": "172",
+        "DOI": "10.1016/j.bej.2013.07.013",
+        "article-title": "Fed-Batch Operational Strategies for Recombinant fab Production with Pichia pastoris Using the Constitutive GAP Promoter",
+        "volume": "79",
+        "author": "Garcia-Ortega",
+        "year": "2013",
+        "journal-title": "Biochem. Eng. J."
+      },
+      {
+        "key": "B15",
+        "doi-asserted-by": "publisher",
+        "first-page": "211",
+        "DOI": "10.1007/978-1-4939-9024-5_9",
+        "article-title": "CRISPR/Cas9-Mediated Homology-Directed Genome Editing in Pichia pastoris",
+        "volume": "1923",
+        "author": "Gassler",
+        "year": "2019",
+        "journal-title": "Methods Mol. Biol."
+      },
+      {
+        "key": "B16",
+        "doi-asserted-by": "publisher",
+        "first-page": "6946",
+        "DOI": "10.1016/s0021-9258(19)44677-2",
+        "article-title": "Regulation of The Activity of Acetyl Coenzyme A Carboxylase By Palmitoyl Coenzyme A and Citrate",
+        "volume": "247",
+        "author": "Goodridge",
+        "year": "1972",
+        "journal-title": "J. Biol. Chem."
+      },
+      {
+        "key": "B17",
+        "doi-asserted-by": "publisher",
+        "first-page": "8",
+        "DOI": "10.1016/j.ymben.2014.06.001",
+        "article-title": "A Novel Platform for Automated High-Throughput Fluxome Profiling of Metabolic Variants",
+        "volume": "25",
+        "author": "Heux",
+        "year": "2014",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "B18",
+        "doi-asserted-by": "publisher",
+        "first-page": "11196",
+        "DOI": "10.1038/ncomms11196",
+        "article-title": "The Dynamic Organization of Fungal Acetyl-Coa Carboxylase",
+        "volume": "7",
+        "author": "Hunkeler",
+        "year": "2016",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "B19",
+        "doi-asserted-by": "publisher",
+        "first-page": "124",
+        "DOI": "10.3389/fbioe.2019.00124",
+        "article-title": "Production of 3-Hydroxypropanoic Acid from Glycerol by Metabolically Engineered Bacteria",
+        "volume": "7",
+        "author": "Jers",
+        "year": "2019",
+        "journal-title": "Front. Bioeng. Biotechnol."
+      },
+      {
+        "key": "B20",
+        "doi-asserted-by": "publisher",
+        "first-page": "2185",
+        "DOI": "10.3389/fmicb.2018.02185",
+        "article-title": "Metabolic Engineering of Yeast for the Production of 3-Hydroxypropionic Acid",
+        "volume": "9",
+        "author": "Ji",
+        "year": "2018",
+        "journal-title": "Front. Microbiol."
+      },
+      {
+        "key": "B21",
+        "doi-asserted-by": "publisher",
+        "first-page": "57",
+        "DOI": "10.1016/j.ymben.2014.09.004",
+        "article-title": "Evolution Reveals A Glutathione-Dependent Mechanism of 3-Hydroxypropionic Acid Tolerance",
+        "volume": "26",
+        "author": "Kildegaard",
+        "year": "2014",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "B22",
+        "doi-asserted-by": "publisher",
+        "first-page": "53",
+        "DOI": "10.1186/s12934-016-0451-5",
+        "article-title": "Engineering and Systems-Level Analysis of Saccharomyces cerevisiae For Production of 3-Hydroxypropionic Acid Via Malonyl-Coa Reductase-Dependent Pathway",
+        "volume": "15",
+        "author": "Kildegaard",
+        "year": "2016",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "key": "B23",
+        "doi-asserted-by": "publisher",
+        "first-page": "2139",
+        "DOI": "10.1002/bit.27344",
+        "article-title": "High‐Level Production of 3‐Hydroxypropionic Acid From Glycerol as a Sole Carbon Source Using Metabolically Engineered Escherichia coli",
+        "volume": "117",
+        "author": "Kim",
+        "year": "2020",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "B24",
+        "doi-asserted-by": "publisher",
+        "first-page": "945",
+        "DOI": "10.1016/j.biotechadv.2013.02.008",
+        "article-title": "Recent Advances in Biological Production of 3-Hydroxypropionic Acid",
+        "volume": "31",
+        "author": "Kumar",
+        "year": "2013",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "B42",
+        "doi-asserted-by": "publisher",
+        "first-page": "275",
+        "DOI": "10.1016/j.ymben.2019.05.001",
+        "article-title": "Engineered Ethanol-Driven Biosynthetic System for Improving Production of Acetyl-CoA Derived Drugs in Crabtree-Negative Yeast",
+        "volume": "54",
+        "author": "Liu",
+        "year": "2019",
+        "journal-title": "Metab Eng."
+      },
+      {
+        "key": "B25",
+        "doi-asserted-by": "publisher",
+        "first-page": "144",
+        "DOI": "10.1016/j.biortech.2016.03.042",
+        "article-title": "Value-Added Processing of Crude Glycerol into Chemicals and Polymers",
+        "volume": "215",
+        "author": "Luo",
+        "year": "2016",
+        "journal-title": "Bioresour. Technol."
+      },
+      {
+        "key": "B26",
+        "doi-asserted-by": "publisher",
+        "first-page": "245",
+        "DOI": "10.1016/j.ymben.2004.05.001",
+        "article-title": "Microbial Export of Lactic and 3-Hydroxypropanoic Acid: Implications for Industrial Fermentation Processes",
+        "volume": "6",
+        "author": "Maris",
+        "year": "2004",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "B27",
+        "doi-asserted-by": "publisher",
+        "first-page": "1260",
+        "DOI": "10.1111/j.1567-1364.2009.00561.x",
+        "article-title": "Directed Gene Copy Number Amplification in Pichia pastoris by Vector Integration into the Ribosomal DNA Locus",
+        "volume": "9",
+        "author": "Marx",
+        "year": "2009",
+        "journal-title": "FEMS Yeast Res."
+      },
+      {
+        "key": "B28",
+        "doi-asserted-by": "publisher",
+        "first-page": "37",
+        "DOI": "10.1186/1475-2859-5-37",
+        "article-title": "Versatile Modeling and Optimization of Fed Batch Processes for the Production of Secreted Heterologous Proteins with Pichia pastoris",
+        "volume": "5",
+        "author": "Maurer",
+        "year": "2006",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "key": "B29",
+        "doi-asserted-by": "publisher",
+        "first-page": "248",
+        "DOI": "10.3390/fermentation7040248",
+        "article-title": "Current Progress in Production of Building-Block Organic Acids by Consolidated Bioprocessing of Lignocellulose",
+        "volume": "7",
+        "author": "Mazzoli",
+        "year": "2021",
+        "journal-title": "Fermentation"
+      },
+      {
+        "key": "B37",
+        "doi-asserted-by": "publisher",
+        "first-page": "781",
+        "DOI": "10.3390/microorganisms8050781",
+        "article-title": "Evaluation of Product Distribution in Chemostat and Batch Fermentation in Lactic Acid-Producing Komagataella phaffii Strains Utilizing Glycerol as Substrate",
+        "volume": "8",
+        "author": "Melo",
+        "year": "2020",
+        "journal-title": "Microorganisms"
+      },
+      {
+        "key": "B30",
+        "doi-asserted-by": "publisher",
+        "first-page": "e00768",
+        "DOI": "10.1128/AEM.00768-19",
+        "article-title": "Chemical and Metabolic Controls on Dihydroxyacetone Metabolism Lead To Suboptimal Growth of Escherichia coli",
+        "volume": "85",
+        "author": "Peiro",
+        "year": "2019",
+        "journal-title": "Appl. Environ. Microbiol."
+      },
+      {
+        "key": "B31",
+        "doi-asserted-by": "publisher",
+        "first-page": "779",
+        "DOI": "10.1016/j.csbj.2022.01.020",
+        "article-title": "Expression of Yarrowia lipolytica Acetyl-CoA Carboxylase in Saccharomyces cerevisiae and its Effect on In-Vivo Accumulation of Malonyl-CoA",
+        "volume": "20",
+        "author": "Pereira",
+        "year": "2022",
+        "journal-title": "Comput. Struct. Biotechnol. J."
+      },
+      {
+        "key": "B32",
+        "doi-asserted-by": "publisher",
+        "first-page": "123",
+        "DOI": "10.1186/s12918-017-0492-3",
+        "article-title": "GoldenPiCS: A Golden Gate-Derived Modular Cloning System for Applied Synthetic Biology in the Yeast Pichia pastoris",
+        "volume": "11",
+        "author": "Prielhofer",
+        "year": "2017",
+        "journal-title": "BMC Syst. Biol."
+      },
+      {
+        "key": "B33",
+        "doi-asserted-by": "publisher",
+        "first-page": "56",
+        "DOI": "10.1016/j.ymben.2015.02.005",
+        "article-title": "Engineering Lipid Overproduction in the Oleaginous Yeast Yarrowia lipolytica",
+        "volume": "29",
+        "author": "Qiao",
+        "year": "2015",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "B34",
+        "doi-asserted-by": "publisher",
+        "first-page": "e01130",
+        "DOI": "10.1128/mBio.01130-14",
+        "article-title": "Improving Production of Malonyl Coenzyme A-Derived Metabolites by Abolishing Snf1-Dependent Regulation of Acc1",
+        "volume": "5",
+        "author": "Shi",
+        "year": "2014",
+        "journal-title": "mBio"
+      },
+      {
+        "key": "B35",
+        "doi-asserted-by": "publisher",
+        "first-page": "160",
+        "DOI": "10.1016/j.ymben.2006.10.005",
+        "article-title": "Engineering of the Pyruvate Dehydrogenase Bypass in Saccharomyces cerevisiae For High-Level Production of Isoprenoids",
+        "volume": "9",
+        "author": "Shiba",
+        "year": "2007",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "B36",
+        "doi-asserted-by": "publisher",
+        "first-page": "176",
+        "DOI": "10.1186/s12934-018-1025-5",
+        "article-title": "Enhancing 3-Hydroxypropionic Acid Production in Combination With Sugar Supply Engineering by Cell Surface-Display and Metabolic Engineering of Schizosaccharomyces pombe",
+        "volume": "17",
+        "author": "Takayama",
+        "year": "2018",
+        "journal-title": "Microb. Cell Fact."
+      },
+      {
+        "key": "B38",
+        "doi-asserted-by": "publisher",
+        "first-page": "1059",
+        "DOI": "10.1021/acssynbio.9b00378",
+        "article-title": "A Synthetic Malonyl-Coa Metabolic Oscillator in Komagataella phaffii",
+        "volume": "9",
+        "author": "Wen",
+        "year": "2020",
+        "journal-title": "ACS Synth. Biol."
+      },
+      {
+        "key": "B39",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.2172/15008859",
+        "volume-title": "Top Value Added Chemicals from Biomass Volume I - Results of Screening for Potential Candidates from Sugars and Synthesis Gas",
+        "author": "Werpy",
+        "year": "2004"
+      },
+      {
+        "key": "B40",
+        "doi-asserted-by": "publisher",
+        "first-page": "1087",
+        "DOI": "10.1002/(sici)1097-0061(199908)15:11<1087::aid-yea436>3.0.co;2-f",
+        "article-title": "High-Yield Secretion of Recombinant Gelatins By Pichia pastoris",
+        "volume": "15",
+        "author": "Werten",
+        "year": "1999",
+        "journal-title": "Yeast"
+      },
+      {
+        "key": "B41",
+        "doi-asserted-by": "publisher",
+        "first-page": "4017",
+        "DOI": "10.1007/s00253-019-09772-5",
+        "article-title": "Exploiting Tandem Repetitive Promoters for High-Level Production of 3-Hydroxypropionic Acid",
+        "volume": "103",
+        "author": "Zhao",
+        "year": "2019",
+        "journal-title": "Appl. Microbiol. Biotechnol."
+      }
+    ],
+    "updated-by": [
+      {
+        "DOI": "10.3389/fbioe.2022.1003012",
+        "type": "corrigendum",
+        "label": "Corrigendum",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2022,
+              9,
+              30
+            ]
+          ],
+          "date-time": "2022-09-30T00:00:00Z",
+          "timestamp": 1664496000000
+        }
+      }
+    ],
+    "container-title": [
+      "Frontiers in Bioengineering and Biotechnology"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "https://www.frontiersin.org/articles/10.3389/fbioe.2022.942304/full",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          30
+        ]
+      ],
+      "date-time": "2022-09-30T12:30:50Z",
+      "timestamp": 1664541050000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.frontiersin.org/articles/10.3389/fbioe.2022.942304/full"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          7,
+          22
+        ]
+      ]
+    },
+    "references-count": 42,
+    "alternative-id": [
+      "10.3389/fbioe.2022.942304"
+    ],
+    "URL": "https://doi.org/10.3389/fbioe.2022.942304",
+    "relation": {
+      "corrigendum": [
+        {
+          "id-type": "doi",
+          "id": "10.3389/fbioe.2022.1003012",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "2296-4185"
+    ],
+    "issn-type": [
+      {
+        "value": "2296-4185",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          7,
+          22
+        ]
+      ]
+    },
+    "article-number": "942304"
+  }
+}

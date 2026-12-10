@@ -1,0 +1,176 @@
+{
+  "doi": "10.14279/depositonce-24508",
+  "api_url": "https://api.datacite.org/dois/10.14279%2Fdepositonce-24508",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.14279/depositonce-24508",
+    "prefix": "10.14279",
+    "suffix": "depositonce-24508",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "Schröder-Kleeberg, Fabian",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Zoellkau, Markus",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Glaser, Markus",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Brunner, Markus",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Bosch, Christian",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Cruz Bournazou, Mariano Nicolas",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Neubauer, Peter",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "lang": "en",
+        "title": "Modelling of Escherichia coli Batch and Fed-Batch processes in semi-defined yeast extract media"
+      }
+    ],
+    "publisher": "Technische Universität Berlin",
+    "container": {},
+    "publicationYear": 2025,
+    "subjects": [
+      {
+        "lang": "de",
+        "subject": "620 Ingenieurwissenschaften und zugeordnete Tätigkeiten",
+        "subjectScheme": "ddc"
+      },
+      {
+        "lang": "en",
+        "subject": "escherichia coli",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "en",
+        "subject": "bioprocess development",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "en",
+        "subject": "yeast extract",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "en",
+        "subject": "semi-defined media",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "en",
+        "subject": "mechanistic Model",
+        "subjectScheme": "other"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Technische Universität Berlin",
+        "contributorType": "DataManager",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Technische Universität Berlin",
+        "contributorType": "HostingInstitution",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "dates": [
+      {
+        "date": "2025-10-06",
+        "dateType": "Accepted"
+      },
+      {
+        "date": "2025-10-06",
+        "dateType": "Available"
+      },
+      {
+        "date": "2025",
+        "dateType": "Issued"
+      }
+    ],
+    "language": "en",
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Generic Research Data",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "description": "Model-based approaches provide increasingly advanced opportunities for optimizing and accelerating bioprocess development. However, to accurately capture the complexity of biotechnological processes, continuous refinement of suitable models remains essential. A crucial gap in this field has been the lack of suitable model for describing Escherichia coli growth in cultivation media containing yeast extract, while accounting for key bioprocess parameters such as biomass, substrate, acetate, and oxygen. To address this, a published mechanistic macro-kinetic model for E. coli was extended with a set of mathematical equations that describe key aspects of the uptake of yeast extract. The underlying macro-kinetic approach is based on the utilization of amino acids in E. coli, where growth is primarily influenced by two distinct classes of amino acids. Using fed-batch cultivation data from an E. coli K-12 strain supplemented with yeast extract, it was demonstrated that the proposed model extensions were essential for accurately representing the bioprocess. This approach was further validated through fitting the model on cultivation data from five different yeast extracts sourced from various manufacturers. Additionally, the model enabled reliable predictions of growth dynamics across a range of yeast extract concentrations up to 20 g L−1. Further differentiation of the data into batch and fed-batch revealed that for less complex datasets, such as those obtained from a batch phase, a simplified model can be sufficient. Due to its modular structure, the developed model provides the necessary flexibility to serve as a tool for the development, optimization, and control of E. coli cultivations with and without yeast extract.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6ZHNwYWNlPSJodHRwOi8vd3d3LmRzcGFjZS5vcmcveG1sbnMvZHNwYWNlL2RpbSIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMTQyNzkvREVQT1NJVE9OQ0UtMjQ1MDg8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5TY2hyw7ZkZXItS2xlZWJlcmcsIEZhYmlhbjwvY3JlYXRvck5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPlpvZWxsa2F1LCBNYXJrdXM8L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5HbGFzZXIsIE1hcmt1czwvY3JlYXRvck5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkJydW5uZXIsIE1hcmt1czwvY3JlYXRvck5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkJvc2NoLCBDaHJpc3RpYW48L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5DcnV6IEJvdXJuYXpvdSwgTWFyaWFubyBOaWNvbGFzPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+TmV1YmF1ZXIsIFBldGVyPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGUgeG1sOmxhbmc9ImVuIj5Nb2RlbGxpbmcgb2YgRXNjaGVyaWNoaWEgY29saSBCYXRjaCBhbmQgRmVkLUJhdGNoIHByb2Nlc3NlcyBpbiBzZW1pLWRlZmluZWQgeWVhc3QgZXh0cmFjdCBtZWRpYTwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlciBwdWJsaXNoZXJJZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDN2NGdqZjQwIiBwdWJsaXNoZXJJZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnLyI+VGVjaG5pc2NoZSBVbml2ZXJzaXTDpHQgQmVybGluPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI1PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImRlIiBzdWJqZWN0U2NoZW1lPSJkZGMiPjYyMCBJbmdlbmlldXJ3aXNzZW5zY2hhZnRlbiB1bmQgenVnZW9yZG5ldGUgVMOkdGlna2VpdGVuPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJvdGhlciI+ZXNjaGVyaWNoaWEgY29saTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0ib3RoZXIiPmJpb3Byb2Nlc3MgZGV2ZWxvcG1lbnQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9Im90aGVyIj55ZWFzdCBleHRyYWN0PC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJvdGhlciI+c2VtaS1kZWZpbmVkIG1lZGlhPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJvdGhlciI+bWVjaGFuaXN0aWMgTW9kZWw8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8Y29udHJpYnV0b3JzPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iRGF0YU1hbmFnZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPlRlY2huaXNjaGUgVW5pdmVyc2l0w6R0IEJlcmxpbjwvY29udHJpYnV0b3JOYW1lPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9Ikhvc3RpbmdJbnN0aXR1dGlvbiI+CiAgICAgIDxjb250cmlidXRvck5hbWU+VGVjaG5pc2NoZSBVbml2ZXJzaXTDpHQgQmVybGluPC9jb250cmlidXRvck5hbWU+CiAgICA8L2NvbnRyaWJ1dG9yPgogIDwvY29udHJpYnV0b3JzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJBY2NlcHRlZCI+MjAyNS0xMC0wNjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiPjIwMjUtMTAtMDY8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iSXNzdWVkIj4yMDI1PC9kYXRlPgogIDwvZGF0ZXM+CiAgPGxhbmd1YWdlPmVuPC9sYW5ndWFnZT4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkdlbmVyaWMgUmVzZWFyY2ggRGF0YTwvcmVzb3VyY2VUeXBlPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJ1cmkiPmh0dHBzOi8vZGVwb3NpdG9uY2UudHUtYmVybGluLmRlL2hhbmRsZS8xMTMwMy8yNTY4NDwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIi8+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24geG1sOmxhbmc9ImVuIiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5Nb2RlbC1iYXNlZCBhcHByb2FjaGVzIHByb3ZpZGUgaW5jcmVhc2luZ2x5IGFkdmFuY2VkIG9wcG9ydHVuaXRpZXMgZm9yIG9wdGltaXppbmcgYW5kIGFjY2VsZXJhdGluZyBiaW9wcm9jZXNzIGRldmVsb3BtZW50LiBIb3dldmVyLCB0byBhY2N1cmF0ZWx5IGNhcHR1cmUgdGhlIGNvbXBsZXhpdHkgb2YgYmlvdGVjaG5vbG9naWNhbCBwcm9jZXNzZXMsIGNvbnRpbnVvdXMgcmVmaW5lbWVudCBvZiBzdWl0YWJsZSBtb2RlbHMgcmVtYWlucyBlc3NlbnRpYWwuIEEgY3J1Y2lhbCBnYXAgaW4gdGhpcyBmaWVsZCBoYXMgYmVlbiB0aGUgbGFjayBvZiBzdWl0YWJsZSBtb2RlbCBmb3IgZGVzY3JpYmluZyBFc2NoZXJpY2hpYSBjb2xpIGdyb3d0aCBpbiBjdWx0aXZhdGlvbiBtZWRpYSBjb250YWluaW5nIHllYXN0IGV4dHJhY3QsIHdoaWxlIGFjY291bnRpbmcgZm9yIGtleSBiaW9wcm9jZXNzIHBhcmFtZXRlcnMgc3VjaCBhcyBiaW9tYXNzLCBzdWJzdHJhdGUsIGFjZXRhdGUsIGFuZCBveHlnZW4uIFRvIGFkZHJlc3MgdGhpcywgYSBwdWJsaXNoZWQgbWVjaGFuaXN0aWMgbWFjcm8ta2luZXRpYyBtb2RlbCBmb3IgRS4gY29saSB3YXMgZXh0ZW5kZWQgd2l0aCBhIHNldCBvZiBtYXRoZW1hdGljYWwgZXF1YXRpb25zIHRoYXQgZGVzY3JpYmUga2V5IGFzcGVjdHMgb2YgdGhlIHVwdGFrZSBvZiB5ZWFzdCBleHRyYWN0LiBUaGUgdW5kZXJseWluZyBtYWNyby1raW5ldGljIGFwcHJvYWNoIGlzIGJhc2VkIG9uIHRoZSB1dGlsaXphdGlvbiBvZiBhbWlubyBhY2lkcyBpbiBFLiBjb2xpLCB3aGVyZSBncm93dGggaXMgcHJpbWFyaWx5IGluZmx1ZW5jZWQgYnkgdHdvIGRpc3RpbmN0IGNsYXNzZXMgb2YgYW1pbm8gYWNpZHMuIFVzaW5nIGZlZC1iYXRjaCBjdWx0aXZhdGlvbiBkYXRhIGZyb20gYW4gRS4gY29saSBLLTEyIHN0cmFpbiBzdXBwbGVtZW50ZWQgd2l0aCB5ZWFzdCBleHRyYWN0LCBpdCB3YXMgZGVtb25zdHJhdGVkIHRoYXQgdGhlIHByb3Bvc2VkIG1vZGVsIGV4dGVuc2lvbnMgd2VyZSBlc3NlbnRpYWwgZm9yIGFjY3VyYXRlbHkgcmVwcmVzZW50aW5nIHRoZSBiaW9wcm9jZXNzLiBUaGlzIGFwcHJvYWNoIHdhcyBmdXJ0aGVyIHZhbGlkYXRlZCB0aHJvdWdoIGZpdHRpbmcgdGhlIG1vZGVsIG9uIGN1bHRpdmF0aW9uIGRhdGEgZnJvbSBmaXZlIGRpZmZlcmVudCB5ZWFzdCBleHRyYWN0cyBzb3VyY2VkIGZyb20gdmFyaW91cyBtYW51ZmFjdHVyZXJzLiBBZGRpdGlvbmFsbHksIHRoZSBtb2RlbCBlbmFibGVkIHJlbGlhYmxlIHByZWRpY3Rpb25zIG9mIGdyb3d0aCBkeW5hbWljcyBhY3Jvc3MgYSByYW5nZSBvZiB5ZWFzdCBleHRyYWN0IGNvbmNlbnRyYXRpb25zIHVwIHRvIDIwIGcgTOKIkjEuIEZ1cnRoZXIgZGlmZmVyZW50aWF0aW9uIG9mIHRoZSBkYXRhIGludG8gYmF0Y2ggYW5kIGZlZC1iYXRjaCByZXZlYWxlZCB0aGF0IGZvciBsZXNzIGNvbXBsZXggZGF0YXNldHMsIHN1Y2ggYXMgdGhvc2Ugb2J0YWluZWQgZnJvbSBhIGJhdGNoIHBoYXNlLCBhIHNpbXBsaWZpZWQgbW9kZWwgY2FuIGJlIHN1ZmZpY2llbnQuIER1ZSB0byBpdHMgbW9kdWxhciBzdHJ1Y3R1cmUsIHRoZSBkZXZlbG9wZWQgbW9kZWwgcHJvdmlkZXMgdGhlIG5lY2Vzc2FyeSBmbGV4aWJpbGl0eSB0byBzZXJ2ZSBhcyBhIHRvb2wgZm9yIHRoZSBkZXZlbG9wbWVudCwgb3B0aW1pemF0aW9uLCBhbmQgY29udHJvbCBvZiBFLiBjb2xpIGN1bHRpdmF0aW9ucyB3aXRoIGFuZCB3aXRob3V0IHllYXN0IGV4dHJhY3QuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+    "url": "https://depositonce.tu-berlin.de/handle/11303/25684",
+    "contentUrl": null,
+    "metadataVersion": 3,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "viewsOverTime": [],
+    "downloadCount": 0,
+    "downloadsOverTime": [],
+    "referenceCount": 0,
+    "citationCount": 0,
+    "citationsOverTime": [],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2025-10-06T11:45:10.000Z",
+    "registered": "2025-10-06T11:45:24.000Z",
+    "published": "2025",
+    "updated": "2026-12-09T16:57:32.000Z"
+  }
+}

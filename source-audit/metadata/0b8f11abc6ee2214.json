@@ -1,0 +1,206 @@
+{
+  "doi": "10.14279/depositonce-19528",
+  "api_url": "https://api.datacite.org/dois/10.14279%2Fdepositonce-19528",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.14279/depositonce-19528",
+    "prefix": "10.14279",
+    "suffix": "depositonce-19528",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "Kaspersetz, Lucas",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Mione, Federico Martin",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Luna, Martin F.",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Aizpuru, Judit",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Scholz, Randolf",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Borisyak, Maxim",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Schermeyer, Marie-Therese",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Martinez, Ernesto Carlos",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Neubauer, Peter",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Cruz Bournazou, Mariano Nicolas",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "lang": "en",
+        "title": "Data: A workflow management system for reproducible and interoperable high throughput self-driving experiments"
+      }
+    ],
+    "publisher": "Technische Universität Berlin",
+    "container": {},
+    "publicationYear": 2024,
+    "subjects": [
+      {
+        "lang": "de",
+        "subject": "579 Mikroorganismen, Pilze, Algen",
+        "subjectScheme": "ddc"
+      },
+      {
+        "lang": "en",
+        "subject": "E. coli",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "en",
+        "subject": "fed-batch",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "en",
+        "subject": "high-throughput",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "en",
+        "subject": "elastin-like protein",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "en",
+        "subject": "workflow automation",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "en",
+        "subject": "e. coli",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "de",
+        "subject": "Futtermischung",
+        "subjectScheme": "other"
+      },
+      {
+        "lang": "de",
+        "subject": "Automatisierung",
+        "subjectScheme": "other"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Technische Universität Berlin",
+        "contributorType": "DataManager",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Technische Universität Berlin",
+        "contributorType": "HostingInstitution",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "dates": [
+      {
+        "date": "2024-01-25",
+        "dateType": "Accepted"
+      },
+      {
+        "date": "2024-01-25",
+        "dateType": "Available"
+      },
+      {
+        "date": "2024-01-09",
+        "dateType": "Issued"
+      }
+    ],
+    "language": "en",
+    "types": {
+      "ris": "GEN",
+      "bibtex": "misc",
+      "citeproc": "article",
+      "schemaOrg": "CreativeWork",
+      "resourceType": "Tabular Data",
+      "resourceTypeGeneral": "Other"
+    },
+    "relatedIdentifiers": [],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "description": "This work contains experimental data for 24 parallel E. coli fed-batch cultivations producing recombinant elastin-like proteins. This data belongs to the publication \"A workflow management system for reproducible and interoperable high throughput self-driving experiments\". The paper presents the design and deployment of workflow management systems in a robotic high throughput cultivation facility. As a proof of concept, we successfully managed three different computational workflows simultaneously for the online re-design of feeding rates in 24 parallel E. coli fed-batch cultivations producing ELP.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6ZHNwYWNlPSJodHRwOi8vd3d3LmRzcGFjZS5vcmcveG1sbnMvZHNwYWNlL2RpbSIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMTQyNzkvREVQT1NJVE9OQ0UtMTk1Mjg8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5LYXNwZXJzZXR6LCBMdWNhczwvY3JlYXRvck5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPk1pb25lLCBGZWRlcmljbyBNYXJ0aW48L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5MdW5hLCBNYXJ0aW4gRi48L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5BaXpwdXJ1LCBKdWRpdDwvY3JlYXRvck5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPlNjaG9seiwgUmFuZG9sZjwvY3JlYXRvck5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkJvcmlzeWFrLCBNYXhpbTwvY3JlYXRvck5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPlNjaGVybWV5ZXIsIE1hcmllLVRoZXJlc2U8L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5NYXJ0aW5leiwgRXJuZXN0byBDYXJsb3M8L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5OZXViYXVlciwgUGV0ZXI8L2NyZWF0b3JOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5DcnV6IEJvdXJuYXpvdSwgTWFyaWFubyBOaWNvbGFzPC9jcmVhdG9yTmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGUgeG1sOmxhbmc9ImVuIj5EYXRhOiBBIHdvcmtmbG93IG1hbmFnZW1lbnQgc3lzdGVtIGZvciByZXByb2R1Y2libGUgYW5kIGludGVyb3BlcmFibGUgaGlnaCB0aHJvdWdocHV0IHNlbGYtZHJpdmluZyBleHBlcmltZW50czwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlciBwdWJsaXNoZXJJZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDN2NGdqZjQwIiBwdWJsaXNoZXJJZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnLyI+VGVjaG5pc2NoZSBVbml2ZXJzaXTDpHQgQmVybGluPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI0PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImRlIiBzdWJqZWN0U2NoZW1lPSJkZGMiPjU3OSBNaWtyb29yZ2FuaXNtZW4sIFBpbHplLCBBbGdlbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0ib3RoZXIiPkUuIGNvbGk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9Im90aGVyIj5mZWQtYmF0Y2g8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9Im90aGVyIj5oaWdoLXRocm91Z2hwdXQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9Im90aGVyIj5lbGFzdGluLWxpa2UgcHJvdGVpbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0ib3RoZXIiPndvcmtmbG93IGF1dG9tYXRpb248L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9Im90aGVyIj5lLiBjb2xpPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImRlIiBzdWJqZWN0U2NoZW1lPSJvdGhlciI+RnV0dGVybWlzY2h1bmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZGUiIHN1YmplY3RTY2hlbWU9Im90aGVyIj5BdXRvbWF0aXNpZXJ1bmc8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8Y29udHJpYnV0b3JzPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iRGF0YU1hbmFnZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPlRlY2huaXNjaGUgVW5pdmVyc2l0w6R0IEJlcmxpbjwvY29udHJpYnV0b3JOYW1lPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9Ikhvc3RpbmdJbnN0aXR1dGlvbiI+CiAgICAgIDxjb250cmlidXRvck5hbWU+VGVjaG5pc2NoZSBVbml2ZXJzaXTDpHQgQmVybGluPC9jb250cmlidXRvck5hbWU+CiAgICA8L2NvbnRyaWJ1dG9yPgogIDwvY29udHJpYnV0b3JzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJBY2NlcHRlZCI+MjAyNC0wMS0yNTwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiPjIwMjQtMDEtMjU8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iSXNzdWVkIj4yMDI0LTAxLTA5PC9kYXRlPgogIDwvZGF0ZXM+CiAgPGxhbmd1YWdlPmVuPC9sYW5ndWFnZT4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9Ik90aGVyIj5UYWJ1bGFyIERhdGE8L3Jlc291cmNlVHlwZT4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0idXJpIj5odHRwczovL2RlcG9zaXRvbmNlLnR1LWJlcmxpbi5kZS9oYW5kbGUvMTEzMDMvMjA3MzA8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIvPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIHhtbDpsYW5nPSJlbiIgZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+VGhpcyB3b3JrIGNvbnRhaW5zIGV4cGVyaW1lbnRhbCBkYXRhIGZvciAyNCBwYXJhbGxlbCBFLiBjb2xpIGZlZC1iYXRjaCBjdWx0aXZhdGlvbnMgcHJvZHVjaW5nIHJlY29tYmluYW50IGVsYXN0aW4tbGlrZSBwcm90ZWlucy4gVGhpcyBkYXRhIGJlbG9uZ3MgdG8gdGhlIHB1YmxpY2F0aW9uICJBIHdvcmtmbG93IG1hbmFnZW1lbnQgc3lzdGVtIGZvciByZXByb2R1Y2libGUgYW5kIGludGVyb3BlcmFibGUgaGlnaCB0aHJvdWdocHV0IHNlbGYtZHJpdmluZyBleHBlcmltZW50cyIuIFRoZSBwYXBlciBwcmVzZW50cyB0aGUgZGVzaWduIGFuZCBkZXBsb3ltZW50IG9mIHdvcmtmbG93IG1hbmFnZW1lbnQgc3lzdGVtcyBpbiBhIHJvYm90aWMgaGlnaCB0aHJvdWdocHV0IGN1bHRpdmF0aW9uIGZhY2lsaXR5LiBBcyBhIHByb29mIG9mIGNvbmNlcHQsIHdlIHN1Y2Nlc3NmdWxseSBtYW5hZ2VkIHRocmVlIGRpZmZlcmVudCBjb21wdXRhdGlvbmFsIHdvcmtmbG93cyBzaW11bHRhbmVvdXNseSBmb3IgdGhlIG9ubGluZSByZS1kZXNpZ24gb2YgZmVlZGluZyByYXRlcyBpbiAyNCBwYXJhbGxlbCBFLiBjb2xpIGZlZC1iYXRjaCBjdWx0aXZhdGlvbnMgcHJvZHVjaW5nIEVMUC48L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPg==",
+    "url": "https://depositonce.tu-berlin.de/handle/11303/20730",
+    "contentUrl": null,
+    "metadataVersion": 5,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "viewsOverTime": [],
+    "downloadCount": 0,
+    "downloadsOverTime": [],
+    "referenceCount": 0,
+    "citationCount": 0,
+    "citationsOverTime": [],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2024-01-25T12:30:25.000Z",
+    "registered": "2024-01-25T12:31:09.000Z",
+    "published": "2024",
+    "updated": "2026-12-09T16:56:22.000Z"
+  }
+}

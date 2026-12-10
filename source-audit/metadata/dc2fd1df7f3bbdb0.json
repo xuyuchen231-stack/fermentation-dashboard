@@ -1,0 +1,837 @@
+{
+  "doi": "10.1016/j.ymben.2024.07.013",
+  "api_url": "https://api.crossref.org/works/10.1016%2Fj.ymben.2024.07.013",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T05:44:10Z",
+      "timestamp": 1796449450313,
+      "version": "4.11.3"
+    },
+    "reference-count": 52,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              1
+            ]
+          ],
+          "date-time": "2024-09-01T00:00:00Z",
+          "timestamp": 1725148800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              1
+            ]
+          ],
+          "date-time": "2024-09-01T00:00:00Z",
+          "timestamp": 1725148800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              7,
+              25
+            ]
+          ],
+          "date-time": "2024-07-25T00:00:00Z",
+          "timestamp": 1721865600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100000780",
+        "name": "European Commission",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100000780",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Metabolic Engineering"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          9
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ymben.2024.07.013",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          26
+        ]
+      ],
+      "date-time": "2024-07-26T10:46:40Z",
+      "timestamp": 1721990800000
+    },
+    "page": "133-144",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 33,
+    "special_numbering": "C",
+    "title": [
+      "Overexpression of the transcriptional activators Mxr1 and Mit1 enhances lactic acid production on methanol in Komagataella phaffii"
+    ],
+    "prefix": "10.1016",
+    "volume": "85",
+    "author": [
+      {
+        "given": "Simone",
+        "family": "Bachleitner",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Manja Mølgaard",
+        "family": "Severinsen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gregor",
+        "family": "Lutz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0907-4167",
+        "authenticated-orcid": false,
+        "given": "Diethard",
+        "family": "Mattanovich",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib1",
+        "doi-asserted-by": "crossref",
+        "first-page": "877",
+        "DOI": "10.1016/j.biotechadv.2013.04.002",
+        "article-title": "Recent advances in lactic acid production by microbial fermentation processes",
+        "volume": "31",
+        "author": "Abdel-Rahman",
+        "year": "2013",
+        "journal-title": "Biotechnol. Adv."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib2",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.heliyon.2020.e04974",
+        "article-title": "Lactic acid production – producing microorganisms and substrates sources-state of art",
+        "volume": "6",
+        "author": "Abedi",
+        "year": "2020",
+        "journal-title": "Heliyon"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib3",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1093/femsyr/foab059",
+        "article-title": "What makes Komagataella phaffii non-conventional?",
+        "volume": "21",
+        "author": "Ata",
+        "year": "2021",
+        "journal-title": "FEMS Yeast Res."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib4",
+        "doi-asserted-by": "crossref",
+        "first-page": "31",
+        "DOI": "10.1007/s00203-023-03745-z",
+        "article-title": "Recent trends in lactic acid-producing microorganisms through microbial fermentation for the synthesis of polylactic acid",
+        "volume": "206",
+        "author": "Balasubramanian",
+        "year": "2024",
+        "journal-title": "Arch. Microbiol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib5",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1073/pnas.2211827119",
+        "article-title": "Conversion of CO2 into organic acids by engineered autotrophic yeast",
+        "volume": "119",
+        "author": "Baumschabl",
+        "year": "2022",
+        "journal-title": "Proc. Natl. Acad. Sci. USA"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib6",
+        "doi-asserted-by": "crossref",
+        "first-page": "1710",
+        "DOI": "10.1002/bit.26947",
+        "article-title": "Deregulation of methanol metabolism reverts transcriptional limitations of recombinant Pichia pastoris (Komagataella spp) with multiple expression cassettes under control of the AOX1 promoter",
+        "volume": "116",
+        "author": "Cámara",
+        "year": "2019",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib7",
+        "doi-asserted-by": "crossref",
+        "first-page": "81",
+        "DOI": "10.1186/s12896-018-0492-4",
+        "article-title": "Enhancing the efficiency of the Pichia pastoris AOX1 promoter via the synthetic positive feedback circuit of transcription factor Mxr1",
+        "volume": "18",
+        "author": "Chang",
+        "year": "2018",
+        "journal-title": "BMC Biotechnol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib8",
+        "doi-asserted-by": "crossref",
+        "first-page": "477",
+        "DOI": "10.1146/annurev.micro.091208.073600",
+        "article-title": "The expanding world of methylotrophic metabolism",
+        "volume": "63",
+        "author": "Chistoserdova",
+        "year": "2009",
+        "journal-title": "Annu. Rev. Microbiol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib9",
+        "first-page": "1316",
+        "article-title": "Functional characterization of the two alcohol oxidase genes from the yeast Pichia pastoris",
+        "volume": "9",
+        "author": "Cregg",
+        "year": "1989",
+        "journal-title": "Mol. Cell Biol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib10",
+        "doi-asserted-by": "crossref",
+        "first-page": "158",
+        "DOI": "10.1186/s12934-016-0557-9",
+        "article-title": "Novel homologous lactate transporter improves L-lactic acid production from glycerol in recombinant strains of Pichia pastoris",
+        "volume": "15",
+        "author": "de Lima",
+        "year": "2016",
+        "journal-title": "Microb. Cell Factories"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib11",
+        "first-page": "1111",
+        "article-title": "Isolation of alcohol oxidase and two other methanol regulatable genes from the yeast Pichia pastoris",
+        "volume": "5",
+        "author": "Ellis",
+        "year": "1985",
+        "journal-title": "Mol. Cell Biol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib12",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.seppur.2023.123811",
+        "article-title": "Electrochemical reduction of CO2 into formate/formic acid: a review of cell design and operation",
+        "volume": "316",
+        "author": "Ewis",
+        "year": "2023",
+        "journal-title": "Sep. Purif. Technol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib13",
+        "doi-asserted-by": "crossref",
+        "first-page": "12",
+        "DOI": "10.2527/af.2013-0011",
+        "article-title": "Sustainability impacts of first-generation biofuels",
+        "volume": "3",
+        "author": "Gasparatos",
+        "year": "2013",
+        "journal-title": "Animal Frontiers"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib14",
+        "doi-asserted-by": "crossref",
+        "first-page": "191",
+        "DOI": "10.2217/fmb.12.133",
+        "article-title": "Pichia pastoris: protein production host and model organism for biomedical research",
+        "volume": "8",
+        "author": "Gasser",
+        "year": "2013",
+        "journal-title": "Future Microbiol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib15",
+        "doi-asserted-by": "crossref",
+        "first-page": "211",
+        "DOI": "10.1007/978-1-4939-9024-5_9",
+        "article-title": "“CRISPR/Cas9-mediated homology-directed genome editing in Pichia pastoris",
+        "volume": "1923",
+        "author": "Gassler",
+        "year": "2019",
+        "journal-title": "Methods Mol. Biol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib16",
+        "first-page": "222",
+        "article-title": "Recent trends in lactic acid biotechnology: a brief review on production to purification",
+        "volume": "7",
+        "author": "Ghaffar",
+        "year": "2014",
+        "journal-title": "J Radiat Res Appl Sci"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib18",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jbc.2021.101247",
+        "article-title": "Characterization of the transactivation and nuclear localization functions of Pichia pastoris zinc finger transcription factor Mxr1p",
+        "volume": "297",
+        "author": "Gupta",
+        "year": "2021",
+        "journal-title": "J. Biol. Chem."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib19",
+        "doi-asserted-by": "crossref",
+        "first-page": "9379",
+        "DOI": "10.1007/s11033-022-07790-7",
+        "article-title": "Improving AOX1 promoter efficiency by overexpression of Mit1 transcription factor",
+        "volume": "49",
+        "author": "Haghighi Poodeh",
+        "year": "2022",
+        "journal-title": "Mol. Biol. Rep."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib20",
+        "doi-asserted-by": "crossref",
+        "first-page": "39",
+        "DOI": "10.1186/1475-2859-5-39",
+        "article-title": "Regulation of methanol utilisation pathway genes in yeasts",
+        "volume": "5",
+        "author": "Hartner",
+        "year": "2006",
+        "journal-title": "Microb. Cell Factories"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib21",
+        "doi-asserted-by": "crossref",
+        "first-page": "683",
+        "DOI": "10.1111/mmi.14994",
+        "article-title": "Phosphoregulation of the transcription factor Mxr1 plays a crucial role in the concentration‐regulated methanol induction in Komagataella phaffii",
+        "volume": "118",
+        "author": "Inoue",
+        "year": "2022",
+        "journal-title": "Mol. Microbiol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib22",
+        "doi-asserted-by": "crossref",
+        "first-page": "211",
+        "DOI": "10.1016/j.micres.2016.07.006",
+        "article-title": "Organic acid mediated repression of sugar utilization in rhizobia",
+        "volume": "192",
+        "author": "Iyer",
+        "year": "2016",
+        "journal-title": "Microbiol. Res."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib23",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/aesr.202400031",
+        "article-title": "Assessing the electrochemical CO2 reduction reaction performance requires more than reporting coulombic efficiency",
+        "volume": "5",
+        "author": "Izadi",
+        "year": "2024",
+        "journal-title": "Advanced Energy and Sustainability Research"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib24",
+        "doi-asserted-by": "crossref",
+        "first-page": "fov068",
+        "DOI": "10.1093/femsyr/fov068",
+        "article-title": "Glucose repression in Saccharomyces cerevisiae",
+        "volume": "15",
+        "author": "Kayikci",
+        "year": "2015",
+        "journal-title": "FEMS Yeast Res."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib25",
+        "doi-asserted-by": "crossref",
+        "first-page": "609",
+        "DOI": "10.3390/fermentation8110609",
+        "article-title": "Lactic acid for green chemical industry: recent advances in and future prospects for production technology, recovery, and applications",
+        "volume": "8",
+        "author": "Kim",
+        "year": "2022",
+        "journal-title": "Fermentation"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib26",
+        "doi-asserted-by": "crossref",
+        "first-page": "858",
+        "DOI": "10.1002/bit.21284",
+        "article-title": "Glucose‐induced production of recombinant proteins in Hansenula polymorpha mutants deficient in catabolite repression",
+        "volume": "97",
+        "author": "Krasovska",
+        "year": "2007",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib27",
+        "doi-asserted-by": "crossref",
+        "first-page": "1435",
+        "DOI": "10.1007/s10295-009-0638-4",
+        "article-title": "Biotechnological strains of Komagataella (Pichia) pastoris are Komagataella phaffii as determined from multigene sequence analysis",
+        "volume": "36",
+        "author": "Kurtzman",
+        "year": "2009",
+        "journal-title": "J. Ind. Microbiol. Biotechnol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib28",
+        "doi-asserted-by": "crossref",
+        "first-page": "967",
+        "DOI": "10.1093/ce/zkac007",
+        "article-title": "Analysis of routes for electrochemical conversion of CO2 to methanol",
+        "volume": "6",
+        "author": "Li",
+        "year": "2022",
+        "journal-title": "Clean Energy"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib29",
+        "doi-asserted-by": "crossref",
+        "first-page": "883",
+        "DOI": "10.1128/MCB.26.3.883-897.2006",
+        "article-title": "Mxr1p, a key regulator of the methanol utilization pathway and peroxisomal genes in Pichia pastoris",
+        "volume": "26",
+        "author": "Lin-Cereghino",
+        "year": "2006",
+        "journal-title": "Mol. Cell Biol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib30",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-018-36732-2",
+        "article-title": "Ethanol represses the expression of methanol-inducible genes via acetyl-CoA synthesis in the yeast Komagataella phaffii",
+        "volume": "8",
+        "author": "Ohsawa",
+        "year": "2018",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib31",
+        "doi-asserted-by": "crossref",
+        "first-page": "3063",
+        "DOI": "10.1271/bbb.80493",
+        "article-title": "Improvement of L-lactate production by CYB2 gene disruption in a recombinant Saccharomyces cerevisiae strain under low pH condition",
+        "volume": "72",
+        "author": "Ookubo",
+        "year": "2008",
+        "journal-title": "Biosci. Biotechnol. Biochem."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib32",
+        "doi-asserted-by": "crossref",
+        "first-page": "375",
+        "DOI": "10.1111/j.1567-1364.2012.00790.x",
+        "article-title": "Lactic acid production in Saccharomyces cerevisiae is modulated by expression of the monocarboxylate transporters Jen1 and Ady2",
+        "volume": "12",
+        "author": "Pacheco",
+        "year": "2012",
+        "journal-title": "FEMS Yeast Res."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib33",
+        "doi-asserted-by": "crossref",
+        "first-page": "2044",
+        "DOI": "10.1128/MCB.19.3.2044",
+        "article-title": "Nrg1 is a transcriptional repressor for glucose repression of STA1 gene expression in Saccharomyces cerevisiae",
+        "volume": "19",
+        "author": "Park",
+        "year": "1999",
+        "journal-title": "Mol. Cell Biol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib34",
+        "doi-asserted-by": "crossref",
+        "first-page": "e45",
+        "DOI": "10.1093/nar/29.9.e45",
+        "article-title": "A new mathematical model for relative quantification in real-time RT-PCR",
+        "volume": "29",
+        "author": "Pfaffl",
+        "year": "2001",
+        "journal-title": "Nucleic Acids Res."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib35",
+        "doi-asserted-by": "crossref",
+        "first-page": "123",
+        "DOI": "10.1186/s12918-017-0492-3",
+        "article-title": "GoldenPiCS: a Golden Gate-derived modular cloning system for applied synthetic biology in the yeast Pichia pastoris",
+        "volume": "11",
+        "author": "Prielhofer",
+        "year": "2017",
+        "journal-title": "BMC Syst. Biol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib36",
+        "doi-asserted-by": "crossref",
+        "first-page": "167",
+        "DOI": "10.1186/s12864-015-1393-8",
+        "article-title": "Pichia pastoris regulates its gene-specific response to different carbon sources at the transcriptional, rather than the translational, level",
+        "volume": "16",
+        "author": "Prielhofer",
+        "year": "2015",
+        "journal-title": "BMC Genom."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib37",
+        "doi-asserted-by": "crossref",
+        "first-page": "80",
+        "DOI": "10.1186/s12915-015-0186-5",
+        "article-title": "Systems-level organization of yeast methylotrophic lifestyle",
+        "volume": "13",
+        "author": "Rußmayer",
+        "year": "2015",
+        "journal-title": "BMC Biol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib38",
+        "doi-asserted-by": "crossref",
+        "first-page": "20588",
+        "DOI": "10.1074/jbc.M116.740191",
+        "article-title": "Methanol expression regulator 1 (Mxr1p) is essential for the utilization of amino acids as the sole source of carbon by the methylotrophic yeast, Pichia pastoris",
+        "volume": "291",
+        "author": "Sahu",
+        "year": "2016",
+        "journal-title": "J. Biol. Chem."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib39",
+        "doi-asserted-by": "crossref",
+        "first-page": "3648",
+        "DOI": "10.1074/jbc.M115.673640",
+        "article-title": "Regulation of acetate metabolism and acetyl CoA synthetase 1 (ACS1) expression by methanol expression regulator 1 (Mxr1p) in the methylotrophic yeast Pichia pastoris",
+        "volume": "291",
+        "author": "Sahu",
+        "year": "2016",
+        "journal-title": "J. Biol. Chem."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib40",
+        "doi-asserted-by": "crossref",
+        "first-page": "399",
+        "DOI": "10.1007/s13258-017-0641-5",
+        "article-title": "Transcriptome analysis of Δmig1Δmig2 mutant reveals their roles in methanol catabolism, peroxisome biogenesis and autophagy in methylotrophic yeast Pichia pastoris",
+        "volume": "40",
+        "author": "Shi",
+        "year": "2018",
+        "journal-title": "Genes Genomics"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib41",
+        "doi-asserted-by": "crossref",
+        "first-page": "8116",
+        "DOI": "10.1074/jbc.M310960200",
+        "article-title": "A hexose transporter homologue controls glucose repression in the methylotrophic yeast Hansenula polymorpha",
+        "volume": "279",
+        "author": "Stasyk",
+        "year": "2004",
+        "journal-title": "J. Biol. Chem."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib42",
+        "doi-asserted-by": "crossref",
+        "first-page": "781",
+        "DOI": "10.3390/microorganisms8050781",
+        "article-title": "Evaluation of product distribution in chemostat and batch fermentation in lactic acid-producing Komagataella phaffii strains utilizing glycerol as substrate",
+        "volume": "8",
+        "author": "Tamires Moreira Melo",
+        "year": "2020",
+        "journal-title": "Microorganisms"
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib43",
+        "doi-asserted-by": "crossref",
+        "first-page": "2",
+        "DOI": "10.1111/j.1567-1364.2009.00555.x",
+        "article-title": "Transcriptional regulation of nonfermentable carbon utilization in budding yeast",
+        "volume": "10",
+        "author": "Turcotte",
+        "year": "2010",
+        "journal-title": "FEMS Yeast Res."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib44",
+        "doi-asserted-by": "crossref",
+        "first-page": "1037",
+        "DOI": "10.1002/bit.26529",
+        "article-title": "Methanol independent induction in Pichia pastoris by simple derepressed overexpression of single transcription factors",
+        "volume": "115",
+        "author": "Vogl",
+        "year": "2018",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib45",
+        "article-title": "Methanol-Independent protein expression by AOX1 promoter with trans-acting elements engineering and glucose-glycerol-shift induction in Pichia pastoris",
+        "volume": "7",
+        "author": "Wang",
+        "year": "2017",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib46",
+        "doi-asserted-by": "crossref",
+        "first-page": "291",
+        "DOI": "10.1007/s10529-015-1972-4",
+        "article-title": "PpNrg1 is a transcriptional repressor for glucose and glycerol repression of AOX1 promoter in methylotrophic yeast Pichia pastoris",
+        "volume": "38",
+        "author": "Wang",
+        "year": "2016",
+        "journal-title": "Biotechnol. Lett."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib47",
+        "doi-asserted-by": "crossref",
+        "first-page": "6245",
+        "DOI": "10.1074/jbc.M115.692053",
+        "article-title": "Mit1 transcription factor mediates methanol signaling and regulates the alcohol oxidase 1 (AOX1) promoter in Pichia pastoris",
+        "volume": "291",
+        "author": "Wang",
+        "year": "2016",
+        "journal-title": "J. Biol. Chem."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib53",
+        "first-page": "163",
+        "article-title": "Biotechnological production of lactic acid and its recent applications",
+        "volume": "44",
+        "author": "Wee",
+        "year": "2006",
+        "journal-title": "Food Technol. Biotechnol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib48",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3389/fbioe.2023.1223726",
+        "article-title": "Engineering the methylotrophic yeast Ogataea polymorpha for lactate production from methanol",
+        "volume": "11",
+        "author": "Wefelmeier",
+        "year": "2023",
+        "journal-title": "Front. Bioeng. Biotechnol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib49",
+        "doi-asserted-by": "crossref",
+        "first-page": "37",
+        "DOI": "10.1007/s11274-019-2610-4",
+        "article-title": "Toward the construction of a technology platform for chemicals production from methanol: D-lactic acid production from methanol by an engineered yeast Pichia pastoris",
+        "volume": "35",
+        "author": "Yamada",
+        "year": "2019",
+        "journal-title": "World J. Microbiol. Biotechnol."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib50",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3389/fchem.2022.823005",
+        "article-title": "Fermentative lactic acid production from lignocellulosic feedstocks: from source to purified product",
+        "volume": "10",
+        "author": "Yankov",
+        "year": "2022",
+        "journal-title": "Front. Chem."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib51",
+        "doi-asserted-by": "crossref",
+        "first-page": "26146",
+        "DOI": "10.1074/jbc.M301981200",
+        "article-title": "Multiple pathways are co-regulated by the protein kinase Snf1 and the transcription factors Adr1 and Cat8",
+        "volume": "278",
+        "author": "Young",
+        "year": "2003",
+        "journal-title": "J. Biol. Chem."
+      },
+      {
+        "key": "10.1016/j.ymben.2024.07.013_bib52",
+        "doi-asserted-by": "crossref",
+        "first-page": "6108",
+        "DOI": "10.1128/AEM.00607-10",
+        "article-title": "Catabolite repression of Aox in Pichia pastoris is dependent on hexose transporter PpHxt1 and pexophagy",
+        "volume": "76",
+        "author": "Zhang",
+        "year": "2010",
+        "journal-title": "Appl. Environ. Microbiol."
+      }
+    ],
+    "container-title": [
+      "Metabolic Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S1096717624001034?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S1096717624001034?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          9
+        ]
+      ],
+      "date-time": "2024-10-09T12:37:23Z",
+      "timestamp": 1728477443000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1096717624001034"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9
+        ]
+      ]
+    },
+    "references-count": 52,
+    "alternative-id": [
+      "S1096717624001034"
+    ],
+    "URL": "https://doi.org/10.1016/j.ymben.2024.07.013",
+    "relation": {},
+    "ISSN": [
+      "1096-7176"
+    ],
+    "issn-type": [
+      {
+        "value": "1096-7176",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          9
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Overexpression of the transcriptional activators Mxr1 and Mit1 enhances lactic acid production on methanol in Komagataella phaffii",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Metabolic Engineering",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.ymben.2024.07.013",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2024 The Authors. Published by Elsevier Inc. on behalf of International Metabolic Engineering Society.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  }
+}

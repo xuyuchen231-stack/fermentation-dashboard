@@ -1,0 +1,4 @@
+{"event": "started", "run_id": "20261210T010648Z", "utc": "2026-12-10T01:06:49.560413+00:00", "elapsed_seconds": 0.645241399997758, "total_rows": 13316, "new_rows": 0, "unique_seeds": 3329}
+{"event": "checkpoint", "run_id": "20261210T010648Z", "utc": "2026-12-10T01:43:44.279588+00:00", "elapsed_seconds": 2215.3645284999984, "total_rows": 13316, "new_rows": 0, "unique_seeds": 3329}
+{"event": "checkpoint", "run_id": "20261210T010648Z", "utc": "2026-12-10T01:43:48.027937+00:00", "elapsed_seconds": 2219.112646400001, "total_rows": 13316, "new_rows": 0, "unique_seeds": 3329}
+{"event": "budget_exhausted_checkpoint", "run_id": "20261210T010648Z", "utc": "2026-12-10T01:43:48.701787+00:00", "elapsed_seconds": 2219.7871462000003, "total_rows": 13316, "new_rows": 0, "unique_seeds": 3329}

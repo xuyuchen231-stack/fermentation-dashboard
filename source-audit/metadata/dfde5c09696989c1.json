@@ -1,0 +1,873 @@
+{
+  "doi": "10.1186/s40643-026-01099-0",
+  "api_url": "https://api.crossref.org/works/10.1186%2Fs40643-026-01099-0",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ],
+      "date-time": "2026-09-30T19:40:56Z",
+      "timestamp": 1790797256194,
+      "version": "4.1.0"
+    },
+    "reference-count": 44,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              13
+            ]
+          ],
+          "date-time": "2026-07-13T00:00:00Z",
+          "timestamp": 1783900800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              13
+            ]
+          ],
+          "date-time": "2026-07-13T00:00:00Z",
+          "timestamp": 1783900800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100012166",
+        "name": "National Key R&D Program of China",
+        "doi-asserted-by": "crossref",
+        "award": [
+          "2021YFA0910600"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2021YFA0910600"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100012166",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "32270058"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "32270058"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "31970039"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "31970039"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Bioresour. Bioprocess."
+    ],
+    "DOI": "10.1186/s40643-026-01099-0",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          13
+        ]
+      ],
+      "date-time": "2026-07-13T07:56:16Z",
+      "timestamp": 1783929376000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "title": [
+      "Tri-valorization of methanol in a single bioreactor: co-production of enzyme, chemical, and single-cell protein using engineered Pichia pastoris (Komagataella phaffii)"
+    ],
+    "prefix": "10.1186",
+    "volume": "13",
+    "author": [
+      {
+        "given": "Jiayu",
+        "family": "Fang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shuxian",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Guoxia",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yanping",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yin",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3305-1141",
+        "authenticated-orcid": false,
+        "given": "Taicheng",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          13
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "1099_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "44302",
+        "DOI": "10.1038/srep44302",
+        "volume": "7",
+        "author": "E Cámara",
+        "year": "2017",
+        "unstructured": "Cámara E, Landes N, Albiol J, Gasser B, Mattanovich D, Ferrer P (2017) Increased dosage of AOX1 promoter-regulated expression cassettes leads to transcription attenuation of the methanol metabolism in Pichia pastoris. Sci Rep 7:44302. https://doi.org/10.1038/srep44302",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "1099_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "e1900356",
+        "DOI": "10.1002/biot.201900356",
+        "volume": "15",
+        "author": "AY Chen",
+        "year": "2020",
+        "unstructured": "Chen AY, Lan EI (2020) Chemical production from methanol using natural and synthetic methylotrophs. Biotechnol J 15:e1900356. https://doi.org/10.1002/biot.201900356",
+        "journal-title": "Biotechnol J"
+      },
+      {
+        "key": "1099_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "108121",
+        "DOI": "10.1016/j.biotechadv.2023.108121",
+        "volume": "64",
+        "author": "P De Brabander",
+        "year": "2023",
+        "unstructured": "De Brabander P, Uitterhaegen E, Delmulle T, De Winter K, Soetaert W (2023) Challenges and progress towards industrial recombinant protein production in yeasts: a review. Biotechnol Adv 64:108121. https://doi.org/10.1016/j.biotechadv.2023.108121",
+        "journal-title": "Biotechnol Adv"
+      },
+      {
+        "key": "1099_CR4",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Ergün BG, Berrios J, Binay B, Fickers P (2021) Recombinant protein production in Pichia pastoris: from transcriptionally redesigned strains to bioprocess optimization and metabolic modelling. FEMS Yeast Res 21. https://doi.org/10.1093/femsyr/foab057",
+        "DOI": "10.1093/femsyr/foab057"
+      },
+      {
+        "key": "1099_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "150",
+        "DOI": "10.1186/s13068-022-02234-7",
+        "volume": "15",
+        "author": "BG Ergün",
+        "year": "2022",
+        "unstructured": "Ergün BG, Laçın K, Çaloğlu B, Binay B (2022) Second generation Pichia pastoris strain and bioprocess designs. Biotechnol Biofuels Bioprod 15:150. https://doi.org/10.1186/s13068-022-02234-7",
+        "journal-title": "Biotechnol Biofuels Bioprod"
+      },
+      {
+        "key": "1099_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "132915",
+        "DOI": "10.1016/j.biortech.2025.132915",
+        "volume": "436",
+        "author": "D Fan",
+        "year": "2025",
+        "unstructured": "Fan D, Yuan Z, Tang H, Ren P, Han S (2025) Metabolic engineering of Pichia pastoris as an industrial chassis enables biosynthesis of dopamine from methanol. Bioresour Technol 436:132915. https://doi.org/10.1016/j.biortech.2025.132915",
+        "journal-title": "Bioresour Technol"
+      },
+      {
+        "key": "1099_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "3503",
+        "DOI": "10.1039/D3EE02951D",
+        "volume": "17",
+        "author": "M Fasihi",
+        "year": "2024",
+        "unstructured": "Fasihi M, Breyer C (2024) Global production potential of green methanol based on variable renewable electricity. Energy Environ Sci 17:3503–3522. https://doi.org/10.1039/D3EE02951D",
+        "journal-title": "Energy Environ Sci"
+      },
+      {
+        "key": "1099_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "178",
+        "DOI": "10.1186/s13068-023-02428-7",
+        "volume": "16",
+        "author": "L Gao",
+        "year": "2023",
+        "unstructured": "Gao L, Meng J, Dai W, Zhang Z, Dong H, Yuan Q, Zhang W, Liu S, Wu X (2023) Deciphering cell wall sensors enabling the construction of robust P. pastoris for single-cell protein production. Biotechnol Biofuels Bioprod 16:178. https://doi.org/10.1186/s13068-023-02428-7",
+        "journal-title": "Biotechnol Biofuels Bioprod"
+      },
+      {
+        "key": "1099_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "187",
+        "DOI": "10.3109/1040841x.2013.770386",
+        "volume": "40",
+        "author": "M Groenewald",
+        "year": "2014",
+        "unstructured": "Groenewald M, Boekhout T, Neuvéglise C, Gaillardin C, van Dijck PW, Wyss M (2014) Yarrowia lipolytica: safety assessment of an oleaginous yeast with a great industrial potential. Crit Rev Microbiol 40:187–206. https://doi.org/10.3109/1040841x.2013.770386",
+        "journal-title": "Crit Rev Microbiol"
+      },
+      {
+        "issue": "2",
+        "key": "1099_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "624",
+        "DOI": "10.3390/su17020624",
+        "volume": "17",
+        "author": "H Güleroglu",
+        "year": "2025",
+        "unstructured": "Güleroglu H, Yumurtaci Z (2025) Life cycle assessment of green methanol production based on multi-seasonal modeling of hybrid renewable energy and storage systems. Sustainability 17(2):624. https://doi.org/10.3390/su17020624",
+        "journal-title": "Sustainability"
+      },
+      {
+        "key": "1099_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "357",
+        "DOI": "10.1002/bit.27575",
+        "volume": "118",
+        "author": "F Guo",
+        "year": "2021",
+        "unstructured": "Guo F, Dai Z, Peng W, Zhang S, Zhou J, Ma J, Dong W, Xin F, Zhang W, Jiang M (2021) Metabolic engineering of Pichia pastoris for malic acid production from methanol. Biotechnol Bioeng 118:357–371. https://doi.org/10.1002/bit.27575",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "1099_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "1066",
+        "DOI": "10.1016/j.tibtech.2023.03.006",
+        "volume": "41",
+        "author": "F Guo",
+        "year": "2023",
+        "unstructured": "Guo F, Qiao Y, Xin F, Zhang W, Jiang M (2023) Bioconversion of C1 feedstocks for chemical production using Pichia pastoris. Trends Biotechnol 41:1066–1079. https://doi.org/10.1016/j.tibtech.2023.03.006",
+        "journal-title": "Trends Biotechnol"
+      },
+      {
+        "key": "1099_CR13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/biot.201700052",
+        "author": "HM Huttanus",
+        "year": "2017",
+        "unstructured": "Huttanus HM, Feng X (2017) Compartmentalized metabolic engineering for biochemical and biofuel production. Biotechnol J 12. https://doi.org/10.1002/biot.201700052",
+        "journal-title": "Biotechnol J 12"
+      },
+      {
+        "key": "1099_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "845",
+        "DOI": "10.1038/s41589-021-00836-0",
+        "volume": "17",
+        "author": "W Jiang",
+        "year": "2021",
+        "unstructured": "Jiang W, Hernández Villamor D, Peng H, Chen J, Liu L, Haritos V, Ledesma-Amaro R (2021) Metabolic engineering strategies to enable microbial utilization of C1 feedstocks. Nat Chem Biol 17:845–855. https://doi.org/10.1038/s41589-021-00836-0",
+        "journal-title": "Nat Chem Biol"
+      },
+      {
+        "key": "1099_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "503",
+        "DOI": "10.1007/s00253-012-4497-y",
+        "volume": "97",
+        "author": "EA Johnson",
+        "year": "2013",
+        "unstructured": "Johnson EA (2013) Biotechnology of non-Saccharomyces yeasts—the ascomycetes. Appl Microbiol Biotechnol 97:503–517. https://doi.org/10.1007/s00253-012-4497-y",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "1099_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "137669",
+        "DOI": "10.1016/j.chemosphere.2022.137669",
+        "volume": "316",
+        "author": "I Kammakakam",
+        "year": "2023",
+        "unstructured": "Kammakakam I, Lai Z (2023) Next-generation ultrafiltration membranes: a review of material design, properties, recent progress, and challenges. Chemosphere 316:137669. https://doi.org/10.1016/j.chemosphere.2022.137669",
+        "journal-title": "Chemosphere"
+      },
+      {
+        "key": "1099_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "120417",
+        "DOI": "10.1016/j.watres.2023.120417",
+        "volume": "243",
+        "author": "R Li",
+        "year": "2023",
+        "unstructured": "Li R, Fan X, Jiang Y, Wang R, Guo R, Zhang Y, Fu S (2023) From anaerobic digestion to single cell protein synthesis: a promising route beyond biogas utilization. Water Res 243:120417. https://doi.org/10.1016/j.watres.2023.120417",
+        "journal-title": "Water Res"
+      },
+      {
+        "key": "1099_CR18",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Liu S, Dong H, Hong K, Meng J, Lin L, Wu X (2023) Improving methanol utilization by reducing alcohol oxidase activity and adding co-substrate of sodium citrate in Pichia pastoris. J Fungi 9. https://doi.org/10.3390/jof9040422",
+        "DOI": "10.3390/jof9040422"
+      },
+      {
+        "key": "1099_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "128259",
+        "DOI": "10.1016/j.biortech.2022.128259",
+        "volume": "367",
+        "author": "X Lv",
+        "year": "2023",
+        "unstructured": "Lv X, Yu W, Zhang C, Ning P, Li J, Liu Y, Du G, Liu L (2023) C1-based biomanufacturing: advances, challenges and perspectives. Bioresour Technol 367:128259. https://doi.org/10.1016/j.biortech.2022.128259",
+        "journal-title": "Bioresour Technol"
+      },
+      {
+        "key": "1099_CR20",
+        "doi-asserted-by": "publisher",
+        "first-page": "955",
+        "DOI": "10.1007/s00253-008-1388-3",
+        "volume": "78",
+        "author": "S Marsudi",
+        "year": "2008",
+        "unstructured": "Marsudi S, Unno H, Hori K (2008) Palm oil utilization for the simultaneous production of polyhydroxyalkanoates and rhamnolipids by Pseudomonas aeruginosa. Appl Microbiol Biotechnol 78:955–961. https://doi.org/10.1007/s00253-008-1388-3",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "1099_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "198",
+        "DOI": "10.1186/s12934-023-02198-9",
+        "volume": "22",
+        "author": "J Meng",
+        "year": "2023",
+        "unstructured": "Meng J, Liu S, Gao L, Hong K, Liu S, Wu X (2023) Economical production of Pichia pastoris single cell protein from methanol at industrial pilot scale. Microb Cell Fact 22:198. https://doi.org/10.1186/s12934-023-02198-9",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "1099_CR22",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Moraes LMP, Marques HF, Reis VCB, Coelho CM, Leitão MC, Galdino AS, Porto de Souza TP, Piva LC, Perez ALA, Trichez D, de Almeida JRM, De Marco JL, Torres FAG (2024) Applications of the methylotrophic yeast Komagataella phaffii in the context of modern biotechnology. J Fungi 10. https://doi.org/10.3390/jof10060411",
+        "DOI": "10.3390/jof10060411"
+      },
+      {
+        "key": "1099_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "6673",
+        "DOI": "10.1038/s41467-023-42166-w",
+        "volume": "14",
+        "author": "E Orsi",
+        "year": "2023",
+        "unstructured": "Orsi E, Nikel PI, Nielsen LK, Donati S (2023) Synergistic investigation of natural and synthetic C1-trophic microorganisms to foster a circular carbon economy. Nat Commun 14:6673. https://doi.org/10.1038/s41467-023-42166-w",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "1099_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "1059777",
+        "DOI": "10.3389/fmicb.2022.1059777",
+        "volume": "13",
+        "author": "Y Pan",
+        "year": "2022",
+        "unstructured": "Pan Y, Yang J, Wu J, Yang L, Fang H (2022) Current advances of Pichia pastoris as cell factories for production of recombinant proteins. Front Microbiol 13:1059777. https://doi.org/10.3389/fmicb.2022.1059777",
+        "journal-title": "Front Microbiol"
+      },
+      {
+        "key": "1099_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "307",
+        "DOI": "10.1111/1751-7915.14158",
+        "volume": "16",
+        "author": "H Park",
+        "year": "2023",
+        "unstructured": "Park H, Toogood HS, Chen GQ, Scrutton NS (2023) Co-production of biofuel, bioplastics and biochemicals during extended fermentation of Halomonas bluephagenesis. Microb Biotechnol 16:307–321. https://doi.org/10.1111/1751-7915.14158",
+        "journal-title": "Microb Biotechnol"
+      },
+      {
+        "key": "1099_CR26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3389/fmicb.2017.02009",
+        "author": "A Ritala",
+        "year": "2017",
+        "unstructured": "Ritala A, Häkkinen ST, Toivari M, Wiebe MG (2017) Single cell protein—state-of-the-art, industrial landscape and patents 2001–2016. Front Microbiol. https://doi.org/10.3389/fmicb.2017.02009. 8:2009",
+        "journal-title": "Front Microbiol"
+      },
+      {
+        "key": "1099_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "1094",
+        "DOI": "10.1590/s1517-838220120003000036",
+        "volume": "43",
+        "author": "TR Shamala",
+        "year": "2012",
+        "unstructured": "Shamala TR, Vijayendra SV, Joshi GJ (2012) Agro-industrial residues and starch for growth and co-production of polyhydroxyalkanoate copolymer and α-amylase by Bacillus sp. CFR-67. Braz J Microbiol 43:1094–1102. https://doi.org/10.1590/s1517-838220120003000036",
+        "journal-title": "Braz J Microbiol"
+      },
+      {
+        "key": "1099_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "151",
+        "DOI": "10.1042/ba20060001",
+        "volume": "44",
+        "author": "N Sirén",
+        "year": "2006",
+        "unstructured": "Sirén N, Weegar J, Dahlbacka J, Kalkkinen N, Fagervik K, Leisola M, von Weymarn N (2006) Production of recombinant HIV-1 Nef (negative factor) protein using Pichia pastoris and a low-temperature fed-batch strategy. Biotechnol Appl Biochem 44:151–158. https://doi.org/10.1042/ba20060001",
+        "journal-title": "Biotechnol Appl Biochem"
+      },
+      {
+        "key": "1099_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "1621",
+        "DOI": "10.1007/s12033-023-00803-1",
+        "volume": "66",
+        "author": "VE Vijayakumar",
+        "year": "2024",
+        "unstructured": "Vijayakumar VE, Venkataraman K (2024) A systematic review of the potential of Pichia pastoris (Komagataella phaffii) as an alternative host for biologics production. Mol Biotechnol 66:1621–1639. https://doi.org/10.1007/s12033-023-00803-1",
+        "journal-title": "Mol Biotechnol"
+      },
+      {
+        "key": "1099_CR30",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Vlaeminck E, Uitterhaegen E, Quataert K, Delmulle T, Kontovas S-S, Misailidis N, Ferreira RG, Petrides D, De Winter K, Soetaert WK (2023) Single-cell protein production from industrial off-gas through acetate: techno-economic analysis for a coupled fermentation approach. Fermentation 9. https://doi.org/10.3390/fermentation9080771",
+        "DOI": "10.3390/fermentation9080771"
+      },
+      {
+        "key": "1099_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "295",
+        "DOI": "10.1038/s41586-024-07322-2",
+        "volume": "629",
+        "author": "ETC Vogt",
+        "year": "2024",
+        "unstructured": "Vogt ETC, Weckhuysen BM (2024) The refinery of the future. Nature 629:295–306. https://doi.org/10.1038/s41586-024-07322-2",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "1099_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "199",
+        "DOI": "10.1016/j.gce.2022.10.005",
+        "volume": "4",
+        "author": "J Wang",
+        "year": "2023",
+        "unstructured": "Wang J, Qin R, Guo Y, Ma C, Wang X, Chen K, Ouyang P (2023a) Engineering the native methylotrophs for the bioconversion of methanol to value-added chemicals: current status and future perspectives. Green Chem Eng 4:199–211. https://doi.org/10.1016/j.gce.2022.10.005",
+        "journal-title": "Green Chem Eng"
+      },
+      {
+        "key": "1099_CR35",
+        "doi-asserted-by": "publisher",
+        "first-page": "133",
+        "DOI": "10.1016/j.greenca.2023.10.003",
+        "volume": "1",
+        "author": "W Wang",
+        "year": "2023",
+        "unstructured": "Wang W, Zeng C, Tsubaki N (2023b) Recent advancements and perspectives of the CO2 hydrogenation reaction. Green Carbon 1:133–145. https://doi.org/10.1016/j.greenca.2023.10.003",
+        "journal-title": "Green Carbon"
+      },
+      {
+        "key": "1099_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "132430",
+        "DOI": "10.1016/j.biortech.2025.132430",
+        "volume": "427",
+        "author": "S Wang",
+        "year": "2025",
+        "unstructured": "Wang S, Fang J, Wang M, Yu S, Xia Y, Liu G, Zhang Y, Li Y, Zhu T (2025a) Rewiring the methanol assimilation pathway in the methylotrophic yeast Pichia pastoris for high-level production of erythritol. Bioresour Technol 427:132430. https://doi.org/10.1016/j.biortech.2025.132430",
+        "journal-title": "Bioresour Technol"
+      },
+      {
+        "key": "1099_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "e70068",
+        "DOI": "10.1111/gcbb.70068",
+        "volume": "17",
+        "author": "S Wang",
+        "year": "2025",
+        "unstructured": "Wang S, Fang J, Zhang Y, Li Y, Zhu T (2025b) Engineering methylotrophic yeasts as cell factories for chemical production using methanol as a feedstock. GCB Bioenergy 17:e70068. https://doi.org/10.1111/gcbb.70068",
+        "journal-title": "GCB Bioenergy"
+      },
+      {
+        "key": "1099_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "6445",
+        "DOI": "10.1021/acssuschemeng.3c00410",
+        "volume": "11",
+        "author": "X Wu",
+        "year": "2023",
+        "unstructured": "Wu X, Cai P, Gao L, Li Y, Yao L, Zhou YJ (2023) Efficient bioproduction of 3-hydroxypropionic acid from methanol by a synthetic yeast cell factory. ACS Sustain Chem Eng 11:6445–6453. https://doi.org/10.1021/acssuschemeng.3c00410",
+        "journal-title": "ACS Sustain Chem Eng"
+      },
+      {
+        "key": "1099_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "758",
+        "DOI": "10.1038/s41598-018-19238-9",
+        "volume": "8",
+        "author": "J Yan",
+        "year": "2018",
+        "unstructured": "Yan J, Han B, Gui X, Wang G, Xu L, Yan Y, Madzak C, Pan D, Wang Y, Zha G, Jiao L (2018) Engineering Yarrowia lipolytica to simultaneously produce lipase and single cell protein from agro-industrial wastes for feed. Sci Rep 8:758. https://doi.org/10.1038/s41598-018-19238-9",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "1099_CR39",
+        "doi-asserted-by": "publisher",
+        "first-page": "182",
+        "DOI": "10.1016/j.biotechadv.2017.11.002",
+        "volume": "36",
+        "author": "Z Yang",
+        "year": "2018",
+        "unstructured": "Yang Z, Zhang Z (2018) Engineering strategies for enhanced production of protein and bio-products in Pichia pastoris: a review. Biotechnol Adv 36:182–195. https://doi.org/10.1016/j.biotechadv.2017.11.002",
+        "journal-title": "Biotechnol Adv"
+      },
+      {
+        "key": "1099_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "261",
+        "DOI": "10.1186/s12934-024-02525-8",
+        "volume": "23",
+        "author": "J Yang",
+        "year": "2024",
+        "unstructured": "Yang J, Yang L, Zhao F, Ye C, Han S (2024) De novo biosynthesis of β-arbutin in Komagataella phaffii based on metabolic engineering strategies. Microb Cell Fact 23:261. https://doi.org/10.1186/s12934-024-02525-8",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "issue": "10",
+        "key": "1099_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "1027",
+        "DOI": "10.3390/jof9101027",
+        "volume": "9",
+        "author": "J Zha",
+        "year": "2023",
+        "unstructured": "Zha J, Liu D, Ren J, Liu Z, Wu X (2023) Advances in metabolic engineering of Pichia pastoris strains as powerful cell factories. J Fungi 9(10):1027. https://doi.org/10.3390/jof9101027",
+        "journal-title": "J Fungi"
+      },
+      {
+        "key": "1099_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "4896",
+        "DOI": "10.1038/s41467-025-60247-w",
+        "volume": "16",
+        "author": "C Zhang",
+        "year": "2025",
+        "unstructured": "Zhang C, Fei Q, Fu R, Lackner M, Zhou YJ, Tan T (2025) Economic and sustainable revolution to facilitate one-carbon biomanufacturing. Nat Commun 16:4896. https://doi.org/10.1038/s41467-025-60247-w",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "1099_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "407",
+        "DOI": "10.1016/j.greenca.2025.01.004",
+        "volume": "3",
+        "author": "Q Zhou",
+        "year": "2025",
+        "unstructured": "Zhou Q, Yang J, Zhang W, Jiang W, Chen J, Chen L, Jiang Y, Xin F (2025) Komagataella phaffii: a versatile platform for the production of value-added chemicals. Green Carbon 3:407–418. https://doi.org/10.1016/j.greenca.2025.01.004",
+        "journal-title": "Green Carbon"
+      },
+      {
+        "key": "1099_CR44",
+        "doi-asserted-by": "publisher",
+        "first-page": "407",
+        "DOI": "10.1016/j.enzmictec.2011.06.022",
+        "volume": "49",
+        "author": "T Zhu",
+        "year": "2011",
+        "unstructured": "Zhu T, You L, Gong F, Xie M, Xue Y, Li Y, Ma Y (2011) Combinatorial strategy of sorbitol feeding and low-temperature induction leads to high-level production of alkaline β-mannanase in Pichia pastoris. Enzyme Microb Technol 49:407–412. https://doi.org/10.1016/j.enzmictec.2011.06.022",
+        "journal-title": "Enzyme Microb Technol"
+      },
+      {
+        "key": "1099_CR43",
+        "doi-asserted-by": "publisher",
+        "first-page": "e1800694",
+        "DOI": "10.1002/biot.201800694",
+        "volume": "14",
+        "author": "T Zhu",
+        "year": "2019",
+        "unstructured": "Zhu T, Sun H, Wang M, Li Y (2019) Pichia pastoris as a versatile cell factory for the production of industrial enzymes and chemicals: current status and future perspectives. Biotechnol J 14:e1800694. https://doi.org/10.1002/biot.201800694",
+        "journal-title": "Biotechnol J"
+      }
+    ],
+    "container-title": [
+      "Bioresources and Bioprocessing"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1186/s40643-026-01099-0.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1186/s40643-026-01099-0",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1186/s40643-026-01099-0.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          13
+        ]
+      ],
+      "date-time": "2026-07-13T07:56:17Z",
+      "timestamp": 1783929377000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://link.springer.com/10.1186/s40643-026-01099-0"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          13
+        ]
+      ]
+    },
+    "references-count": 44,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "1099"
+    ],
+    "URL": "https://doi.org/10.1186/s40643-026-01099-0",
+    "relation": {},
+    "ISSN": [
+      "2197-4365"
+    ],
+    "issn-type": [
+      {
+        "value": "2197-4365",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          13
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2 April 2026",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "22 June 2026",
+        "order": 2,
+        "name": "revised",
+        "label": "Revised",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "2 July 2026",
+        "order": 3,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "13 July 2026",
+        "order": 4,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Declarations"
+        }
+      },
+      {
+        "value": "Not applicable.",
+        "order": 2,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Ethics approval and consent to participate"
+        }
+      },
+      {
+        "value": "All authors consented to the publication of this work.",
+        "order": 3,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Consent for publication"
+        }
+      },
+      {
+        "value": "The authors declare that they have no competing interests.",
+        "order": 4,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "102"
+  }
+}

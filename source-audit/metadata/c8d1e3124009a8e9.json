@@ -1,0 +1,195 @@
+{
+  "doi": "10.6084/m9.figshare.25913494.v1",
+  "api_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.25913494.v1",
+  "checked_date": "2026-12-10",
+  "registry": "datacite",
+  "status": "verified_identifier",
+  "metadata": {
+    "doi": "10.6084/m9.figshare.25913494.v1",
+    "prefix": "10.6084",
+    "suffix": "m9.figshare.25913494.v1",
+    "identifiers": [],
+    "alternateIdentifiers": [],
+    "creators": [
+      {
+        "name": "Severinsen, Manja Moelgaard",
+        "givenName": "Manja Moelgaard",
+        "familyName": "Severinsen",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Bachleitner, Simone",
+        "givenName": "Simone",
+        "familyName": "Bachleitner",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Modenese, Viola",
+        "givenName": "Viola",
+        "familyName": "Modenese",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Ata, Özge",
+        "givenName": "Özge",
+        "familyName": "Ata",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Mattanovich, Diethard",
+        "givenName": "Diethard",
+        "familyName": "Mattanovich",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "title": "Efficient production of itaconic acid from the single-carbon substrate methanol with engineered <i>Komagataella phaffii</i>"
+      }
+    ],
+    "publisher": "figshare",
+    "container": {},
+    "publicationYear": 2024,
+    "subjects": [
+      {
+        "subject": "Bioprocessing, bioproduction and bioproducts",
+        "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+        "subjectScheme": "ANZSRC Fields of Research",
+        "classificationCode": "310602"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2024-06-24",
+        "dateType": "Created"
+      },
+      {
+        "date": "2024-06-24",
+        "dateType": "Updated"
+      },
+      {
+        "date": "2024",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsIdenticalTo",
+        "relatedIdentifier": "10.6084/m9.figshare.25913494",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [
+      "34164 Bytes"
+    ],
+    "formats": [],
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Source data to:Efficient production of itaconic acid from the single-carbon substrate methanol with engineered <i>Komagataella phaffii</i>By Severinsen et al., Biotechnology for Biofuels and Bioproducts, 2024DOI: 10.1186/s13068-024-02541-1<br>",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjQvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC42MDg0L005LkZJR1NIQVJFLjI1OTEzNDk0LlYxPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+TWFuamEgTW9lbGdhYXJkIFNldmVyaW5zZW48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPk1hbmphIE1vZWxnYWFyZDwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5TZXZlcmluc2VuPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5TaW1vbmUgQmFjaGxlaXRuZXI8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlNpbW9uZTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5CYWNobGVpdG5lcjwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+VmlvbGEgTW9kZW5lc2U8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlZpb2xhPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPk1vZGVuZXNlPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT7DlnpnZSBBdGE8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPsOWemdlPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkF0YTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+RGlldGhhcmQgTWF0dGFub3ZpY2g8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkRpZXRoYXJkPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPk1hdHRhbm92aWNoPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5FZmZpY2llbnQgcHJvZHVjdGlvbiBvZiBpdGFjb25pYyBhY2lkIGZyb20gdGhlIHNpbmdsZS1jYXJib24gc3Vic3RyYXRlIG1ldGhhbm9sIHdpdGggZW5naW5lZXJlZCAmbHQ7aSZndDtLb21hZ2F0YWVsbGEgcGhhZmZpaSZsdDsvaSZndDs8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+Jmx0O3AgZGlyPSJsdHIiJmd0O1NvdXJjZSBkYXRhIHRvOiZsdDsvcCZndDsmbHQ7cCBkaXI9Imx0ciImZ3Q7RWZmaWNpZW50IHByb2R1Y3Rpb24gb2YgaXRhY29uaWMgYWNpZCBmcm9tIHRoZSBzaW5nbGUtY2FyYm9uIHN1YnN0cmF0ZSBtZXRoYW5vbCB3aXRoIGVuZ2luZWVyZWQgJmx0O2kmZ3Q7S29tYWdhdGFlbGxhIHBoYWZmaWkmbHQ7L2kmZ3Q7Jmx0Oy9wJmd0OyZsdDtwIGRpcj0ibHRyIiZndDtCeSBTZXZlcmluc2VuIGV0IGFsLiwgQmlvdGVjaG5vbG9neSBmb3IgQmlvZnVlbHMgYW5kIEJpb3Byb2R1Y3RzLCAyMDI0Jmx0Oy9wJmd0OyZsdDtwIGRpcj0ibHRyIiZndDtET0k6IDEwLjExODYvczEzMDY4LTAyNC0wMjU0MS0xJmx0Oy9wJmd0OyZsdDtwIGRpcj0ibHRyIiZndDsmbHQ7YnImZ3Q7Jmx0Oy9wJmd0OzwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Qgc2NoZW1lVVJJPSJodHRwOi8vd3d3LmFicy5nb3YuYXUvYXVzc3RhdHMvYWJzQC5uc2YvMC82QkI0MjdBQjk2OTZDMjI1Q0EyNTc0MTgwMDA0NDYzRSIgc3ViamVjdFNjaGVtZT0iQU5aU1JDIEZpZWxkcyBvZiBSZXNlYXJjaCIgY2xhc3NpZmljYXRpb25Db2RlPSIzMTA2MDIiPkJpb3Byb2Nlc3NpbmcsIGJpb3Byb2R1Y3Rpb24gYW5kIGJpb3Byb2R1Y3RzPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPHB1Ymxpc2hlcj5maWdzaGFyZTwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNDwvcHVibGljYXRpb25ZZWFyPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJDcmVhdGVkIj4yMDI0LTA2LTI0PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiPjIwMjQtMDYtMjQ8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkRhdGFzZXQ8L3Jlc291cmNlVHlwZT4KICA8c2l6ZXM+CiAgICA8c2l6ZT4zNDE2NCBCeXRlczwvc2l6ZT4KICA8L3NpemVzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNJZGVudGljYWxUbyI+MTAuNjA4NC9tOS5maWdzaGFyZS4yNTkxMzQ5NDwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8iPkNDIEJZIDQuMDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KPC9yZXNvdXJjZT4=",
+    "url": "https://figshare.com/articles/dataset/Efficient_production_of_itaconic_acid_from_the_single-carbon_substrate_methanol_with_engineered_i_Komagataella_phaffii_i_/25913494/1",
+    "contentUrl": null,
+    "metadataVersion": 1,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 11,
+    "viewsOverTime": [
+      {
+        "yearMonth": "2025-05",
+        "total": 3
+      },
+      {
+        "yearMonth": "2025-05",
+        "total": 3
+      },
+      {
+        "yearMonth": "2025-06",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-03",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-05",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-07",
+        "total": 2
+      }
+    ],
+    "downloadCount": 3,
+    "downloadsOverTime": [
+      {
+        "yearMonth": "2025-05",
+        "total": 1
+      },
+      {
+        "yearMonth": "2025-05",
+        "total": 1
+      },
+      {
+        "yearMonth": "2025-06",
+        "total": 0
+      },
+      {
+        "yearMonth": "2026-03",
+        "total": 0
+      },
+      {
+        "yearMonth": "2026-05",
+        "total": 1
+      },
+      {
+        "yearMonth": "2026-07",
+        "total": 0
+      }
+    ],
+    "referenceCount": 0,
+    "citationCount": 0,
+    "citationsOverTime": [],
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2024-06-24T15:43:11.000Z",
+    "registered": "2024-06-24T15:43:12.000Z",
+    "published": "2024",
+    "updated": "2025-06-01T07:00:59.000Z"
+  }
+}

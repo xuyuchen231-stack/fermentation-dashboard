@@ -1,0 +1,26 @@
+[
+  {
+    "utc": "2026-12-10T01:43:31.1361437Z",
+    "id": 507,
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "message": "系统正在退出新型待机状态 \r\n\r\n原因: Power Button。"
+  },
+  {
+    "utc": "2026-12-10T01:06:46.7492333Z",
+    "id": 506,
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "message": "系统正在进入新型待机状态 \r\n\r\n原因: AC/DC Display Burst Suppressed。"
+  },
+  {
+    "utc": "2026-12-10T01:06:46.7474972Z",
+    "id": 507,
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "message": "系统正在退出新型待机状态 \r\n\r\n原因: AC/DC Display Burst Suppressed。"
+  },
+  {
+    "utc": "2026-12-10T01:06:41.8991482Z",
+    "id": 506,
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "message": "系统正在进入新型待机状态 \r\n\r\n原因: Lid。"
+  }
+]

@@ -1,0 +1,1263 @@
+{
+  "doi": "10.1186/s12934-021-01569-4",
+  "api_url": "https://api.crossref.org/works/10.1186%2Fs12934-021-01569-4",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          22
+        ]
+      ],
+      "date-time": "2026-09-22T01:47:16Z",
+      "timestamp": 1790041636369,
+      "version": "4.0.1"
+    },
+    "reference-count": 87,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              4,
+              7
+            ]
+          ],
+          "date-time": "2021-04-07T00:00:00Z",
+          "timestamp": 1617753600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              4,
+              7
+            ]
+          ],
+          "date-time": "2021-04-07T00:00:00Z",
+          "timestamp": 1617753600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100010661",
+        "name": "Horizon 2020 Framework Programme",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "No 761030 (CARBAFIN)"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "No 761030 (CARBAFIN)"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100010661",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Microb Cell Fact"
+    ],
+    "abstract": "<jats:title>Abstract</jats:title><jats:sec>\n                <jats:title>Background</jats:title>\n                <jats:p>Glucosylglycerol (2-<jats:italic>O</jats:italic>-α-<jats:sc>d</jats:sc>-glucosyl-<jats:italic>sn</jats:italic>-glycerol; GG) is a natural osmolyte from bacteria and plants. It has promising applications as cosmetic and food-and-feed ingredient. Due to its natural scarcity, GG must be prepared through dedicated synthesis, and an industrial bioprocess for GG production has been implemented. This process uses sucrose phosphorylase (SucP)-catalyzed glycosylation of glycerol from sucrose, applying the isolated enzyme in immobilized form. A whole cell-based enzyme formulation might constitute an advanced catalyst for GG production. Here, recombinant production in <jats:italic>Escherichia coli</jats:italic> BL21(DE3) was compared systematically for the SucPs from <jats:italic>Leuconostoc mesenteroides</jats:italic> (LmSucP) and <jats:italic>Bifidobacterium adolescentis</jats:italic> (BaSucP) with the purpose of whole cell catalyst development.</jats:p>\n              </jats:sec><jats:sec>\n                <jats:title>Results</jats:title>\n                <jats:p>Expression from pQE30 and pET21 plasmids in <jats:italic>E. coli</jats:italic> BL21(DE3) gave recombinant protein at 40–50% share of total intracellular protein, with the monomeric LmSucP mostly soluble (≥ 80%) and the homodimeric BaSucP more prominently insoluble (~ 40%). The cell lysate specific activity of LmSucP was 2.8-fold (pET21; 70 ± 24 U/mg; <jats:italic>N</jats:italic> = 5) and 1.4-fold (pQE30; 54 ± 9 U/mg, <jats:italic>N</jats:italic> = 5) higher than that of BaSucP. Synthesis reactions revealed LmSucP was more regio-selective for glycerol glycosylation (~ 88%; position O2 compared to O1) than BaSucP (~ 66%), thus identifying LmSucP as the enzyme of choice for GG production. Fed-batch bioreactor cultivations at controlled low specific growth rate (µ = 0.05 h<jats:sup>−1</jats:sup>; 28 °C) for LmSucP production (pET21) yielded ~ 40 g cell dry mass (CDM)/L with an activity of 2.0 × 10<jats:sup>4</jats:sup> U/g CDM, corresponding to 39 U/mg protein. The same production from the pQE30 plasmid gave a lower yield of 6.5 × 10<jats:sup>3</jats:sup> U/g CDM, equivalent to 13 U/mg. A single freeze–thaw cycle exposed ~ 70% of the intracellular enzyme activity for GG production (~ 65 g/L, ~ 90% yield from sucrose), without releasing it from the cells during the reaction.</jats:p>\n              </jats:sec><jats:sec>\n                <jats:title>Conclusions</jats:title>\n                <jats:p>Compared to BaSucP, LmSucP is preferred for regio-selective GG production. Expression from pET21 and pQE30 plasmids enables high-yield bioreactor production of the enzyme as a whole cell catalyst. The freeze–thaw treated cells represent a highly active, solid formulation of the LmSucP for practical synthesis.</jats:p>\n              </jats:sec>",
+    "DOI": "10.1186/s12934-021-01569-4",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2021,
+          4,
+          7
+        ]
+      ],
+      "date-time": "2021-04-07T08:04:04Z",
+      "timestamp": 1617782644000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 25,
+    "title": [
+      "Whole cell-based catalyst for enzymatic production of the osmolyte 2-O-α-glucosylglycerol"
+    ],
+    "prefix": "10.1186",
+    "volume": "20",
+    "author": [
+      {
+        "given": "Katharina N.",
+        "family": "Schwaiger",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Monika",
+        "family": "Cserjan-Puschmann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gerald",
+        "family": "Striedner",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5030-2643",
+        "authenticated-orcid": false,
+        "given": "Bernd",
+        "family": "Nidetzky",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2021,
+          4,
+          7
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "1569_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "875",
+        "DOI": "10.1039/c0np00067a",
+        "volume": "28",
+        "author": "C Luley-Goedl",
+        "year": "2011",
+        "unstructured": "Luley-Goedl C, Nidetzky B. Glycosides as compatible solutes: biosynthesis and applications. Nat Prod Rep. 2011;28:875–96.",
+        "journal-title": "Nat Prod Rep"
+      },
+      {
+        "key": "1569_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "1628",
+        "DOI": "10.1104/pp.102.017277",
+        "volume": "131",
+        "author": "A Ferjani",
+        "year": "2003",
+        "unstructured": "Ferjani A, Mustardy L, Sulpice R, Marin K, Suzuki I, Hagemann M, et al. Glucosylglycerol, a compatible solute, sustains cell division under salt stress. Plant Physiol. 2003;131:1628–37.",
+        "journal-title": "Plant Physiol"
+      },
+      {
+        "key": "1569_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "83",
+        "DOI": "10.1111/j.1462-2920.2009.02045.x",
+        "volume": "12",
+        "author": "S Klähn",
+        "year": "2010",
+        "unstructured": "Klähn S, Steglich C, Hess WR, Hagemann M. Glucosylglycerate: a secondary compatible solute common to marine cyanobacteria from nitrogen-poor environments. Environ Microbiol. 2010;12:83–94.",
+        "journal-title": "Environ Microbiol"
+      },
+      {
+        "key": "1569_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "223",
+        "DOI": "10.1111/j.1399-3054.1993.tb00146.x",
+        "volume": "87",
+        "author": "G Bianchi",
+        "year": "1993",
+        "unstructured": "Bianchi G, Gamba A, Limiroli R, Pozzi N, Elster R, Salamini F, et al. The unusual sugar composition in leaves of the resurrection plant Myrothamnus flabellifolia. Physiol Plant. 1993;87:223–6.",
+        "journal-title": "Physiol Plant"
+      },
+      {
+        "key": "1569_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "109",
+        "DOI": "10.1023/A:1014473503075",
+        "volume": "35",
+        "author": "JM Farrant",
+        "year": "2001",
+        "unstructured": "Farrant JM, Kruger LA. Longevity of dry Myrothamnus flabellifolius in simulated field conditions. J Plant Growth Regul. 2001;35:109–20.",
+        "journal-title": "J Plant Growth Regul"
+      },
+      {
+        "key": "1569_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "118",
+        "DOI": "10.1016/j.copbio.2020.02.010",
+        "volume": "65",
+        "author": "J Becker",
+        "year": "2020",
+        "unstructured": "Becker J, Wittmann C. Microbial production of extremolytes—high-value active ingredients for nutrition, health care, and well-being. Curr Opin Biotechnol. 2020;65:118–28.",
+        "journal-title": "Curr Opin Biotechnol"
+      },
+      {
+        "key": "1569_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "2056",
+        "DOI": "10.1111/j.1462-2920.2010.02390.x",
+        "volume": "13",
+        "author": "N Empadinhas",
+        "year": "2011",
+        "unstructured": "Empadinhas N, da Costa MS. Diversity, biological roles and biosynthetic pathways for sugar-glycerate containing compatible solutes in bacteria and archaea. Environ Microbiol. 2011;13:2056–77.",
+        "journal-title": "Environ Microbiol"
+      },
+      {
+        "key": "1569_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "623",
+        "DOI": "10.1007/s00253-006-0553-9",
+        "volume": "72",
+        "author": "G Lentzen",
+        "year": "2006",
+        "unstructured": "Lentzen G, Schwarz T. Extremolytes: natural compounds from extremophiles for versatile applications. Appl Microbiol Biotechnol. 2006;72:623–34.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "1569_CR9",
+        "first-page": "24",
+        "volume": "1",
+        "author": "S Schagen",
+        "year": "2017",
+        "unstructured": "Schagen S, Overhagen S, Bilstein A. New data confirm skin revitalizing and stress protection by Glycoin ® natural. Euro Cosmet. 2017;1:24–7.",
+        "journal-title": "Euro Cosmet"
+      },
+      {
+        "key": "1569_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "6131",
+        "DOI": "10.1007/s00253-016-7608-3",
+        "volume": "100",
+        "author": "X Tan",
+        "year": "2016",
+        "unstructured": "Tan X, Luo Q, Lu X. Biosynthesis, biotechnological production, and applications of glucosylglycerols. Appl Microbiol Biotechnol. 2016;100:6131–9.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "1569_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "1821",
+        "DOI": "10.1271/bbb.64.1821",
+        "volume": "64",
+        "author": "F Takenaka",
+        "year": "2000",
+        "unstructured": "Takenaka F, Uchiyama H. Synthesis of α-d-glucosylglycerol by α-glucosidase and some of its characteristics. Biosci Biotechnol Biochem. 2000;64:1821–6.",
+        "journal-title": "Biosci Biotechnol Biochem"
+      },
+      {
+        "key": "1569_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "427",
+        "DOI": "10.31989/ffhd.v5i12.222",
+        "volume": "5",
+        "author": "T Sawangwan",
+        "year": "2015",
+        "unstructured": "Sawangwan T. Glucosylglycerol on performance of prebiotic potential. Funct Food Health Dis. 2015;5:427–36.",
+        "journal-title": "Funct Food Health Dis"
+      },
+      {
+        "key": "1569_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1186/s12934-018-0939-2",
+        "volume": "17",
+        "author": "B Roenneke",
+        "year": "2018",
+        "unstructured": "Roenneke B, Rosenfeldt N, Derya SM, Novak JF, Marin K, Krämer R, et al. Production of the compatible solute α-d-glucosylglycerol by metabolically engineered Corynebacterium glutamicum. Microb Cell Fact. 2018;17:1–14.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "1569_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "2147",
+        "DOI": "10.1007/s00253-014-6273-7",
+        "volume": "99",
+        "author": "X Tan",
+        "year": "2015",
+        "unstructured": "Tan X, Du W, Lu X. Photosynthetic and extracellular production of glucosylglycerol by genetically engineered and gel-encapsulated cyanobacteria. Appl Microbiol Biotechnol. 2015;99:2147–54.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "1569_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "306",
+        "DOI": "10.1002/(SICI)1097-0290(19980205)57:3<306::AID-BIT7>3.0.CO;2-L",
+        "volume": "57",
+        "author": "T Sauer",
+        "year": "1998",
+        "unstructured": "Sauer T, Galinski EA. Bacterial milking: a novel bioprocess for production of compatible solutes. Biotechnol Bioeng. 1998;57:306–13.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "1569_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "10",
+        "DOI": "10.2174/22115501113026660037",
+        "volume": "3",
+        "author": "H Kunte",
+        "year": "2014",
+        "unstructured": "Kunte H, Lentzen G, Galinski E. Industrial production of the cell protectant ectoine: protection mechanisms, processes, and products. Curr Biotechnol. 2014;3:10–25.",
+        "journal-title": "Curr Biotechnol"
+      },
+      {
+        "key": "1569_CR17",
+        "first-page": "276",
+        "volume": "48",
+        "author": "C Luley-Goedl",
+        "year": "2010",
+        "unstructured": "Luley-Goedl C, Sawangwan T, Mueller M, Schwarz A, Nidetzky B. Biocatalytic process for production of α-glucosylglycerol using sucrose phosphorylase. Food Technol Biotechnol. 2010;48:276–83.",
+        "journal-title": "Food Technol Biotechnol"
+      },
+      {
+        "key": "1569_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1371/journal.pone.0086548",
+        "volume": "9",
+        "author": "T Nihira",
+        "year": "2014",
+        "unstructured": "Nihira T, Saito Y, Ohtsubo K, Nakai H, Kitaoka M. 2-O-α-d-glucosylglycerol phosphorylase from Bacillus selenitireducens MLS10 possessing hydrolytic activity on β-d-glucose 1-phosphate. PLoS ONE. 2014;9:1–10.",
+        "journal-title": "PLoS ONE"
+      },
+      {
+        "key": "1569_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "18067",
+        "DOI": "10.1074/jbc.M114.573212",
+        "volume": "289",
+        "author": "KK Touhara",
+        "year": "2014",
+        "unstructured": "Touhara KK, Nihira T, Kitaoka M, Nakai H, Fushinobu S. Structural basis for reversible phosphorolysis and hydrolysis reactions of 2-O-α-glucosylglycerol phosphorylase. J Biol Chem. 2014;289:18067–75.",
+        "journal-title": "J Biol Chem"
+      },
+      {
+        "key": "1569_CR20",
+        "doi-asserted-by": "publisher",
+        "first-page": "3183",
+        "DOI": "10.1007/s00253-018-8856-1",
+        "volume": "102",
+        "author": "J Franceus",
+        "year": "2018",
+        "unstructured": "Franceus J, Decuyper L, D’hooghe M, Desmet T. Exploring the sequence diversity in glycoside hydrolase family 13_18 reveals a novel glucosylglycerol phosphorylase. Appl Microbiol Biotechnol. 2018;102:3183–91.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "1569_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "15249",
+        "DOI": "10.1021/acs.jafc.0c04851",
+        "volume": "68",
+        "author": "T Zhang",
+        "year": "2020",
+        "unstructured": "Zhang T, Yang J, Tian C, Ren C, Chen P, Men Y, et al. High-yield biosynthesis of glucosylglycerol through coupling phosphorolysis and transglycosylation reactions. J Agric Food Chem. 2020;68:15249–56.",
+        "journal-title": "J Agric Food Chem"
+      },
+      {
+        "key": "1569_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "10086",
+        "DOI": "10.1002/anie.200803562",
+        "volume": "47",
+        "author": "C Goedl",
+        "year": "2008",
+        "unstructured": "Goedl C, Sawangwan T, Mueller M, Schwarz A, Nidetzky B. A high-yielding biocatalytic process for the production of 2-O-(α-d-glucopyranosyl)-sn-glycerol, a natural osmolyte and useful moisturizing ingredient. Angew Chem Int Ed. 2008;47:10086–9.",
+        "journal-title": "Angew Chem Int Ed"
+      },
+      {
+        "key": "1569_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "15867",
+        "DOI": "10.1002/anie.201507710",
+        "volume": "54",
+        "author": "P Wildberger",
+        "year": "2015",
+        "unstructured": "Wildberger P, Pfeiffer M, Brecker L, Nidetzky B. Diastereoselective synthesis of glycosyl phosphates by using a phosphorylase-phosphatase combination catalyst. Angew Chem Int Ed. 2015;54:15867–71.",
+        "journal-title": "Angew Chem Int Ed"
+      },
+      {
+        "key": "1569_CR24",
+        "unstructured": "Franceus J. Exploring and engineering the functional diversity of glycoside phosphorylases[dissertation]. Ghent: Ghent University; 2019."
+      },
+      {
+        "key": "1569_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "2526",
+        "DOI": "10.3390/ijms21072526",
+        "volume": "21",
+        "author": "J Franceus",
+        "year": "2020",
+        "unstructured": "Franceus J, Desmet T. Sucrose phosphorylase and related enzymes in glycoside hydrolase family 13: discovery, application and engineering. Int J Mol Sci. 2020;21:2526.",
+        "journal-title": "Int J Mol Sci"
+      },
+      {
+        "key": "1569_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "131",
+        "DOI": "10.1016/j.jbiotec.2017.01.019",
+        "volume": "257",
+        "author": "JM Bolivar",
+        "year": "2017",
+        "unstructured": "Bolivar JM, Luley-Goedl C, Leitner E, Sawangwan T, Nidetzky B. Production of glucosyl glycerol by immobilized sucrose phosphorylase: options for enzyme fixation on a solid support and application in microscale flow format. J Biotechnol. 2017;257:131–8.",
+        "journal-title": "J Biotechnol"
+      },
+      {
+        "key": "1569_CR27",
+        "first-page": "1",
+        "volume": "1900349",
+        "author": "C Zhong",
+        "year": "2019",
+        "unstructured": "Zhong C, Nidetzky B. Three-enzyme phosphorylase cascade for integrated production of short-chain cellodextrins. Biotechnol J. 2019;1900349:1–9.",
+        "journal-title": "Biotechnol J"
+      },
+      {
+        "key": "1569_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "77",
+        "DOI": "10.1016/j.jbiotec.2006.11.019",
+        "volume": "129",
+        "author": "C Goedl",
+        "year": "2007",
+        "unstructured": "Goedl C, Schwarz A, Minani A, Nidetzky B. Recombinant sucrose phosphorylase from Leuconostoc mesenteroides: characterization, kinetic studies of transglucosylation, and application of immobilised enzyme for production of α-d-glucose 1-phosphate. J Biotechnol. 2007;129:77–86.",
+        "journal-title": "J Biotechnol"
+      },
+      {
+        "key": "1569_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "37",
+        "DOI": "10.1007/BF02921513",
+        "volume": "27",
+        "author": "MCB Pimentel",
+        "year": "1991",
+        "unstructured": "Pimentel MCB, Ferreira MSS. Immobilized sucrose phosphorylase from Leuconostoc mesenteroides. Appl Biochem Biotechnol. 1991;27:37–43.",
+        "journal-title": "Appl Biochem Biotechnol"
+      },
+      {
+        "key": "1569_CR30",
+        "doi-asserted-by": "publisher",
+        "first-page": "161",
+        "DOI": "10.1002/cctc.201601019",
+        "volume": "9",
+        "author": "D Valikhani",
+        "year": "2017",
+        "unstructured": "Valikhani D, Bolivar JM, Pfeiffer M, Nidetzky B. Multivalency effects on the immobilization of sucrose phosphorylase in flow microchannels and their use in the development of a high-performance biocatalytic microreactor. ChemCatChem. 2017;9:161–6.",
+        "journal-title": "ChemCatChem"
+      },
+      {
+        "key": "1569_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "2074",
+        "DOI": "10.1016/j.procbio.2011.08.002",
+        "volume": "46",
+        "author": "K De Winter",
+        "year": "2011",
+        "unstructured": "De Winter K, Cerdobbel A, Soetaert W, Desmet T. Operational stability of immobilized sucrose phosphorylase: continuous production of α-glucose-1-phosphate at elevated temperatures. Process Biochem. 2011;46:2074–8.",
+        "journal-title": "Process Biochem"
+      },
+      {
+        "key": "1569_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "11333",
+        "DOI": "10.3390/ijms130911333",
+        "volume": "13",
+        "author": "K De Winter",
+        "year": "2012",
+        "unstructured": "De Winter K, Soetaert W, Desmet T. An imprinted cross-linked enzyme aggregate (iCLEA) of sucrose phosphorylase: combining improved stability with altered specificity. Int J Mol Sci. 2012;13:11333–42.",
+        "journal-title": "Int J Mol Sci"
+      },
+      {
+        "key": "1569_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "163",
+        "DOI": "10.1016/S0065-2164(08)70080-7",
+        "volume": "32",
+        "author": "EJ Vandamme",
+        "year": "1987",
+        "unstructured": "Vandamme EJ, Van Loo J, Machtelinckx L, De Laporte A. Microbial sucrose phosphorylase: fermentation process, properties, and biotechnical applications. Adv Appl Microbiol. 1987;32:163–201.",
+        "journal-title": "Adv Appl Microbiol"
+      },
+      {
+        "key": "1569_CR34",
+        "first-page": "1",
+        "volume": "2000063",
+        "author": "KN Schwaiger",
+        "year": "2020",
+        "unstructured": "Schwaiger KN, Voit A, Dobiašová H, Luley C, Wiltschi B, Nidetzky B. Plasmid design for tunable two-enzyme co-expression promotes whole-cell production of cellobiose. Biotechnol J. 2020;2000063:1–10.",
+        "journal-title": "Biotechnol J"
+      },
+      {
+        "key": "1569_CR35",
+        "first-page": "281",
+        "volume": "39",
+        "author": "M Kitaoka",
+        "year": "1992",
+        "unstructured": "Kitaoka M, Sasaki T, Taniguchi H. Conversion of sucrose into cellobiose using sucrose phosphorylase, xylose isomerase and cellobiose phosphorylase. Denpun Kagaku. 1992;39:281–3.",
+        "journal-title": "Denpun Kagaku"
+      },
+      {
+        "key": "1569_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "219",
+        "DOI": "10.1007/s00253-003-1534-x",
+        "volume": "65",
+        "author": "LAM Van Den Broek",
+        "year": "2004",
+        "unstructured": "Van Den Broek LAM, Van Boxtel EL, Kievit RP, Verhoef R, Beldman G, Voragen AGJ. Physico-chemical and transglucosylation properties of recombinant sucrose phosphorylase from Bifidobacterium adolescentis DSM20083. Appl Microbiol Biotechnol. 2004;65:219–27.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "1569_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "10",
+        "DOI": "10.1002/elsc.201000065",
+        "volume": "11",
+        "author": "D Aerts",
+        "year": "2011",
+        "unstructured": "Aerts D, Verhaeghe T, De Mey M, Desmet T, Soetaert W. A constitutive expression system for high-throughput screening. Eng Life Sci. 2011;11:10–9.",
+        "journal-title": "Eng Life Sci"
+      },
+      {
+        "key": "1569_CR38",
+        "first-page": "1805",
+        "volume": "55",
+        "author": "T Koga",
+        "year": "1991",
+        "unstructured": "Koga T, Nakamura K, Shirokane Y, Mizusawa K, Kitao S, Kikuchi M. Purification and some properties of sucrose phosphorylase from Leuconostoc mesenteroides. Agric Biol Chem. 1991;55:1805–10.",
+        "journal-title": "Agric Biol Chem"
+      },
+      {
+        "key": "1569_CR39",
+        "doi-asserted-by": "publisher",
+        "first-page": "179",
+        "DOI": "10.1016/0922-338X(92)90157-P",
+        "volume": "73",
+        "author": "S Kitoa",
+        "year": "1992",
+        "unstructured": "Kitoa S, Nakano E. Cloning of the sucrose phosphorylase gene from Leuconostoc mesenteroides and its overexpression using a “sleeper” bacteriophage vector. J Ferment. 1992;73:179–84.",
+        "journal-title": "J Ferment"
+      },
+      {
+        "key": "1569_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "322",
+        "DOI": "10.1271/bbb.60.322",
+        "volume": "60",
+        "author": "H Kawasaki",
+        "year": "1996",
+        "unstructured": "Kawasaki H, Nakamura N, Ohmori M, Sakai T. Cloning and expression in Escherichia coli of sucrose phosphorylase gene from Leuconostoc mesenteroides No. 165. Biosci Biotechnol Biochem. 1996;60:322–4.",
+        "journal-title": "Biosci Biotechnol Biochem"
+      },
+      {
+        "key": "1569_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "3135",
+        "DOI": "10.1002/jctb.5665",
+        "volume": "93",
+        "author": "L Su",
+        "year": "2018",
+        "unstructured": "Su L, Wang T, Yu L, Wu J. Highly efficient extracellular expression of naturally cytoplasmic Leuconostoc mesenteroides sucrose phosphorylase. J Chem Technol Biotechnol. 2018;93:3135–42.",
+        "journal-title": "J Chem Technol Biotechnol"
+      },
+      {
+        "key": "1569_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "749",
+        "DOI": "10.1007/s10529-007-9608-y",
+        "volume": "30",
+        "author": "JH Lee",
+        "year": "2008",
+        "unstructured": "Lee JH, Moon YH, Kim N, Kim YM, Kang HK, Jung JY, et al. Cloning and expression of the sucrose phosphorylase gene from Leuconostoc mesenteroides in Escherichia coli. Biotechnol Lett. 2008;30:749–54.",
+        "journal-title": "Biotechnol Lett"
+      },
+      {
+        "key": "1569_CR43",
+        "doi-asserted-by": "publisher",
+        "first-page": "612",
+        "DOI": "10.1016/j.enzmictec.2005.11.008",
+        "volume": "39",
+        "author": "JH Lee",
+        "year": "2006",
+        "unstructured": "Lee JH, Yoon SH, Nam SH, Moon YH, Moon YY, Kim D. Molecular cloning of a gene encoding the sucrose phosphorylase from Leuconostoc mesenteroides B-1149 and the expression in Escherichia coli. Enzyme Microb Technol. 2006;39:612–20.",
+        "journal-title": "Enzyme Microb Technol"
+      },
+      {
+        "key": "1569_CR44",
+        "doi-asserted-by": "publisher",
+        "first-page": "1156",
+        "DOI": "10.1021/bi0356395",
+        "volume": "43",
+        "author": "D Sprogøe",
+        "year": "2004",
+        "unstructured": "Sprogøe D, Van Den Broek LAM, Mirza O, Kastrup JS, Voragen AGJ, Gajhede M, et al. Crystal structure of sucrose phosphorylase from Bifidobacterium adolescentis. Biochemistry. 2004;43:1156–62.",
+        "journal-title": "Biochemistry"
+      },
+      {
+        "key": "1569_CR45",
+        "doi-asserted-by": "publisher",
+        "first-page": "81",
+        "DOI": "10.1016/j.molcatb.2013.06.014",
+        "volume": "96",
+        "author": "T Verhaeghe",
+        "year": "2013",
+        "unstructured": "Verhaeghe T, Diricks M, Aerts D, Soetaert W, Desmet T. Mapping the acceptor site of sucrose phosphorylase from Bifidobacterium adolescentis by alanine scanning. J Mol Catal B Enzym. 2013;96:81–8.",
+        "journal-title": "J Mol Catal B Enzym"
+      },
+      {
+        "key": "1569_CR46",
+        "doi-asserted-by": "publisher",
+        "first-page": "113",
+        "DOI": "10.1016/j.jbiotec.2004.08.004",
+        "volume": "115",
+        "author": "HP Sørensen",
+        "year": "2005",
+        "unstructured": "Sørensen HP, Mortensen KK. Advanced genetic strategies for recombinant protein expression in Escherichia coli. J Biotechnol. 2005;115:113–28.",
+        "journal-title": "J Biotechnol"
+      },
+      {
+        "key": "1569_CR47",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1186/1475-2859-12-26",
+        "volume": "12",
+        "author": "S Balzer",
+        "year": "2013",
+        "unstructured": "Balzer S, Kucharova V, Megerle J, Lale R, Brautaset T, Valla S. A comparative analysis of the properties of regulated promoter systems commonly used for recombinant gene expression in Escherichia coli. Microb Cell Fact. 2013;12:1–14.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "1569_CR48",
+        "doi-asserted-by": "publisher",
+        "first-page": "729",
+        "DOI": "10.1111/j.1742-4658.2010.07991.x",
+        "volume": "278",
+        "author": "H Tegel",
+        "year": "2011",
+        "unstructured": "Tegel H, Ottosson J, Hober S. Enhancing the protein production levels in Escherichia coli with a strong promoter. FEBS J. 2011;278:729–39.",
+        "journal-title": "FEBS J"
+      },
+      {
+        "key": "1569_CR49",
+        "doi-asserted-by": "publisher",
+        "first-page": "3139",
+        "DOI": "10.1002/j.1460-2075.1987.tb02624.x",
+        "volume": "6",
+        "author": "M Brunner",
+        "year": "1987",
+        "unstructured": "Brunner M, Bujard H. Promoter recognition and promoter strength in the Escherichia coli system. EMBO J. 1987;6:3139–44.",
+        "journal-title": "EMBO J"
+      },
+      {
+        "key": "1569_CR50",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1186/s12934-016-0610-8",
+        "volume": "15",
+        "author": "M Jahn",
+        "year": "2016",
+        "unstructured": "Jahn M, Vorpahl C, Hübschmann T, Harms H, Müller S. Copy number variability of expression plasmids determined by cell sorting and droplet digital PCR. Microb Cell Fact. 2016;15:1–12.",
+        "journal-title": "Microb Cell Fact"
+      },
+      {
+        "key": "1569_CR51",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.3389/fbioe.2015.00127",
+        "volume": "3",
+        "author": "I Freudenau",
+        "year": "2015",
+        "unstructured": "Freudenau I, Lutter P, Baier R, Schleef M, Bednarz H, Lara AR, et al. ColE1-plasmid production in Escherichia coli: mathematical simulation and experimental validation. Front Bioeng Biotechnol. 2015;3:1–14.",
+        "journal-title": "Front Bioeng Biotechnol"
+      },
+      {
+        "key": "1569_CR52",
+        "doi-asserted-by": "publisher",
+        "first-page": "845",
+        "DOI": "10.1128/jb.151.2.845-854.1982",
+        "volume": "151",
+        "author": "L Schmidt",
+        "year": "1982",
+        "unstructured": "Schmidt L, Inselburg J. ColE1 copy number mutants. J Bacteriol. 1982;151:845–54.",
+        "journal-title": "J Bacteriol"
+      },
+      {
+        "key": "1569_CR53",
+        "doi-asserted-by": "publisher",
+        "first-page": "871",
+        "DOI": "10.1016/0092-8674(84)90282-4",
+        "volume": "38",
+        "author": "J Tomizawa",
+        "year": "1984",
+        "unstructured": "Tomizawa J, Som T. Control of cole 1 plasmid replication: enhancement of binding of RNA I to the primer transcript by the rom protein. Cell. 1984;38:871–8.",
+        "journal-title": "Cell"
+      },
+      {
+        "key": "1569_CR54",
+        "doi-asserted-by": "publisher",
+        "first-page": "58",
+        "DOI": "10.2174/187221510790410822",
+        "volume": "4",
+        "author": "C Manel",
+        "year": "2010",
+        "unstructured": "Manel C. Modulation of ColE1-like plasmid replication for recombinant gene expression. Recent Adv DNA Gene Seq. 2010;4:58–73.",
+        "journal-title": "Recent Adv DNA Gene Seq"
+      },
+      {
+        "key": "1569_CR55",
+        "doi-asserted-by": "publisher",
+        "first-page": "9448",
+        "DOI": "10.1021/bi025927l",
+        "volume": "41",
+        "author": "AB Mason",
+        "year": "2002",
+        "unstructured": "Mason AB, He QY, Halbrooks PJ, Everse SJ, Gumerov DR, Kaltashov IA, et al. Differential effect of a His tag at the N- and C-termini: functional studies with recombinant human serum transferrin. Biochemistry. 2002;41:9448–54.",
+        "journal-title": "Biochemistry"
+      },
+      {
+        "key": "1569_CR56",
+        "doi-asserted-by": "publisher",
+        "first-page": "103",
+        "DOI": "10.1016/j.pep.2008.01.009",
+        "volume": "59",
+        "author": "CG Xu",
+        "year": "2008",
+        "unstructured": "Xu CG, Fan XJ, Fu YJ, Liang AH. Effect of location of the His-tag on the production of soluble and functional Buthus martensii Karsch insect toxin. Protein Expr Purif. 2008;59:103–9.",
+        "journal-title": "Protein Expr Purif"
+      },
+      {
+        "key": "1569_CR57",
+        "doi-asserted-by": "publisher",
+        "first-page": "217",
+        "DOI": "10.1023/B:jsfg.0000031965.37625.0e",
+        "volume": "5",
+        "author": "EA Woestenenk",
+        "year": "2004",
+        "unstructured": "Woestenenk EA, Hammarström M, van den Berg S, Härd T, Berglund H. His tag effect on solubility of human proteins produced in Escherichia coli: a comparison between four expression vectors. J Struct Funct Genomics. 2004;5:217–29.",
+        "journal-title": "J Struct Funct Genomics"
+      },
+      {
+        "key": "1569_CR58",
+        "doi-asserted-by": "publisher",
+        "first-page": "488",
+        "DOI": "10.1093/abbs/gmv036",
+        "volume": "47",
+        "author": "WJ Park",
+        "year": "2015",
+        "unstructured": "Park WJ, You SH, Choi HA, Chu YJ, Kim GJ. Over-expression of recombinant proteins with N-terminal His-tag via subcellular uneven distribution in Escherichia coli. Acta Biochim Biophys Sin (Shanghai). 2015;47:488–95.",
+        "journal-title": "Acta Biochim Biophys Sin (Shanghai)"
+      },
+      {
+        "key": "1569_CR59",
+        "doi-asserted-by": "publisher",
+        "first-page": "1327",
+        "DOI": "10.1016/j.jmb.2004.07.002",
+        "volume": "341",
+        "author": "K Gunasekaran",
+        "year": "2004",
+        "unstructured": "Gunasekaran K, Tsai CJ, Nussinov R. Analysis of ordered and disordered protein complexes reveals structural features discriminating between stable and unstable monomers. J Mol Biol. 2004;341:1327–41.",
+        "journal-title": "J Mol Biol"
+      },
+      {
+        "key": "1569_CR60",
+        "doi-asserted-by": "publisher",
+        "first-page": "61",
+        "DOI": "10.1016/j.pbiomolbio.2008.05.004",
+        "volume": "98",
+        "author": "JAO Rumfeldt",
+        "year": "2008",
+        "unstructured": "Rumfeldt JAO, Galvagnion C, Vassall KA, Meiering EM. Conformational stability and folding mechanisms of dimeric proteins. Prog Biophys Mol Biol. 2008;98:61–84.",
+        "journal-title": "Prog Biophys Mol Biol"
+      },
+      {
+        "key": "1569_CR61",
+        "doi-asserted-by": "publisher",
+        "first-page": "1607",
+        "DOI": "10.1007/PL00012487",
+        "volume": "59",
+        "author": "DA Dougan",
+        "year": "2002",
+        "unstructured": "Dougan DA, Mogk A, Bukau B. Protein folding and degradation in bacteria: to degrade or not to degrade? That is the question. Cell Mol Life Sci. 2002;59:1607–16.",
+        "journal-title": "Cell Mol Life Sci"
+      },
+      {
+        "key": "1569_CR62",
+        "doi-asserted-by": "publisher",
+        "first-page": "311",
+        "DOI": "10.1080/10242420600986811",
+        "volume": "24",
+        "author": "J Seibel",
+        "year": "2006",
+        "unstructured": "Seibel J, Jördening H-J, Buchholz K. Glycosylation with activated sugars using glycosyltransferases and transglycosidases. Biocatal Biotransform. 2006;24:311–42.",
+        "journal-title": "Biocatal Biotransform"
+      },
+      {
+        "key": "1569_CR63",
+        "doi-asserted-by": "publisher",
+        "first-page": "2933",
+        "DOI": "10.1002/bit.27471",
+        "volume": "117",
+        "author": "M Klimacek",
+        "year": "2020",
+        "unstructured": "Klimacek M, Sigg A, Nidetzky B. On the donor substrate dependence of group-transfer reactions by hydrolytic enzymes: insight from kinetic analysis of sucrose phosphorylase-catalyzed transglycosylation. Biotechnol Bioeng. 2020;117:2933–43.",
+        "journal-title": "Biotechnol Bioeng"
+      },
+      {
+        "key": "1569_CR64",
+        "doi-asserted-by": "publisher",
+        "first-page": "2333",
+        "DOI": "10.1002/cbic.200900429",
+        "volume": "10",
+        "author": "C Goedl",
+        "year": "2009",
+        "unstructured": "Goedl C, Nidetzky B. Sucrose phosphorylase harbouring a redesigned, glycosyltransferase-like active site exhibits retaining glucosyl transfer in the absence of a covalent intermediate. ChemBioChem. 2009;10:2333–7.",
+        "journal-title": "ChemBioChem"
+      },
+      {
+        "key": "1569_CR65",
+        "doi-asserted-by": "publisher",
+        "first-page": "3814",
+        "DOI": "10.1016/j.febslet.2007.07.004",
+        "volume": "581",
+        "author": "M Mueller",
+        "year": "2007",
+        "unstructured": "Mueller M, Nidetzky B. Dissecting differential binding of fructose and phosphate as leaving group/nucleophile of glucosyl transfer catalyzed by sucrose phosphorylase. FEBS Lett. 2007;581:3814–8.",
+        "journal-title": "FEBS Lett"
+      },
+      {
+        "key": "1569_CR66",
+        "doi-asserted-by": "publisher",
+        "first-page": "35576",
+        "DOI": "10.1074/jbc.M605611200",
+        "volume": "281",
+        "author": "O Mirza",
+        "year": "2006",
+        "unstructured": "Mirza O, Skov LK, Sprogøe D, Van Den Broek LAM, Beldman G, Kastrup JS, et al. Structural rearrangements of sucrose phosphorylase from Bifidobacterium adolescentis during sucrose conversion. J Biol Chem. 2006;281:35576–84.",
+        "journal-title": "J Biol Chem"
+      },
+      {
+        "key": "1569_CR67",
+        "doi-asserted-by": "publisher",
+        "first-page": "1492",
+        "DOI": "10.1016/j.carres.2010.03.035",
+        "volume": "345",
+        "author": "C Luley-Goedl",
+        "year": "2010",
+        "unstructured": "Luley-Goedl C, Nidetzky B. Small-molecule glucosylation by sucrose phosphorylase: structure–activity relationships for acceptor substrates revisited. Carbohydr Res. 2010;345:1492–6.",
+        "journal-title": "Carbohydr Res"
+      },
+      {
+        "key": "1569_CR68",
+        "doi-asserted-by": "publisher",
+        "first-page": "599",
+        "DOI": "10.1016/0022-2836(91)90499-V",
+        "volume": "222",
+        "author": "SB Zimmerman",
+        "year": "1991",
+        "unstructured": "Zimmerman SB, Trach SO. Estimation of macromolecule concentrations and excluded volume effects for the cytoplasm of Escherichia coli. J Mol Biol. 1991;222:599–620.",
+        "journal-title": "J Mol Biol"
+      },
+      {
+        "key": "1569_CR69",
+        "doi-asserted-by": "publisher",
+        "first-page": "211",
+        "DOI": "10.1016/0003-2697(82)90340-2",
+        "volume": "120",
+        "author": "H Felix",
+        "year": "1982",
+        "unstructured": "Felix H. Permeabilized cells. Anal Biochem. 1982;120:211–34.",
+        "journal-title": "Anal Biochem"
+      },
+      {
+        "key": "1569_CR70",
+        "doi-asserted-by": "publisher",
+        "first-page": "213",
+        "DOI": "10.1046/j.1365-2672.2000.00971.x",
+        "volume": "88",
+        "author": "IM Helander",
+        "year": "2000",
+        "unstructured": "Helander IM, Mattila-Sandholm T. Fluorometric assessment of Gram-negative bacterial permeabilization. J Appl Microbiol. 2000;88:213–9.",
+        "journal-title": "J Appl Microbiol"
+      },
+      {
+        "key": "1569_CR71",
+        "doi-asserted-by": "publisher",
+        "first-page": "6040",
+        "DOI": "10.1021/acs.chemrev.8b00520",
+        "volume": "119",
+        "author": "S Guha",
+        "year": "2019",
+        "unstructured": "Guha S, Ghimire J, Wu E, Wimley WC. Mechanistic landscape of membrane-permeabilizing peptides. Chem Rev. 2019;119:6040–85.",
+        "journal-title": "Chem Rev"
+      },
+      {
+        "key": "1569_CR72",
+        "doi-asserted-by": "publisher",
+        "first-page": "3729",
+        "DOI": "10.1007/s12010-015-1540-3",
+        "volume": "175",
+        "author": "C Weyler",
+        "year": "2015",
+        "unstructured": "Weyler C, Heinzle E. Multistep synthesis of UDP-glucose using tailored, permeabilized cells of E. coli. Appl Biochem Biotechnol. 2015;175:3729–36.",
+        "journal-title": "Appl Biochem Biotechnol"
+      },
+      {
+        "key": "1569_CR73",
+        "doi-asserted-by": "publisher",
+        "first-page": "300",
+        "DOI": "10.1016/j.enzmictec.2004.07.023",
+        "volume": "37",
+        "author": "M Cánovas",
+        "year": "2005",
+        "unstructured": "Cánovas M, Torroglosa T, Iborra JL. Permeabilization of Escherichia coli cells in the biotransformation of trimethylammonium compounds into L-carnitine. Enzyme Microb Technol. 2005;37:300–8.",
+        "journal-title": "Enzyme Microb Technol"
+      },
+      {
+        "key": "1569_CR74",
+        "doi-asserted-by": "publisher",
+        "first-page": "35",
+        "DOI": "10.1007/PL00008954",
+        "volume": "17",
+        "author": "I Gehmlich",
+        "year": "1997",
+        "unstructured": "Gehmlich I, Pohl HD, Knorre WA. Laboratory-scale permeabilization of Escherichia coli cells for recovery of a small recombinant protein—Staphylokinase. Bioprocess Eng. 1997;17:35–8.",
+        "journal-title": "Bioprocess Eng"
+      },
+      {
+        "key": "1569_CR75",
+        "doi-asserted-by": "publisher",
+        "first-page": "473",
+        "DOI": "10.1016/0011-2240(74)90115-1",
+        "volume": "11",
+        "author": "E Israeli",
+        "year": "1974",
+        "unstructured": "Israeli E, Giberman E, Kohn A. Membrane malfunctions in freeze-dried Escherichia coli. Cryobiology. 1974;11:473–7.",
+        "journal-title": "Cryobiology"
+      },
+      {
+        "key": "1569_CR76",
+        "doi-asserted-by": "publisher",
+        "first-page": "730",
+        "DOI": "10.1007/s00253-006-0811-x",
+        "volume": "74",
+        "author": "RR Chen",
+        "year": "2007",
+        "unstructured": "Chen RR. Permeability issues in whole-cell bioprocesses and cellular membrane engineering. Appl Microbiol Biotechnol. 2007;74:730–8.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "1569_CR77",
+        "doi-asserted-by": "publisher",
+        "first-page": "266",
+        "DOI": "10.1021/op1002165",
+        "volume": "15",
+        "author": "P Tufvesson",
+        "year": "2011",
+        "unstructured": "Tufvesson P, Lima-Ramos J, Nordblad M, Woodley JM. Guidelines and cost analysis for catalyst production in biocatalytic processes. Org Process Res Dev. 2011;15:266–74.",
+        "journal-title": "Org Process Res Dev"
+      },
+      {
+        "key": "1569_CR78",
+        "doi-asserted-by": "publisher",
+        "first-page": "490",
+        "DOI": "10.1186/s40064-015-1313-z",
+        "volume": "4",
+        "author": "C Toeroek",
+        "year": "2015",
+        "unstructured": "Toeroek C, Cserjan-Puschmann M, Bayer K, Striedner G. Fed-batch like cultivation in a micro-bioreactor: screening conditions relevant for Escherichia coli based production processes. Springerplus. 2015;4:490.",
+        "journal-title": "Springerplus"
+      },
+      {
+        "key": "1569_CR79",
+        "first-page": "55",
+        "volume": "235",
+        "author": "CA Woodall",
+        "year": "2003",
+        "unstructured": "Woodall CA. Electroporation of E. coli. Methods Mol Biol. 2003;235:55–60.",
+        "journal-title": "Methods Mol Biol."
+      },
+      {
+        "key": "1569_CR80",
+        "doi-asserted-by": "publisher",
+        "first-page": "2192",
+        "DOI": "10.1093/nar/18.8.2192",
+        "volume": "18",
+        "author": "DK Summers",
+        "year": "1990",
+        "unstructured": "Summers DK, Withers HL. Electrotransfer: direct transfer of bacterial plasmid DNA by electroporataon. Nucleic Acids Res. 1990;18:2192.",
+        "journal-title": "Nucleic Acids Res"
+      },
+      {
+        "key": "1569_CR81",
+        "doi-asserted-by": "publisher",
+        "first-page": "385",
+        "DOI": "10.1042/bj3410385",
+        "volume": "341",
+        "author": "C Eis",
+        "year": "1999",
+        "unstructured": "Eis C, Nidetzky B. Characterization of trehalose phosphorylase from Schizophyllum commune. Biochem J. 1999;341:385–93.",
+        "journal-title": "Biochem J"
+      },
+      {
+        "key": "1569_CR82",
+        "unstructured": "Analyze Menu, Gels Submenu. https://imagej.nih.gov/ij/docs/menus/analyze.html#gels. Accessed 23 Jan 2021."
+      },
+      {
+        "key": "1569_CR83",
+        "doi-asserted-by": "publisher",
+        "first-page": "3802",
+        "DOI": "10.1128/AEM.00365-13",
+        "volume": "79",
+        "author": "J Mairhofer",
+        "year": "2013",
+        "unstructured": "Mairhofer J, Scharl T, Marisch K, Cserjan-Puschmann M, Striedner G. Comparative transcription profiling and in-depth characterization of plasmid-based and plasmid-free Escherichia coli expression systems under production conditions. Appl Environ Microbiol. 2013;79:3802–12.",
+        "journal-title": "Appl Environ Microbiol"
+      },
+      {
+        "key": "1569_CR84",
+        "doi-asserted-by": "publisher",
+        "first-page": "43",
+        "DOI": "10.1007/s002530051612",
+        "volume": "53",
+        "author": "M Cserjan-Puschmann",
+        "year": "1999",
+        "unstructured": "Cserjan-Puschmann M, Kramer W, Duerrschmid E, Striedner G, Bayer K. Metabolic approaches for the optimisation of recombinant fermentation processes. Appl Microbiol Biotechnol. 1999;53:43–50.",
+        "journal-title": "Appl Microbiol Biotechnol"
+      },
+      {
+        "key": "1569_CR85",
+        "doi-asserted-by": "publisher",
+        "first-page": "105571",
+        "DOI": "10.1016/j.pep.2020.105571",
+        "volume": "169",
+        "author": "D Yao",
+        "year": "2020",
+        "unstructured": "Yao D, Fan J, Han R, Xiao J, Li Q, Xu G, et al. Enhancing soluble expression of sucrose phosphorylase in Escherichia coli by molecular chaperones. Protein Expr Purif. 2020;169:105571.",
+        "journal-title": "Protein Expr Purif"
+      },
+      {
+        "key": "1569_CR86",
+        "doi-asserted-by": "publisher",
+        "first-page": "93",
+        "DOI": "10.1007/s10930-017-9754-6",
+        "volume": "37",
+        "author": "H Zhang",
+        "year": "2018",
+        "unstructured": "Zhang H, Sun X, Li W, Li T, Li S, Kitaoka M. Expression and characterization of recombinant sucrose phosphorylase. Protein J. 2018;37:93–100.",
+        "journal-title": "Protein J"
+      },
+      {
+        "key": "1569_CR87",
+        "doi-asserted-by": "publisher",
+        "first-page": "822",
+        "DOI": "10.1016/j.procbio.2008.03.006",
+        "volume": "43",
+        "author": "MH Shin",
+        "year": "2008",
+        "unstructured": "Shin MH, Jung MW, Lee JH, Kim MD, Kim KH. Strategies for producing recombinant sucrose phosphorylase originating from Bifidobacterium longum in Escherichia coli JM109. Process Biochem. 2008;43:822–8.",
+        "journal-title": "Process Biochem"
+      }
+    ],
+    "container-title": [
+      "Microbial Cell Factories"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1186/s12934-021-01569-4.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1186/s12934-021-01569-4/fulltext.html",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1186/s12934-021-01569-4.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          31
+        ]
+      ],
+      "date-time": "2023-01-31T05:23:18Z",
+      "timestamp": 1675142598000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-021-01569-4"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          4,
+          7
+        ]
+      ]
+    },
+    "references-count": 87,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2021,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "1569"
+    ],
+    "URL": "https://doi.org/10.1186/s12934-021-01569-4",
+    "relation": {},
+    "ISSN": [
+      "1475-2859"
+    ],
+    "issn-type": [
+      {
+        "value": "1475-2859",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          4,
+          7
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "3 February 2021",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "22 March 2021",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "7 April 2021",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Declarations"
+        }
+      },
+      {
+        "value": "Not applicable.",
+        "order": 2,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Ethics approval and consent to participate"
+        }
+      },
+      {
+        "value": "Not applicable.",
+        "order": 3,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Consent for publication"
+        }
+      },
+      {
+        "value": "The authors declare that they have no competing interests.",
+        "order": 4,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "79"
+  }
+}

@@ -1,0 +1,713 @@
+{
+  "doi": "10.3390/bioengineering12101081",
+  "api_url": "https://api.crossref.org/works/10.3390%2Fbioengineering12101081",
+  "checked_date": "2026-12-10",
+  "registry": "crossref",
+  "status": "verified_identifier",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          15
+        ]
+      ],
+      "date-time": "2026-10-15T17:57:22Z",
+      "timestamp": 1792087042038,
+      "version": "4.4.0"
+    },
+    "reference-count": 43,
+    "publisher": "MDPI AG",
+    "issue": "10",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              10,
+              4
+            ]
+          ],
+          "date-time": "2025-10-04T00:00:00Z",
+          "timestamp": 1759536000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100022181",
+        "name": "Wacker Chemie AG",
+        "doi-asserted-by": "crossref",
+        "id": [
+          {
+            "id": "10.13039/501100022181",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Bioengineering"
+    ],
+    "abstract": "<jats:p>Model-based approaches provide increasingly advanced opportunities for optimizing and accelerating bioprocess development. However, to accurately capture the complexity of biotechnological processes, continuous refinement of suitable models remains essential. A crucial gap in this field has been the lack of suitable model for describing Escherichia coli growth in cultivation media containing yeast extract, while accounting for key bioprocess parameters such as biomass, substrate, acetate, and oxygen. To address this, a published mechanistic macro-kinetic model for E. coli was extended with a set of mathematical equations that describe key aspects of the uptake of yeast extract. The underlying macro-kinetic approach is based on the utilization of amino acids in E. coli, where growth is primarily influenced by two distinct classes of amino acids. Using fed-batch cultivation data from an E. coli K-12 strain supplemented with yeast extract, it was demonstrated that the proposed model extensions were essential for accurately representing the bioprocess. This approach was further validated through fitting the model on cultivation data from five different yeast extracts sourced from various manufacturers. Additionally, the model enabled reliable predictions of growth dynamics across a range of yeast extract concentrations up to 20 g L−1. Further differentiation of the data into batch and fed-batch revealed that for less complex datasets, such as those obtained from a batch phase, a simplified model can be sufficient. Due to its modular structure, the developed model provides the necessary flexibility to serve as a tool for the development, optimization, and control of E. coli cultivations with and without yeast extract.</jats:p>",
+    "DOI": "10.3390/bioengineering12101081",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          6
+        ]
+      ],
+      "date-time": "2025-10-06T08:10:51Z",
+      "timestamp": 1759738251000
+    },
+    "page": "1081",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "title": [
+      "Modelling of Escherichia coli Batch and Fed-Batch Processes in Semi-Defined Yeast Extract Media"
+    ],
+    "prefix": "10.3390",
+    "volume": "12",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0006-0358-2984",
+        "authenticated-orcid": false,
+        "given": "Fabian",
+        "family": "Schröder-Kleeberg",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Bioprocess Engineering, Institute of Biotechnology, Technische Universität Berlin, Ackerstr. 76, 13355 Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Markus",
+        "family": "Zoellkau",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Wacker Biotech GmbH, 07745 Jena, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Markus",
+        "family": "Glaser",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Wacker Biotech GmbH, 07745 Jena, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0005-3105-2799",
+        "authenticated-orcid": false,
+        "given": "Christian",
+        "family": "Bosch",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Wacker Chemie AG, 81379 München, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Markus",
+        "family": "Brunner",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Wacker Chemie AG, 81379 München, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9461-4414",
+        "authenticated-orcid": false,
+        "given": "Mariano Nicolas",
+        "family": "Cruz Bournazou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Bioprocess Engineering, Institute of Biotechnology, Technische Universität Berlin, Ackerstr. 76, 13355 Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1214-9713",
+        "authenticated-orcid": false,
+        "given": "Peter",
+        "family": "Neubauer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Bioprocess Engineering, Institute of Biotechnology, Technische Universität Berlin, Ackerstr. 76, 13355 Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          4
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "unstructured": "Crueger, W., Crueger, A., Brock, T.D., and Brock, T.D. (1990). Biotechnology: A Textbook of Industrial Microbiology, Sinauer."
+      },
+      {
+        "key": "ref_2",
+        "first-page": "50",
+        "article-title": "The complexity of yeast extracts and its consequences on the utility in brewing: A review",
+        "volume": "72",
+        "author": "Jacob",
+        "year": "2019",
+        "journal-title": "BrewingScience"
+      },
+      {
+        "key": "ref_3",
+        "doi-asserted-by": "crossref",
+        "first-page": "151",
+        "DOI": "10.4014/jmb.2207.07057",
+        "article-title": "Yeast Extract: Characteristics, Production, Applications and Future Perspectives",
+        "volume": "33",
+        "author": "Tao",
+        "year": "2023",
+        "journal-title": "J. Microbiol. Biotechnol."
+      },
+      {
+        "key": "ref_4",
+        "doi-asserted-by": "crossref",
+        "first-page": "923",
+        "DOI": "10.1002/bit.22119",
+        "article-title": "Characterizing Escherichia coli DH5α growth and metabolism in a complex medium using genome-scale flux analysis",
+        "volume": "102",
+        "author": "Selvarasu",
+        "year": "2009",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "ref_5",
+        "doi-asserted-by": "crossref",
+        "first-page": "331",
+        "DOI": "10.1023/A:1008800908696",
+        "article-title": "Effect of yeast extract on Escherichia coli growth and acetic acid production",
+        "volume": "14",
+        "author": "Liria",
+        "year": "1998",
+        "journal-title": "World J. Microbiol. Biotechnol."
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "first-page": "468",
+        "DOI": "10.1016/j.jbiosc.2019.03.012",
+        "article-title": "Estimating effects of yeast extract compositions on Escherichia coli growth by a metabolomics approach",
+        "volume": "128",
+        "author": "Tachibana",
+        "year": "2019",
+        "journal-title": "J. Biosci. Bioeng."
+      },
+      {
+        "key": "ref_7",
+        "doi-asserted-by": "crossref",
+        "first-page": "529",
+        "DOI": "10.1023/A:1008828415639",
+        "article-title": "Influence of yeast extract concentrationon batch cultures of Lactobacillus helveticus: Growth and production coupling",
+        "volume": "14",
+        "author": "Amrane",
+        "year": "1998",
+        "journal-title": "World J. Microbiol. Biotechnol."
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "first-page": "640",
+        "DOI": "10.1002/bit.10608",
+        "article-title": "Toward consistent and productive complex media for industrial fermentations: Studies on yeast extract for a recombinant yeast fermentation process",
+        "volume": "82",
+        "author": "Zhang",
+        "year": "2003",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "ref_9",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Tachibana, S., Chiou, T.Y., and Konishi, M. (2021). Machine learning modeling of the effects of media formulated with various yeast extracts on heterologous protein production in Escherichia coli. MicrobiologyOpen, 10.",
+        "DOI": "10.1002/mbo3.1214"
+      },
+      {
+        "key": "ref_10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Narayana, S.K., Mallick, S., Siegumfeldt, H., and van den Berg, F. (2020). Bacterial Flow Cytometry and Imaging as Potential Process Monitoring Tools for Industrial Biotechnology. Fermentation, 6.",
+        "DOI": "10.3390/fermentation6010010"
+      },
+      {
+        "key": "ref_11",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Oliveira, A.L. (2019). Biotechnology, Big Data and Artificial Intelligence. Biotechnol. J., 14.",
+        "DOI": "10.1002/biot.201800613"
+      },
+      {
+        "key": "ref_12",
+        "doi-asserted-by": "crossref",
+        "first-page": "276",
+        "DOI": "10.1016/j.bej.2007.09.012",
+        "article-title": "Mathematical tools for objective comparison of microbial cultures: Application to evaluation of 15 peptones for lactic acid bacteria productions",
+        "volume": "39",
+        "author": "Murado",
+        "year": "2008",
+        "journal-title": "Biochem. Eng. J."
+      },
+      {
+        "key": "ref_13",
+        "doi-asserted-by": "crossref",
+        "first-page": "779",
+        "DOI": "10.1002/bit.20767",
+        "article-title": "Structured kinetic model to represent the utilization of multiple substrates in complex media during rifamycin B fermentation",
+        "volume": "93",
+        "author": "Bapat",
+        "year": "2006",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "ref_14",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1016/j.bej.2017.05.013",
+        "article-title": "Modelling overflow metabolism in Escherichia coli by acetate cycling",
+        "volume": "125",
+        "author": "Anane",
+        "year": "2017",
+        "journal-title": "Biochem. Eng. J."
+      },
+      {
+        "key": "ref_15",
+        "doi-asserted-by": "crossref",
+        "first-page": "756",
+        "DOI": "10.1016/j.ifacol.2022.07.535",
+        "article-title": "Generic model based control of different specific rates in recombinant E. coli Fed-batch processes",
+        "volume": "55",
+        "author": "Kager",
+        "year": "2022",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "key": "ref_16",
+        "doi-asserted-by": "crossref",
+        "first-page": "53",
+        "DOI": "10.1002/bit.10645",
+        "article-title": "Metabolic load of recombinant protein production: Inhibition of cellular capacities for glucose uptake and respiration after induction of a heterologous gene in Escherichia coli",
+        "volume": "83",
+        "author": "Neubauer",
+        "year": "2003",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "ref_17",
+        "doi-asserted-by": "crossref",
+        "first-page": "81",
+        "DOI": "10.1021/bp9801087",
+        "article-title": "Modeling of Overflow Metabolism in Batch and Fed-Batch Cultures of Escherichia coli",
+        "volume": "15",
+        "author": "Xu",
+        "year": "1999",
+        "journal-title": "Biotechnol. Prog."
+      },
+      {
+        "key": "ref_18",
+        "doi-asserted-by": "crossref",
+        "first-page": "474",
+        "DOI": "10.1002/(SICI)1097-0290(19981120)60:4<474::AID-BIT9>3.0.CO;2-J",
+        "article-title": "Growth and energy metabolism in aerobic fed-batch cultures of Saccharomyces cerevisiae: Simulation and model verification",
+        "volume": "60",
+        "author": "Pham",
+        "year": "1998",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "ref_19",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Eslami, T., and Jungbauer, A. (2024). Control strategy for biopharmaceutical production by model predictive control. Biotechnol. Prog., 40.",
+        "DOI": "10.1002/btpr.3426"
+      },
+      {
+        "key": "ref_20",
+        "doi-asserted-by": "crossref",
+        "first-page": "610",
+        "DOI": "10.1002/bit.26192",
+        "article-title": "Online optimal experimental re-design in robotic parallel fed-batch cultivation facilities: Online Optimal Experimental Re-Design in Robotic",
+        "volume": "114",
+        "author": "Barz",
+        "year": "2017",
+        "journal-title": "Biotechnol. Bioeng."
+      },
+      {
+        "key": "ref_21",
+        "doi-asserted-by": "crossref",
+        "first-page": "145",
+        "DOI": "10.1007/s00449-007-0157-5",
+        "article-title": "Software sensors for fermentation processes",
+        "volume": "31",
+        "author": "Enfors",
+        "year": "2008",
+        "journal-title": "Bioprocess Biosyst. Eng."
+      },
+      {
+        "key": "ref_22",
+        "doi-asserted-by": "crossref",
+        "first-page": "4846",
+        "DOI": "10.1016/j.ces.2007.11.034",
+        "article-title": "Model-based design of experiments for parameter precision: State of the art",
+        "volume": "63",
+        "author": "Franceschini",
+        "year": "2008",
+        "journal-title": "Chem. Eng. Sci."
+      },
+      {
+        "key": "ref_23",
+        "doi-asserted-by": "crossref",
+        "first-page": "235",
+        "DOI": "10.1016/0168-1656(94)90131-7",
+        "article-title": "Amino acid utilization during batch and continuous cultures of Escherichia coli on a semi-synthetic medium",
+        "volume": "37",
+        "author": "Gschaedler",
+        "year": "1994",
+        "journal-title": "J. Biotechnol."
+      },
+      {
+        "key": "ref_24",
+        "doi-asserted-by": "crossref",
+        "first-page": "185",
+        "DOI": "10.1016/j.resmic.2020.02.001",
+        "article-title": "Amino acids are key substrates to Escherichia coli BW25113 for achieving high specific growth rate",
+        "volume": "171",
+        "author": "Maser",
+        "year": "2020",
+        "journal-title": "Res. Microbiol."
+      },
+      {
+        "key": "ref_25",
+        "unstructured": "Han, L. (2002). Physiology of Escherichia coli in Batch and Fed-Batch Cultures with Special Emphasis on Amino Acid and Glucose Metabolism. [Ph.D. Thesis, KTH Biotechnology]."
+      },
+      {
+        "key": "ref_26",
+        "doi-asserted-by": "crossref",
+        "first-page": "115512",
+        "DOI": "10.1016/j.ces.2020.115512",
+        "article-title": "Model reduction of aerobic bioprocess models for efficient simulation",
+        "volume": "217",
+        "author": "Duan",
+        "year": "2020",
+        "journal-title": "Chem. Eng. Sci."
+      },
+      {
+        "key": "ref_27",
+        "doi-asserted-by": "crossref",
+        "first-page": "1064",
+        "DOI": "10.1002/btpr.1753",
+        "article-title": "Model-based identifiable parameter determination applied to a simultaneous saccharification and fermentation process model for bio-ethanol production",
+        "volume": "29",
+        "author": "Barz",
+        "year": "2013",
+        "journal-title": "Biotechnol. Prog."
+      },
+      {
+        "key": "ref_28",
+        "doi-asserted-by": "crossref",
+        "first-page": "e2100157",
+        "DOI": "10.1002/elsc.202100157",
+        "article-title": "Assessing the growth kinetics and stoichiometry of Escherichia coli at the single-cell level",
+        "volume": "23",
+        "author": "Smaluch",
+        "year": "2022",
+        "journal-title": "Eng. Life Sci."
+      },
+      {
+        "key": "ref_29",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lange, C., Seidel, S., Altmann, M., Stors, D., Kemmer, A., Cai, L., Born, S., Neubauer, P., and Bournazou, M.N.C. (2025). Automatic Raman Measurements in a High-Throughput Bioprocess Development Lab. arXiv.",
+        "DOI": "10.1002/bit.70006"
+      },
+      {
+        "key": "ref_30",
+        "doi-asserted-by": "crossref",
+        "first-page": "1074",
+        "DOI": "10.1002/jrs.3141",
+        "article-title": "Using surface-enhanced Raman scattering (SERS) and fluorescence spectroscopy for screening yeast extracts, a complex component of cell culture media",
+        "volume": "43",
+        "author": "Li",
+        "year": "2012",
+        "journal-title": "J. Raman Spectrosc."
+      },
+      {
+        "key": "ref_31",
+        "doi-asserted-by": "crossref",
+        "first-page": "318",
+        "DOI": "10.1021/bp980001j",
+        "article-title": "Correlation of Fermentation Yield with Yeast Extract Composition as Characterized by Near-Infrared Spectroscopy",
+        "volume": "14",
+        "author": "Kasprow",
+        "year": "1998",
+        "journal-title": "Biotechnol. Prog."
+      },
+      {
+        "key": "ref_32",
+        "doi-asserted-by": "crossref",
+        "first-page": "153",
+        "DOI": "10.1016/S0167-7012(97)00032-8",
+        "article-title": "An automatic turbidimetric method to screen yeast extracts as fermentation nutrient ingredients",
+        "volume": "29",
+        "author": "Potvin",
+        "year": "1997",
+        "journal-title": "J. Microbiol. Methods"
+      },
+      {
+        "key": "ref_33",
+        "doi-asserted-by": "crossref",
+        "first-page": "77",
+        "DOI": "10.1007/BF00170927",
+        "article-title": "High cell density fermentation of recombinant Escherichia coli expressing human interferon alpha 1",
+        "volume": "34",
+        "author": "Riesenberg",
+        "year": "1990",
+        "journal-title": "Appl. Microbiol. Biotechnol."
+      },
+      {
+        "key": "ref_34",
+        "first-page": "569",
+        "article-title": "Integrated Robotic Mini Bioreactor Platform for Automated, Parallel Microbial Cultivation With Online Data Handling and Process Control",
+        "volume": "24",
+        "author": "Haby",
+        "year": "2019",
+        "journal-title": "SLAS Technol. Transl. Life Sci. Innov."
+      },
+      {
+        "key": "ref_35",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kopp, J., and Spadiut, O. (2023). High-Throughput Expression of Inclusion Bodies on an Automated Platform. Inclusion Bodies: Methods and Protocols, Springer US.",
+        "DOI": "10.1007/978-1-0716-2930-7"
+      },
+      {
+        "key": "ref_36",
+        "doi-asserted-by": "crossref",
+        "first-page": "109",
+        "DOI": "10.1007/s00449-005-0011-6",
+        "article-title": "Methods and milliliter scale devices for high-throughput bioprocess design",
+        "volume": "28",
+        "author": "Puskeiler",
+        "year": "2005",
+        "journal-title": "Bioprocess Biosyst. Eng."
+      },
+      {
+        "key": "ref_37",
+        "doi-asserted-by": "crossref",
+        "first-page": "531",
+        "DOI": "10.1007/s002530051209",
+        "article-title": "Recombinant bioprocess optimization for heterologous protein production using two-stage, cyclic fed-batch culture",
+        "volume": "49",
+        "author": "Chang",
+        "year": "1998",
+        "journal-title": "Appl. Microbiol. Biotechnol."
+      },
+      {
+        "key": "ref_38",
+        "doi-asserted-by": "crossref",
+        "first-page": "88",
+        "DOI": "10.1002/elsc.201200026",
+        "article-title": "Dynamic process conditions in bioprocess development",
+        "volume": "13",
+        "author": "Spadiut",
+        "year": "2013",
+        "journal-title": "Eng. Life Sci."
+      },
+      {
+        "key": "ref_39",
+        "doi-asserted-by": "crossref",
+        "first-page": "297",
+        "DOI": "10.1007/978-3-642-30023-3_27",
+        "article-title": "CasADi: A Symbolic Package for Automatic Differentiation and Optimal Control",
+        "volume": "Volume 87",
+        "author": "Forth",
+        "year": "2012",
+        "journal-title": "Recent Advances in Algorithmic Differentiation"
+      },
+      {
+        "key": "ref_40",
+        "unstructured": "Newville, M., Stensitzki, T., Allen, D.B., Rawlik, M., Ingargiola, A., and Nelson, A. (2025, September 17). LMFIT: Non-Linear Least-Square Minimization and Curve-Fitting for Python. Astrophysics Source Code Library. Available online: https://ascl.net/1606.014."
+      },
+      {
+        "key": "ref_41",
+        "doi-asserted-by": "crossref",
+        "first-page": "181",
+        "DOI": "10.5802/smai-jcm.24",
+        "article-title": "Optimal weighted least-squares methods",
+        "volume": "3",
+        "author": "Cohen",
+        "year": "2017",
+        "journal-title": "SMAI J. Comput. Math."
+      },
+      {
+        "key": "ref_42",
+        "doi-asserted-by": "crossref",
+        "first-page": "308",
+        "DOI": "10.1093/comjnl/7.4.308",
+        "article-title": "A Simplex Method for Function Minimization",
+        "volume": "7",
+        "author": "Nelder",
+        "year": "1965",
+        "journal-title": "Comput. J."
+      },
+      {
+        "key": "ref_43",
+        "first-page": "2825",
+        "article-title": "Scikit-learn: Machine Learning in Python",
+        "volume": "12",
+        "author": "Pedregosa",
+        "year": "2011",
+        "journal-title": "J. Mach. Learn. Res."
+      }
+    ],
+    "container-title": [
+      "Bioengineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/2306-5354/12/10/1081/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          9
+        ]
+      ],
+      "date-time": "2026-03-09T09:32:27Z",
+      "timestamp": 1773048747000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/2306-5354/12/10/1081"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          4
+        ]
+      ]
+    },
+    "references-count": 43,
+    "journal-issue": {
+      "issue": "10",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            10
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "bioengineering12101081"
+    ],
+    "URL": "https://doi.org/10.3390/bioengineering12101081",
+    "relation": {},
+    "ISSN": [
+      "2306-5354"
+    ],
+    "issn-type": [
+      {
+        "value": "2306-5354",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          4
+        ]
+      ]
+    }
+  }
+}
