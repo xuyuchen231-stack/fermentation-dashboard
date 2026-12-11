@@ -38,6 +38,13 @@
 </header>
 
 
+<section id="fixed-cutoff"><h2>24 小时签发：能否预测甲醇积累？</h2>
+<p><strong>质量平衡改善了生物量预测。三个模型均漏掉实测甲醇达到 5 g/L 的 6 个点。</strong></p>
+<figure><img loading="lazy" src="fixed-cutoff/cutoff.png" alt="F2 和 F5 的实测与预测，虚线为 24 小时签发时刻"><figcaption>空心点为签发后留出的实测。F2 和 F5 甲醇后段快速上升时，两种机理预测均偏低。来源：<a href="https://doi.org/10.34810/data2945">UAB DATA2945</a>。</figcaption></figure>
+<div class="scroll"><table><caption>五批等权 MAE（g/L）</caption><thead><tr><th>评分范围</th><th>最近值</th><th>质量平衡</th><th>摄取速率校正</th></tr></thead><tbody><tr><td>干细胞重 · 25 点</td><td>16.79</td><td>2.71</td><td>2.71</td></tr><tr><td>残余甲醇 · 25 点</td><td>8.89</td><td>9.54</td><td>9.54</td></tr><tr><td>甲醇积累段 · 20 点</td><td>8.88</td><td>9.43</td><td>9.43</td></tr></tbody></table></div>
+<p>模拟化验延迟 30 分钟，未来进料和体积只延续最后一段已知变化率。积累段按相邻实测甲醇上升划分；5 g/L 为描述性判别线。速率校正项五折均接近零。独立组有限，未估计预测区间。</p>
+<p><a href="fixed-cutoff/predictions.csv">逐点预测</a> · <a href="fixed-cutoff/batch_scores.csv">逐批误差</a> · <a href="fixed-cutoff/summary.csv">汇总 CSV</a> · <a href="Fermentation_Results_Atlas_Cutoff.pdf#page=197">新版图册</a></p></section>
+
 <section id="ridge-validation"><h2>加入岭校正后，五批平均误差上升</h2>
 <p><strong>校正后误差上升。保留简化质量平衡作为当前基线。</strong></p>
 <div class="scroll"><table><caption>五批等权平均 MAE（g/L）</caption><thead><tr><th>目标</th><th>评分点</th><th>质量平衡</th><th>加岭校正</th></tr></thead><tbody>
