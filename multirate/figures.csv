@@ -1,0 +1,46 @@
+figure,category,model,mae_g_L
+batch,F1,Ridge,1.2344446789165102
+batch,F2,Ridge,2.2340787066422094
+batch,F3,Ridge,3.5544535082494466
+batch,F4,Ridge,0.9352736799146968
+batch,F5,Ridge,3.847120926342373
+batch,F1,Six channels,18.49424163388157
+batch,F2,Six channels,3.407209508861387
+batch,F3,Six channels,4.641530421124437
+batch,F4,Six channels,7.563024474833987
+batch,F5,Six channels,4.361429625974961
+batch,F1,"Six channels, clipped",2.2237448695552624
+batch,F2,"Six channels, clipped",2.015323552191177
+batch,F3,"Six channels, clipped",4.011548867201547
+batch,F4,"Six channels, clipped",2.5992216207468237
+batch,F5,"Six channels, clipped",4.068031452680962
+probe,1,Ridge,2.768204893585651
+probe,4,Ridge,2.769359220759285
+probe,12,Ridge,4.192549876738886
+probe,24,Ridge,13.02776709144766
+probe,1,Ridge + voltage,2.156053217519949
+probe,4,Ridge + voltage,2.1525054414498284
+probe,12,Ridge + voltage,4.8705643855584295
+probe,24,Ridge + voltage,13.146886058982089
+frequency,1,Ridge,2.361074300013048
+frequency,5,Ridge,2.361074300013048
+frequency,15,Ridge,2.361074300013048
+frequency,30,Ridge,2.361074300013048
+frequency,60,Ridge,2.361074300013048
+frequency,1,Six channels,7.693487132935282
+frequency,5,Six channels,2.9898013397002727
+frequency,15,Six channels,4.940920091919383
+frequency,30,Six channels,5.352967385381129
+frequency,60,Six channels,4.563957137782927
+sparse,All,Methanol,2.361074300013048
+sparse,Every second,Methanol,4.0431847655310165
+sparse,Every third,Methanol,5.025560206908418
+sparse,All,Dry cell weight,1.6510558160576525
+sparse,Every second,Dry cell weight,2.2257206971436005
+sparse,Every third,Dry cell weight,3.1898997042337727
+state,DCW,0D,2.9136304749432087
+state,Methanol,0D,6.650943123986534
+state,DCW,0D + ridge,1.8603059106327
+state,Methanol,0D + ridge,3.338009501301508
+state,DCW,0D + six-channel correction,4.819514147828573
+state,Methanol,0D + six-channel correction,10.436135014038566

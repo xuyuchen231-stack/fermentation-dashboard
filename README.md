@@ -21,3 +21,8 @@ table reads the published CSV directly.
 ## Forecast horizons · 2026-12-15
 
 Open [the horizon panel](index.html#horizon) for six views and a [print PDF](horizon/horizons.pdf). The [plot script](horizon/figures.py) reads the three aggregate CSV files in its directory. Run it there with Python, pandas and matplotlib. For summary.csv use min_target=0. For matched.csv use Methanol and excluded_from_scoring=none for the full score. In long.csv floor_h=336 fixes the same 24 targets, while floor_h=0 uses all eligible paired targets. UAB DATA2945 and the glucose retentostat study are separate tasks. No experimental raw files are included in this update.
+
+
+## Multi-rate validation · 2026-12-15
+
+[Five views](index.html#multirate) · [PDF](multirate/multirate.pdf) · [plot data](multirate/figures.csv). Run python plot.py from multirate. Lead in minutes, nominal sample times, zero latency unless specified. stride masks prior assays, period_min thins online records, guard_min shifts the window back. Four-fold probe results exclude F1. Batch MAEs are averaged equally. Clipping uses ±3 training standard deviations. No raw workbooks.
