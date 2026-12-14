@@ -16,3 +16,8 @@ extracted from `Fermentation_Public_Training.zip`. New-task results use
 `downloads/Additional_Data_Results_Sources.zip`, and the perturbation table uses
 `sensitivity/sensitivity_results_with_cohort.csv`. The ridge configuration
 table reads the published CSV directly.
+
+
+## Forecast horizons · 2026-12-15
+
+Open [the horizon panel](index.html#horizon) for six views and a [print PDF](horizon/horizons.pdf). The [plot script](horizon/figures.py) reads the three aggregate CSV files in its directory. Run it there with Python, pandas and matplotlib. For summary.csv use min_target=0. For matched.csv use Methanol and excluded_from_scoring=none for the full score. In long.csv floor_h=336 fixes the same 24 targets, while floor_h=0 uses all eligible paired targets. UAB DATA2945 and the glucose retentostat study are separate tasks. No experimental raw files are included in this update.
