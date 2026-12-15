@@ -1,3 +1,4 @@
+{const nav=document.querySelector('.sitebar nav');if(nav){const a=document.createElement('a');a.href='c03-s01/';a.textContent='数据质量';nav.prepend(a)}}
 {const nav=document.querySelector('.sitebar nav');if(nav){const a=document.createElement('a');a.href='balanced/';a.textContent='均衡评分';nav.prepend(a)}}
 {const nav=document.querySelector('.sitebar nav');if(nav){const a=document.createElement('a');a.href='h3-h5/';a.textContent='H3 与 H5';nav.prepend(a)}}
 {const nav=document.querySelector('.sitebar nav');if(nav){const a=document.createElement('a');a.href='ranking-mechanisms/';a.textContent='排名反转原因';nav.prepend(a)}}
