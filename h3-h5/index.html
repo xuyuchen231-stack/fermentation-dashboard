@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>H3 / H5 · 模型排名稳定性</title>
 <style>body{font:16px/1.75 system-ui;color:#191919;max-width:810px;margin:4vh auto;padding:0 5% 5%}a{color:inherit}header{border-top:2px solid;padding:18px 0;margin-top:24px}h1{font: bold clamp(26px,4vw,40px)/1.3 Georgia,serif}summary{cursor:pointer;padding:10px 0;border-top:1px solid #aaa;font-weight:bold}table{width:100%;border-collapse:collapse}td,th{text-align:left;border-bottom:1px solid #ddd;padding:5px}td:last-child{width:35%}b{display:block;background:#222;height:14px}strong{font-size:1.25em}</style>
 <a href="../">← Dashboard</a>　 H3 / H5　·　15 DEC 2026
-<header>MODEL EVALUATION　/　FROZEN PROTOCOL<h1>共享评分位置，会改变模型排名吗？</h1>
+<p><a href="../balanced/">最新 · 406 批均衡评分验证 →</a></p><header>MODEL EVALUATION　/　FROZEN PROTOCOL<h1>共享评分位置，会改变模型排名吗？</h1>
 固定预测，让各条序列共用相同的观测序号。<strong>38 / 42</strong> 个模型比较的误差差值波动增大。多评一个位置时，只有 <strong>3 / 42</strong> 个比较曾出现排名反转比例上升。按每条序列误差差值的均方根缩放后，原三例均消失，另出现 Gasoline AC 一例。</header>
 <a href="https://github.com/xuyuchen231-stack/phd-research/tree/main/research_tracks/h3-h5/">方案、查新与复算</a>　<a href="curves.csv" download>CSV</a>　<a href="https://github.com/xuyuchen231-stack/conclusion/blob/main/H3-H5_Research_Brief.pdf">English brief</a>
 <h2>如何读图</h2>H3 每条序列选两个评分位置。比值大于 1 表示共享位置比独立选位置的标准差更大。不同序列在同一位置的误差差值同向变化时，波动会叠加。
