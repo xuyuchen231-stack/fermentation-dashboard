@@ -1,0 +1,11 @@
+midpoint 8 0.0010538029092779233
+midpoint 16 0.0002510975451020525
+midpoint 32 6.130220242733797e-05
+midpoint 64 1.5145879413758223e-05
+epsilon, condition, shift under fixed 1e-4 perturbation 1 6.854101966249685 0.0001414213562373095
+epsilon, condition, shift under fixed 1e-4 perturbation 0.1 42.07623361422564 0.0014142135623730937
+epsilon, condition, shift under fixed 1e-4 perturbation 0.01 402.00751248429464 0.014142135623730939
+epsilon, condition, shift under fixed 1e-4 perturbation 0.001 4002.000750125414 0.1414213562373251
+grid, relative vorticity error, max divergence, order 16 0.002560620569595566 2.220446049250313e-16 None
+grid, relative vorticity error, max divergence, order 32 0.000642013887325981 6.106226635438361e-16 1.9958170819837777
+grid, relative vorticity error, max divergence, order 64 0.00016061969808704867 1.1657341758564144e-15 1.9989556714336594

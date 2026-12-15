@@ -1,3 +1,4 @@
+{const nav=document.querySelector('.sitebar nav');if(nav){const link=document.createElement('a');link.href='reference-density/';link.textContent='评分点与排名';nav.prepend(link)}}
 (() => {
   "use strict";
   const $ = id => document.getElementById(id);
