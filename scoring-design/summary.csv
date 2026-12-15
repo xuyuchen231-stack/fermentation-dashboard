@@ -1,0 +1,5 @@
+archive,series,groups,targets,common_positions,full_random_flips_seed42,common_random_flips_seed141,draws_per_rule,shared_flips,shared_total
+Z15,216,9,1728,6,0,0,100000,1,15
+Z66,203,7,9744,48,0,0,100000,57,1128
+Yeast52,52,16,483,8,35362,44343,100000,12,28
+Del Hierro,19,19,146,3,7346,1447,100000,0,3

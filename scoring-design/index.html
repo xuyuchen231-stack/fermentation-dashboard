@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>评分点如何改变排名 · 四档案复核</title>
+<style>body{max-width:900px;margin:4vh auto;padding:0 5%;font:17px/1.7 system-ui;color:#181818}h1{font:700 clamp(28px,4vw,44px)/1.3 serif}a{color:inherit}header,section{border-top:2px solid;margin-top:24px;padding:14px 0}small{color:#515151}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #ddd;text-align:right;padding:10px 4px}td:first-child,th:first-child{text-align:left}aside{border-left:3px solid;padding-left:16px}b{display:inline-block;min-width:85px}i{display:block;background:#222;height:10px;margin:3px 0 14px}button{font:inherit;background:white;border:1px solid #222;padding:6px 12px}button[aria-pressed=true]{background:#111;color:white}@media(max-width:580px){table,button{font-size:13px}}</style>
+<a href="../">← 研究首页</a>　<a href="../rank-replication/">上轮结果</a>
+<header><small>15 DEC 2026　/　SCORING SENSITIVITY</small><h1>每条序列只评两点，选法会改变结论吗？</h1>
+<p>两个新档案各做两轮独立随机抽样，每轮 10 万次，均未观察到排名反转。让所有序列选同样的两个序号后，两个档案都出现反转。</p></header>
+<section><strong>比较同一范围内的两种选法</strong><p>先取所有序列都有的评分序号。每条序列各抽两个，或所有序列共用两个。序号相同不保证物理时间相同。</p>
+<button aria-pressed="true" onclick="show(0)">各自随机抽取</button><button aria-pressed="false" onclick="show(1)">共用两个序号</button>
+<p id="note"></p><div id="bars" aria-live="polite"></div><small>满宽为 100%。分母分别为模拟次数或全部可选序号对，不代表独立实验数。</small></section>
+<section><strong>分组留出 · 新档案</strong><table><tr><th>档案</th><th>组数</th><th>评分点</th><th>共用序号时反转</th></tr><tr><td>Z15</td><td>9</td><td>1,728</td><td>1 / 15</td></tr><tr><td>Z66</td><td>7</td><td>9,744</td><td>57 / 1,128</td></tr></table>
+<p><a href="https://zenodo.org/records/15260916">Z15</a> 使用 216 条序列的实测计数。<a href="https://zenodo.org/records/6627770">Z66</a> 是 203 条连续仪器曲线，只作统计对照。两档案在全量评分下均为核岭回归误差更低。结果按组等权，不能视作甲醇外部盲测。</p>
+<aside>工业酵母 59 批仍只读到原预览 49 行。未纳入图表。真实化验发布时刻尚无可核实字段。</aside>
+<p><a href="summary.csv">下载汇总 CSV</a>　<a href="https://github.com/xuyuchen231-stack/phd-research/tree/main/research_tracks/scoring-design">研究报告与复算代码</a></p></section>
+<script>function show(k){document.querySelectorAll("button").forEach((b,i)=>b.setAttribute("aria-pressed",i===k));document.getElementById("note").textContent=k?"固定预测，穷举所有共同序号对":"固定预测，各档案以种子 141 做 100,000 次抽样（限共同位置）";document.getElementById("bars").innerHTML=[["Z15",0,1,15],["Z66",0,57,1128],["Yeast52",44343,12,28],["Del Hierro",1447,0,3]].map(([name,a,b,n])=>{let f=k?b/n:a/100000;return "<b>"+name+"</b> "+(100*f).toFixed(3)+"%　"+(k?b+" / "+n:a+" / 100000")+'<i style="width:'+f*100+'%"></i>'}).join("")}show(0)</script></html>
