@@ -1,3 +1,4 @@
+{const nav=document.querySelector('.sitebar nav');if(nav){const a=document.createElement('a');a.href='ranking-mechanisms/';a.textContent='排名反转原因';nav.prepend(a)}}
 {const n=document.querySelector('.sitebar nav');if(n){const a=document.createElement('a');a.href='scoring-design/';a.textContent='四档案评分';n.prepend(a)}}
 {const n=document.querySelector('.sitebar nav');if(n){const a=document.createElement('a');a.href='rank-replication/';a.textContent='跨档案复核';n.prepend(a)}}
 {const n=document.querySelector('.sitebar nav');if(n){const a=document.createElement('a');a.href='sensor-shift/';a.textContent='F1/F4 复核';n.prepend(a)}}
