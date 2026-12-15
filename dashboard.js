@@ -1,4 +1,4 @@
-{const n=document.querySelector('.sitebar nav');if(n){const a=document.createElement('a');a.href='column-audit/';a.textContent='F1/F4 复核';n.prepend(a)}}
+{const n=document.querySelector('.sitebar nav');if(n){const a=document.createElement('a');a.href='sensor-shift/';a.textContent='F1/F4 复核';n.prepend(a)}}
 {const nav=document.querySelector('.sitebar nav');if(nav){const link=document.createElement('a');link.href='reference-density/';link.textContent='评分点与排名';nav.prepend(link)}}
 (() => {
   "use strict";
