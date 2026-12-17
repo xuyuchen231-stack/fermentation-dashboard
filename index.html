@@ -8,7 +8,7 @@
 @media(max-width:1080px){nav{order:3;width:100%;gap:12px 20px}.lead{gap:4%}}
 @media(max-width:800px){.lead,.split{grid-template-columns:100%;gap:32px}section,.lead{padding:28px 0}nav{display:grid;grid-template-columns:repeat(4,1fr);font-size:13px;gap:12px 3px}nav a{white-space:nowrap}h1{font-size:36px}h2{font-size:25px}td,th{font-size:13px}.row{gap:8px}footer{gap:10px}}
 @media(max-width:430px){nav{grid-template-columns:repeat(3,1fr)}}
-</style>
+.textbook{max-width:760px;line-height:1.8}.textbook h2{font-size:23px;margin:1.45em 0 .5em}.textbook p{max-width:none}</style>
 <header></header><main></main><footer></footer>
 <noscript><a href="results-archive.html">Research archive / 研究档案</a></noscript>
 <script>
@@ -61,12 +61,63 @@ function render(){
  ['Prediction interval coverage','预测区间覆盖率','Short paper','研究短稿'],
  ['Hybrid modelling of fermentation','发酵混合建模','Narrative review','叙述性综述']
  ].map(([a,b,c,d],i)=>article(t(a,b)+' <small> · '+t(c,d)+'</small>',t(...summaries[i]),links([papers[i*2],'PDF','PDF'],[papers[i*2+1],'LaTeX source','LaTeX 源码']))).join('')
+ const twinText=[
+ [
+  "宏观模型与空间平均",
+  "The vessel-average model",
+  "发酵数字孪生用计算模型描述发酵过程随时间的变化。宏观模型将整个反应器视为一个计算单元。以浓度为例，曲线上每个点表示相应时刻的全罐平均浓度。即使罐内各处的浓度不同，也可能得到相同的平均值。",
+  "A fermentation digital twin uses a computational model to describe changes over time. A vessel-average model treats the reactor as a single unit. Each point on a concentration curve represents the average across the vessel at that time. Different spatial distributions can produce the same average."
+ ],
+ [
+  "历史回放与实时更新",
+  "Historical replay and live updates",
+  "历史回放按时间顺序重现已结束的批次。实时系统则随新记录的到达更新模型状态。两种方式都涉及两个时间点。取样时间表示测量值对应的过程时刻，报告时间表示该结果何时可供模型使用。两者之间的间隔决定了模型获得这条信息的延迟。",
+  "Historical replay reconstructs a completed batch in chronological order. A live system updates its state as new records arrive. The sampling time identifies when a measurement describes the process. The reporting time identifies when the model can use it. The interval between the two determines the information delay."
+ ],
+ [
+  "观测记录与独立批次",
+  "Observations and independent batches",
+  "同一组观测可以保存为多份工作簿。本例的四份工作簿分别以两种格式保存在线记录和离线记录。在线记录包含 11 个时点，离线记录列出 19 个时点，其中 10 个有实测值。文件数、测量时点数和独立批次数分别描述数据的存储形式、采样密度和重复实验数量。现有记录尚未确定独立批次数。",
+  "The four workbooks contain two layouts each of the online and offline records. The online series contains 11 time points. The offline series lists 19 time points, 10 with measurements. File count describes storage, measurement times describe sampling density, and independent batches represent separate runs. The number of independent runs in these records remains undetermined."
+ ],
+ [
+  "内部积分步与输出时刻",
+  "Integration steps and output times",
+  "数值求解器按内部积分步推进计算，在指定的输出时刻记录结果。前者决定计算过程的时间分辨率，后者决定曲线显示的疏密。在独立数学算例中，输出位置固定为 17 个，内部积分步数从 128 增至 1,024。数值解与解析解之间的最大绝对误差从 0.001442 降至 0.000180，约为原来的八分之一。",
+  "A numerical solver advances in internal integration steps and records results at selected output times. The internal steps determine the time resolution of the calculation. Output times determine the density of the plotted points. In an independent mathematical example, the number of output points stayed at 17 as the step count rose from 128 to 1,024. The maximum absolute error relative to the analytical solution fell from 0.001442 to 0.000180, about one eighth of its original value."
+ ],
+ [
+  "曲线与参数的可辨识性",
+  "Identifiability of model parameters",
+  "在同一数学算例中，七组不同的因子组合产生了相同的参考曲线。即使完整观测这条曲线，也无法从中唯一确定各因子的取值。这种现象称为参数不可辨识。",
+  "Seven distinct pairs of factors produced the same reference curve in the mathematical example. Even complete observation of this curve would leave multiple possible values for the individual factors. This property is known as parameter non-identifiability."
+ ],
+ [
+  "结果复算、程序核验与预测验证",
+  "Recalculation, verification and validation",
+  "结果复算检查汇总表与原始预测记录是否一致。用 2,110 条历史预测重新计算得到的 350 行汇总值与原表一致。",
+  "Recalculation checks the consistency of reported summaries with stored predictions. Recomputing 350 summary rows from 2,110 historical predictions reproduced the original values."
+ ],
+ [
+  "",
+  "",
+  "程序核验考察计算结果与参考解的一致性。独立算例检出了全部四类预设错误。原型另有 16 项软件回归测试记录，用于检查版本之间的变化。平台与参考程序在相同输入和相同输出时刻下的数值差异仍待测定。",
+  "Software verification examines agreement with a reference solution. The independent example detected all four types of injected error. The prototype has a separate record of 16 regression tests for changes between versions. Numerical differences between the platform and the reference implementation under identical inputs and output times have yet to be measured."
+ ],
+ [
+  "",
+  "",
+  "预测验证以未参与模型开发的独立批次为对象，比较预测值与对应时刻的实测值。当前研究结果来自历史回放。实时运行中的数据延迟、记录缺失和跨尺度预测误差属于现场验证的评价内容。",
+  "Prediction validation compares estimates with measurements from batches outside model development. The current results come from historical replay. Field validation covers reporting delays, missing records and prediction errors across scales."
+ ]
+]
+ const chapter='<div class="textbook">'+twinText.map(([cn,en,zhText,enText])=>(cn?'<h2>'+t(en,cn)+'</h2>':'')+'<p>'+t(enText,zhText)+'</p>').join('')+'</div>'
  const detail={
  research:article(t('Research scope','研究范围'),t('Laboratory measurements provide intermittent observations of a fermentation process. The study assesses the accuracy of estimates between observations, the effect of model complexity and the reliability of comparisons across batches and scales.','实验室化验只能提供离散时刻的观测。本研究考察两次化验之间的估计精度、模型复杂度的影响，以及模型跨批次和跨尺度比较的可靠性。'),links([repo+'/blob/main/doctoral-strategy.md','Research plan','研究计划'],['#validation','Validation studies','验证研究']))+progress,
  data:article(t('Data provenance','数据来源'),t('The audit covered 30 archives. The consolidated table contains 156,189 events from 11 sources, including sensor readings and laboratory measurements. Reuse permissions vary by source.','已核查 30 份档案。主表汇总 11 个来源的 156,189 条事件，涵盖传感器读数与化验记录。使用许可因来源而异。'),links(record('sources','References','来源与引用'),['c03-s01/','Quality audit (中文)','质量核查'],record('downloads','Downloads','结果下载')))+article(t('UAB measurement coverage','UAB 化验覆盖率'),t('Of 1,272 prediction times across five batches, 40 had matching laboratory measurements (3.1%). Unconfirmed reporting times limit conclusions about real-time accuracy.','五批共 1,272 个预测时刻，其中 40 个有对应化验结果（3.1%）。化验结果可用时间尚未完全核实，限制了对实时精度的判断。'),links(record('reliability','Reliability','数据可靠性'),['sensor-shift/','F1 / F4 (中文)','F1 / F4 核查'])),
  modeling:article(t('Five-batch benchmark','五批基准比较'),t('The baseline holds the initial measurement constant. The table reports the mean absolute errors for both targets.','基准模型沿用初始测量值。下表列出两项预测的平均绝对误差。'),errors+links(record('batch-replay','Batch plots','五批曲线'),record('atlas','Figure archive','图表库')))+article(t('Hybrid model evaluation','混合模型评价'),t('Ridge correction increased average error across the five held-out batches despite improvements in individual batches.','岭回归校正在部分批次降低了误差，但五批留出评价的平均误差上升。'),links(record('ridge-validation','Ridge regression','岭回归'),record('multirate','Online observations','在线观测'),record('result-browser','Full results','完整结果'))),
  validation:article(t('Ranking stability','排名稳定性'),t('For one-hour methanol forecasts, excluding F5 from scoring reversed the comparison between ridge regression and its comparator. The predictions were unchanged.','提前一小时预测残余甲醇时，仅将 F5 移出评分，岭回归与对照模型的排名即发生反转。两次评价使用相同预测。'),links(record('horizon','Forecast horizons','预测时距'),['rank-replication/','Replication (中文)','独立复现']))+article(t('External evaluation','外部验证'),t('The revised scoring method met the improvement criterion for six of six model pairs in the Philippines and two of six in Brazil. The combined requirement was unmet.','修订后的评分方法在菲律宾数据上有 6/6 对模型达到改善标准，在巴西数据上为 2/6，未达到两组同时通过的预设要求。'),links(['balanced/','Study results (中文)','研究结果'],record('result-browser','Result browser','完整结果'))),
- twin:article(t('Historical replay','历史回放'),t('Recalculation of 350 summary rows from 2,110 historical predictions reproduced the reported values. This checks reporting consistency.','使用 2,110 条历史预测复算 350 行汇总结果，与原报告一致。该核查支持报告数值的一致性。'))+article(t('Platform verification','平台核验'),t('An independent mathematical example passed its checks. Sixteen historical regression tests are recorded for the prototype. A matched-input comparison with the platform is still pending. Real-time operation remains unverified.','独立数学算例已通过核查，原型有 16 项历史软件回归记录。平台与参考程序的同输入对照尚未执行，实时运行仍待验证。'),links(record('twin','Technical record','技术记录'))),
+ twin:chapter+links(record('twin','Sources and records','资料来源')),
  publications:'<p>'+t('Five studies examine how the choice of test data affects model evaluation. A review compares three approaches to hybrid modelling.','五项研究从评分点选择、数据划分、跨尺度校准、训练数据量和区间覆盖率考察模型表现。综述归纳了机理模型与机器学习结合的三种方式。')+'</p>'+manuscripts+'<small>'+t('PDF and LaTeX files · Private GitHub repository','PDF 与 LaTeX 文件存放于私有 GitHub 仓库。')+'</small>',
  log:log+links([root+'conclusion','Research reports (GitHub)','研究汇报（GitHub）'],[root+'fermentation-dashboard/commits/main/','Site history','网站更新历史'])
  }
@@ -74,9 +125,7 @@ function render(){
  detail.data+=article(t('From online records to paired measurements','在线记录与化验值的配对'),t('The UAB archive contains 28,662 online rows. Of these, 19,114 fall within the study period. Predictions at 15-minute intervals form a separate timeline. The 40 paired times contribute to the error calculation. The other 1,232 times describe the estimated trajectory between samples.','UAB 五批共有 28,662 行在线记录，其中 19,114 行位于研究时段。模型按 15 分钟间隔输出结果。40 个具有同期化验值的时刻用于计算预测误差，其余 1,232 个时刻用于展示采样间隔内的估计轨迹。'))
  detail.modeling+=article(t('Residual methanol by batch','残余甲醇的逐批误差'),t('In F5, correction reduced mean absolute error by 2.67 g/L. In F3, it increased error by 26.71 g/L. The increase in F3 alone was ten times the reduction in F5.','岭回归校正使 F5 的平均绝对误差降低了 2.67 g/L，却使 F3 的误差增加了 26.71 g/L。仅 F3 的误差增量就约为 F5 降幅的十倍。'),table([t('Batch','批次'),t('Mass balance (g/L)','质量平衡（g/L）'),t('Corrected (g/L)','校正后（g/L）')],[['F3','1.62','28.33'],['F5','17.69','15.02']]))
  detail.validation+=article(t('Effect of including F5','F5 对排序的影响'),t('Here ridge regression predicts directly. Its comparator carries forward the latest measured value. With equal weight per batch, the difference in mean absolute error (ridge minus comparator) was −1.095 g/L over 40 targets. Across the 32 targets outside F5, it was +0.189 g/L. F5 was the only single omission that changed the ranking.','这里用岭回归直接预测，并与沿用最近一次实测值的方法比较。每批权重相同，以岭回归的平均绝对误差减去对照误差。五批共 40 个目标时，差值为 −1.095 g/L，岭回归误差较小。去掉 F5 的 8 个评分点后，差值变为 +0.189 g/L，对照方法误差较小。逐批剔除时，只有 F5 改变了排序。'))
- detail.twin+=article(t('Three levels of comparison','三类核验的比较对象'),t('Recalculation compares published summaries with stored predictions. Software regression tests track changes in program output across versions. The planned platform comparison uses matching inputs and output times to measure differences between implementations. Independent batches provide a separate assessment of prediction accuracy.','历史复算比较保存的预测记录与汇总表，软件回归测试检查版本变化对程序输出的影响。平台对照将使用相同输入，在相同时刻比较两个程序的计算结果。独立批次验证则以实测值为参照，评估预测误差。'))
  detail.data+=article(t('Evidence for historical scoring','历史评分的数据依据'),t('The 122 series have 41 source-specific group keys. Five series carry the historical benchmark flag. None of the 122 series has a verified result release time in the audit table.','122 条序列对应 41 个来源内分组键，其中 5 条序列列入历史基准。质量表未记录可核实的化验发布时间。'),links(['https://github.com/xuyuchen231-stack/phd-research/blob/main/research_tracks/data-scarcity/2026-12-18/sources.csv','Source audit','来源核查'],['https://github.com/xuyuchen231-stack/phd-research/blob/main/research_tracks/data-scarcity/2026-12-18/eligibility.csv','Series register','逐序列清单']))
- detail.twin+=article(t('Independent mathematical checks','独立数学核验'),t('With 17 output positions held fixed, increasing internal steps from 128 to 1,024 reduced the maximum reference error from 0.001442 to 0.000180. All four injected faults were detected. Seven different factor pairs gave the same reference curve. Platform equivalence and project parameters remain unverified.','固定 17 个输出位置，内部步数从 128 增至 1,024，最大解析误差由 0.001442 降至 0.000180。4 类预设错误均被检出。7 组不同因子产生相同参考曲线。平台一致性和项目参数仍待核验。'))
  detail.validation+=article(t('What the training budget tests cover','训练预算测试的范围'),t('The split and counting checks used integer cards. Real-batch retraining remains open. The minimum number of batches is unknown.','分组与计数规则已用整数卡片核对。真实批次重训尚未执行，最低批次数仍未知。'))
  document.querySelector('main').innerHTML=id==='overview'?overview+'<section><h2>'+link('#log',t('Recent updates','近期更新'))+'</h2>'+log+'<h2>'+link('#publications',t('Working papers and review','研究稿与综述'))+'</h2></section>':'<section><h1>'+t(...pages[id])+'</h1>'+detail[id]+'</section>'
  document.querySelector('footer').innerHTML='<span>'+t('Fermentation digital twins','发酵数字孪生')+'</span>'+links(record('result-browser','Results archive','结果档案'),record('downloads','Downloads','下载'),[root+'fermentation-dashboard','GitHub','GitHub'])
