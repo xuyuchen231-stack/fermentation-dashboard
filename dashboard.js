@@ -251,8 +251,17 @@
 
   $("atlas-page").addEventListener("input",event=>{
     const i=event.currentTarget.valueAsNumber;
-    if(!Number.isInteger(i)||i<1||i>191) return;
     const a=$("atlas-jump");
+    const field=event.currentTarget;
+    if(!Number.isInteger(i)||!field.validity.valid){
+      a.removeAttribute("href");
+      a.setAttribute("aria-disabled","true");
+      field.setAttribute("aria-invalid","true");
+      a.textContent="请输入 1 至 191 的整数页码";
+      return;
+    }
+    a.removeAttribute("aria-disabled");
+    field.removeAttribute("aria-invalid");
     a.href=`Fermentation_Complete_Curve_Atlas_BW.pdf#page=${i}`;
     a.textContent=`打开第 ${i} 页`;
   });
