@@ -40,4 +40,4 @@ const el=id=>document.getElementById(id);
 function draw(k){const [name,m,pairs]=data[k];const grid=el('grid');grid.replaceChildren();grid.style.gridTemplateColumns='repeat('+m+',1fr)';
 let f=0;for(let i=1;i<=m;i++)for(let j=1;j<=m;j++){const cell=document.createElement('i');if(j<=i)cell.className='blank';else{const flip=pairs.includes(i+'-'+j);if(flip){cell.className='flip';f++}cell.title=i+' + '+j+' · '+(flip?'反转':'未反转')}grid.append(cell)}
 el('num').textContent=f+' / '+m*(m-1)/2;el('hint').textContent=name+' · 反转组合';el('detail').textContent=notes[k];Array.from(el('buttons').children).forEach((b,i)=>b.setAttribute('aria-pressed',k===i))}
-data.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>draw(i);el('buttons').append(b)});draw(0)</script></html>
+data.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>draw(i);el('buttons').append(b)});draw(0)</script><script src="../reading-guide.js?v=4" data-page="ranking-mechanisms"></script></body></html>

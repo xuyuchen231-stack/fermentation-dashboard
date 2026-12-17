@@ -82,7 +82,11 @@
     $("hero-curves").replaceChildren(chart(rows,"dcw","干细胞重",width),chart(rows,"meoh","残余甲醇",width));
     const errs=data.ridgeBatch.rows.filter(r=>r[0]===batch && r[1]==="all");
     const details=errs.map(r=>`${r[2]==="dcw"?"干细胞重":"残余甲醇"} ${fmt(r[4],2)} → ${fmt(r[5],2)} g/L`);
-    $("hero-caption").textContent=`${batch} · ${rows.length} 个采样时点 · 质量平衡 → 加岭回归的 MAE：${details.join("；")}。` + (batch === "F5" ? " 后段甲醇实测快速上升，两个模型均明显低估。" : "");
+    const analysis=errs.map(r=>{
+      const change=r[5]-r[4];
+      return (r[2]==="dcw"?"干细胞重":"残余甲醇")+"的平均绝对误差"+(change<0?"降低":"增加")+fmt(Math.abs(change),2)+" 克/升";
+    });
+    $("hero-caption").textContent=batch+" · "+rows.length+" 个采样时点。实线表示质量平衡预测，虚线表示岭回归校正，黑点表示实测。校正前后平均绝对误差（MAE）依次为："+details.join("；")+"。结果分析："+analysis.join("，")+"。"+(batch==="F5"?"后段两条甲醇预测线都低于实测值。":"");
   };
   $("hero-batch").addEventListener("change",renderHero);
   window.addEventListener("resize",renderHero);
@@ -116,10 +120,10 @@
   renderHero();
 
   const resultDefinitions = {
-    metrics:{title:"预测评分 · 全部模型",dataset:data.metrics,group:1,detail:4,notes:"同一任务可以有多个提前量、化验延迟和模型。MAE 按任务原单位报告。"},
+    metrics:{title:"预测评分 · 全部模型",dataset:data.metrics,group:1,detail:4,notes:"同一任务可以有多个提前量、化验延迟和模型。平均绝对误差（MAE）按任务原单位报告。"},
     batch:{title:"逐批评分 · 原基准模型",path:"result-data/batch.json",group:1,detail:4,notes:"每行对应一个任务、评估设定、留出组和模型。组内有效目标数可在表中核对。"},
     curves:{title:"训练与留出曲线 · 原基准",path:"result-data/curves.json",group:1,detail:5,notes:"保留训练与留出误差的逐步数值，表中曲线类型区分迭代与训练组数。"},
-    addedMetrics:{title:"新增变量 · 全部模型评分",path:"result-data/addedMetrics.json",group:0,detail:3,notes:"包含新增变量任务下可评分设置的模型 MAE。"},
+    addedMetrics:{title:"新增变量 · 全部模型评分",path:"result-data/addedMetrics.json",group:0,detail:3,notes:"包含新增变量任务下可评分设置的模型平均绝对误差（MAE）。"},
     addedCurves:{title:"训练与留出曲线 · 新增变量",path:"result-data/addedCurves.json",group:0,detail:4,notes:"用于查阅和重绘新增变量的训练与留出曲线。"},
     settings:{title:"评估设置 · 含不可评分",dataset:data.settings,group:1,detail:6,notes:"历史点不足的设置也可查到。可评分表示该设置拥有可用于历史回放的目标点。"},
     added:{title:"新增变量 · 任务汇总",dataset:data.added,group:1,detail:6,notes:"同一研究可以贡献多个变量任务。模型 MAE 的单位见该行。"},
