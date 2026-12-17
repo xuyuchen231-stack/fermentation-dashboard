@@ -42,6 +42,23 @@ header nav{width:100%;order:3;justify-content:space-between;gap:10px 15px} @medi
 <style>/* Monochrome charts and dialogs */
 main,dialog.rg,dialog.rg::backdrop{filter:grayscale(1)}
 body{background:white;color:#161616}a:visited{color:#191919}
+
+.entry summary{display:grid;grid-template-columns:100px 24% 1fr 20px;gap:4px 14px}
+.entry summary strong{width:auto}
+.entry summary small{grid-area:2/2/3/4;color:#565656;line-height:1.6;font-size:13px}
+.entry summary:after{grid-area:1/4/3/5}
+.entry>div{max-width:920px;margin-left:114px}
+.tasks{padding:0;list-style:none;margin:0 0 16px}
+.tasks li{display:grid;grid-template-columns:160px 1fr;gap:16px;border-top:1px solid #ddd;padding:12px 0;font-size:15px}
+.tasks a{text-decoration-color:#aaa}
+.tasks b{font-size:14px}
+@media(max-width:800px){
+.entry summary{grid-template-columns:92px 1fr 16px;gap:6px 8px}
+.entry summary:after{grid-area:1/3}
+.entry summary small{grid-area:3/1/4/4}
+.entry>div{margin-left:0}
+.tasks li{display:block}.tasks b{display:block;margin-bottom:4px}
+}
 </style>
 <header></header><main></main><footer></footer>
 <noscript><a href="results-archive.html">Research archive / 研究档案</a></noscript>
@@ -81,14 +98,310 @@ const chapters=[
 '现有无量纲算例检查了计算步长和参数可辨识性。减小内部步长后误差下降，但多组参数仍能产生同一条曲线。','Dimensionless examples test numerical step size and parameter identifiability. Smaller internal steps reduced error, yet several parameter sets produced the same curve.',
 '平台与参考程序尚待同输入对照。后续还需核实数据可用时间、接入实时记录，并在项目新批次上独立评价。','The platform still needs comparison against a reference with identical inputs, verified availability times, a live feed and evaluation on new project runs.','尚未实时接入','Offline','steps identify']
 ]
+const workItems={
+ "12": [
+  [
+   "英文摘要修订",
+   "修订并归档英文综述摘要，明确区分在机理方程内学习动力学与在模型输出端修正预测两种做法。",
+   "Abstract revision",
+   "Archived the corrected English abstract distinguishing learned kinetics inside mechanistic equations from corrections to predicted outputs.",
+   ""
+  ],
+  [
+   "文稿内容",
+   "修订稿讨论取样、插值和积分对速率估计的影响，并比较历史回放、在线反馈试验和跨批次结果各自能支持的结论。",
+   "Manuscript scope",
+   "The revised text covers sampling, interpolation and integration effects on rate estimates and distinguishes replay, live feedback trials and cross-run evidence.",
+   ""
+  ]
+ ],
+ "13": [
+  [
+   "历史回放",
+   "整理 UAB 五批实验，逐批留出测试。以起始测量值初始化，后续 40 个实测时刻用于计算误差。",
+   "Historical replay",
+   "Held out each UAB run in turn. Initial observations set the starting values and 40 subsequent times were scored.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/31c446c4087d52a7741e3a06089078c68dfb942b"
+  ],
+  [
+   "固定时刻预测",
+   "完成提前 1 小时和 4 小时的预测比较，保存预测发出时间、目标时间、逐点误差表及逐批曲线。",
+   "Fixed-issue forecasts",
+   "Compared one- and four-hour forecasts and saved issue times, target times, point errors and run-level plots.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/31c446c4087d52a7741e3a06089078c68dfb942b"
+  ],
+  [
+   "高值段误差",
+   "F2 与 F5 各有三个高值点。一小时机器学习预测在两批高值段的平均绝对误差分别为 5.74 和 21.56 g/L。",
+   "High-value errors",
+   "F2 and F5 each contributed three high observations. One-hour machine learning errors averaged 5.74 and 21.56 g/L respectively.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/31c446c4087d52a7741e3a06089078c68dfb942b"
+  ],
+  [
+   "数据准入核查",
+   "整理外部候选数据清单和化验延迟情景，核对不同来源中取样记录与结果可用时间的完整性。",
+   "Eligibility audit",
+   "Compiled external candidates and reporting-delay scenarios, checking completeness of sampling and availability times.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/42eaebfe21d3709228af9c6397a71a62f7019c73"
+  ],
+  [
+   "批次身份追溯",
+   "追查 DATA2146 与 Spadiut 的实验编号和原始记录，两条线索均未提供满足本轮完整验证条件的新批次。",
+   "Run identity",
+   "Traced experimental identifiers and source records for DATA2146 and Spadiut. Neither supplied an eligible new validation run.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/c7bbf082f40d0a77dd63a61b6bcbad154c9bf992"
+  ],
+  [
+   "研究路线图",
+   "建立从数据整理、模型比较到独立验证的研究路线，并将五批回放结果与复现材料关联。",
+   "Research plan",
+   "Mapped data preparation, model comparison and independent testing, linking historical results to reproducibility materials.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/6c2fb5e57f34d6a02c4a99d044843356c0fac870"
+  ]
+ ],
+ "14": [
+  [
+   "验证方案",
+   "冻结已有模型版本，区分开发批次、历史复核材料和外部盲测所需的独立记录。",
+   "Validation design",
+   "Froze model versions and separated development runs, historical checks and independent blind-test records.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/66fee8d1e1b717b959df7a233d8357304b5a93df"
+  ],
+  [
+   "公开基准重训",
+   "核验五份工作簿并重新训练，逐字节比较回放和固定时刻预测的 15 份 CSV，均与归档一致。",
+   "Benchmark reproduction",
+   "Verified five workbooks and retrained the benchmark. All 15 replay and forecast CSV files matched the archive byte for byte.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/a87c60fe2ad87edd0b16be6a9227a35c8d90854b"
+  ],
+  [
+   "延迟复核",
+   "四种模拟延迟情景下，2,560 行结果与既有记录一致。另检查预测时可读取的信息范围。",
+   "Delay checks",
+   "Matched 2,560 result rows across four simulated delays and checked the information cutoff at prediction time.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/a87c60fe2ad87edd0b16be6a9227a35c8d90854b"
+  ],
+  [
+   "模型比较",
+   "增加岭回归、偏最小二乘回归与特征删减对照。按两种时距、四种延迟和两个模型完成 16 组逐批影响复算。",
+   "Model comparisons",
+   "Added ridge, partial least squares and feature removal comparisons. Rescored 16 combinations of two horizons, four delays and two models.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/a87c60fe2ad87edd0b16be6a9227a35c8d90854b"
+  ],
+  [
+   "数值验证",
+   "合成数据的 16 项回归测试通过，独立二维解析算例完成三档网格核验。该结果仅用于检查数值实现。",
+   "Numerical verification",
+   "Passed 16 synthetic regression checks and verified an independent analytical example at three grid resolutions. The tests address numerical implementation.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/cf1fb068e7c6e9ad09abbe7a73af3be1e6108ac6"
+  ],
+  [
+   "综述与研究规划",
+   "整理综述逐页修订和投稿准备清单，区分需要补充数据的结论与可直接修订的文字。",
+   "Review planning",
+   "Prepared a page-by-page revision and submission checklist separating evidence gaps from editorial changes.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/05decf40a3c76348506e0b2f5c1c954e38bfe2cd"
+  ]
+ ],
+ "15": [
+  [
+   "字段纠错与重训",
+   "修正 F2–F5 温度与累计体积列错置，重新训练六信号模型。甲醇平均绝对误差从 54.864 降至 43.139 g/L，仍高于纯时间模型的 9.545 g/L。",
+   "Refitting after correction",
+   "Fixed swapped temperature and cumulative volume columns in F2–F5. Refitting reduced methanol error from 54.864 to 43.139 g/L, above 9.545 g/L for time alone.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/b0d3f092e9984013ffc7a2f428264112b9d69f11"
+  ],
+  [
+   "预测时距",
+   "对五批数据完成 1–48 小时范围内七档预测，另在共同实测时刻复算误差，检查模型排名对评分范围的敏感性。",
+   "Forecast horizons",
+   "Compared seven horizons from 1 to 48 hours across five runs and rescored shared targets to assess sensitivity to the evaluation window.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/38a4d1ffb79745e12deefa9b8c7f9dd4eae761c6"
+  ],
+  [
+   "长序列回测",
+   "另用六条时长 669 小时的干重序列完成 24–336 小时回测。两组数据的预测结果分别报告。",
+   "Long records",
+   "Backtested horizons from 24 to 336 hours on six separate 669-hour dry-weight series. Reported the two datasets separately.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/38a4d1ffb79745e12deefa9b8c7f9dd4eae761c6"
+  ],
+  [
+   "化验延迟分析",
+   "整理不同报告延迟情景下的首次高值命中、漏报与误报，分别报告浓度预测误差和预警表现。",
+   "Delay analysis",
+   "Tabulated first-event detection, misses and false alarms under simulated reporting delays, separately from concentration errors.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/2b31616dca9bff0b338b3d4857570840a9e5304b"
+  ],
+  [
+   "排名稳定性",
+   "按预先确定的规则复核七组数据。42 组比较中，38 组在共享评分位置时波动增大，3 组出现增加测点后局部反转率上升。",
+   "Ranking stability",
+   "Applied frozen rules to seven panels. Shared positions increased variability in 38 of 42 comparisons. Reversal rates rose locally in three.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/18b6e5ac9c7802ff2f6f2f2f5c166ec15b3e339b"
+  ],
+  [
+   "论文计算",
+   "穷举 4,094 个训练集，形成 24,564 个训练集与测试实验配对。四种方法共生成 98,256 个平方误差汇总值，与先前抽样重合的结果均通过一致性检查。",
+   "Paper analyses",
+   "Enumerated 4,094 training sets and 24,564 training-set/test-experiment pairs. Four methods produced 98,256 squared-error summaries. Overlapping sampled results matched.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/4656f600e32b749b99883f19d0387033f94f2256"
+  ],
+  [
+   "方法学论文",
+   "归档分组留出的预测结果、均衡评分模拟和英文方法稿，保留后续外部复核所需的比较规则。",
+   "Methods paper",
+   "Archived grouped forecasts, balanced-scoring simulations and the methods manuscript with rules for external testing.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/b5bdfc368fb1562c203c0d097054ac31e9a71912"
+  ]
+ ],
+ "16": [
+  [
+   "文件完整性",
+   "对 888 个文件核对 SHA-256 和 MD5 校验值，建立后续版本比较和重复文件识别的依据。",
+   "File integrity",
+   "Verified SHA-256 and MD5 checksums for 888 files to support version comparison and duplicate detection.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/36b3575f44ed4a0904b32096e11d6078644ff4c7"
+  ],
+  [
+   "档案与重复记录",
+   "完成 30 份档案的内部核查，清点 6,529 个成员文件，识别 341 个冗余副本。",
+   "Archive audit",
+   "Inspected all 30 archives, listing 6,529 members and identifying 341 redundant copies.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/3cc5430f5a73583140722ac10007ecc09b543467"
+  ],
+  [
+   "标准数据发布",
+   "新增 7 个来源的 35,366 条已有事件，汇总至 11 个来源、122 条序列和 156,189 条事件。数据重建与 240 项时间检查通过，核对了线上页面和 CSV。",
+   "Data release",
+   "Added 35,366 existing events from seven sources, reaching 156,189 events and 122 series across 11 sources. Verified reconstruction, 240 timing checks and the published CSV files.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/3cc5430f5a73583140722ac10007ecc09b543467"
+  ],
+  [
+   "工业数据外部复核",
+   "在 406 个工业编号上比较六对模型。均衡评分只使其中两对的评分波动下降，未达到预设的四对。",
+   "Industrial replication",
+   "Across 406 industrial identifiers, balancing reduced variability for two of six model pairs, below the required four.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/bba598402545fb76d76464c5789bcc4a95d5cf0e"
+  ],
+  [
+   "跨数据集复核",
+   "冻结修订规则后分别检验菲律宾和巴西两组数据。六对模型中，菲律宾六对达标，巴西两对达标，联合验收未通过。",
+   "Cross-dataset checks",
+   "Tested the frozen revision separately in the Philippines and Brazil. Six and two pairs respectively met the criterion. The joint test failed.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/ccac797e7efa291cd701f597f7ebce852ba78f6e"
+  ],
+  [
+   "论文修订",
+   "整理五组历史反例、复算记录和方法说明，将未通过的外部结果写入英文研究稿。",
+   "Manuscript revision",
+   "Documented five historical counterexamples, recalculations and methods. Included failed external tests in the English manuscript.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/ccac797e7efa291cd701f597f7ebce852ba78f6e"
+  ]
+ ],
+ "17": [
+  [
+   "工作簿核对",
+   "逐项对照四份归档工作簿，复算公式并检查图表引用。在线与离线记录各有两种排版，四份文件归为一个候选资料组。",
+   "Workbook audit",
+   "Compared four archived workbooks, recalculated formulas and checked chart references. Two layouts of each record type were grouped as one candidate collection.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/dc2ea6e18930cdda05a1170e543b31788448bef3"
+  ],
+  [
+   "有效观测统计",
+   "在线记录含 11 个时点。离线表列出 19 个名义时点，其中 10 个有实测值。另列运行编号、时间原点与报告发布时间等缺项。",
+   "Observation counts",
+   "Counted 11 online times and 10 populated times among 19 scheduled offline entries. Flagged run identifiers, time origins and release times for verification.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/dc2ea6e18930cdda05a1170e543b31788448bef3"
+  ],
+  [
+   "逐批影响分析",
+   "固定一小时预测，轮流移除一批评分。按批等权和按点加权两种算法下，只有移除第五批时，岭回归与保持法的排名同时反转。",
+   "Run influence",
+   "Removed one run at a time from one-hour scoring. Only dropping F5 reversed the ridge versus persistence ranking under both run and point weighting.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/b4e6fa7628daf1128c504aa690d7d67cde7c94c8"
+  ],
+  [
+   "评价范围核查",
+   "分开核对一小时预测的全部 40 个测点、目标时间在第 24 小时及以后的 25 个测点，以及提前 24 小时预测的结果，避免将不同任务混合评分。",
+   "Target definitions",
+   "Separated the 40 one-hour targets, the 25 targets at or after hour 24 and the separate 24-hour forecast task.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/b4e6fa7628daf1128c504aa690d7d67cde7c94c8"
+  ],
+  [
+   "平台核验方案",
+   "整理独立数学算例、原型软件回归和平台同输入对照的证据要求。将内部积分步长与输出采样间隔列为两个核查项。",
+   "Platform review",
+   "Separated independent reference tests, prototype regression and same-input platform comparison. Distinguished internal steps from output sampling.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/b4e6fa7628daf1128c504aa690d7d67cde7c94c8"
+  ],
+  [
+   "导师汇报",
+   "完成 16 页组会演示文稿的逐页讲稿和 48 组双语问答，补充计算示例、图表说明和证据局限。",
+   "Supervisor materials",
+   "Expanded notes for 16 slides and 48 bilingual questions and answers with calculations, figure explanations and limitations.",
+   "https://github.com/xuyuchen231-stack/conclusion/commit/b6c1c6e964e5932e26a97992a81ac16ee612ac91"
+  ]
+ ],
+ "18": [
+  [
+   "实测数据整理",
+   "按批次、变量和取样时刻去重。甲醇和干细胞重各有 40 个实测值，共享同一组取样时刻。每次留出一批，剩余四批提供 31–33 个训练值。",
+   "Assay audit",
+   "Deduplication by run, variable and time left 40 observations per outcome at the same times. Holding out one run left 31–33 values for fitting.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/5a3d7de93b85da7cfd03e35517bd91bd1cd1a2ed"
+  ],
+  [
+   "训练批数比较",
+   "枚举 75 种训练与测试批次分配，分别重新拟合均值和中位数模型。训练批数从一批增至四批时，中位数模型的甲醇平均绝对误差从 6.152 降至 5.956 g/L。",
+   "Training runs",
+   "Refitted mean and median models across 75 allocations. Increasing training runs from one to four reduced median-model methanol error from 6.152 to 5.956 g/L.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/5a3d7de93b85da7cfd03e35517bd91bd1cd1a2ed"
+  ],
+  [
+   "学习曲线",
+   "固定四个训练批次，逐档增加每批实测值。中位数模型首次满足五批误差增幅均不超过 10% 的条件时，甲醇每批用 4 个值，干重每批用 2 个值。",
+   "Learning curves",
+   "With four training runs, the median model first stayed within 10% of full-data error in all five folds at four methanol and two dry-weight assays per training run.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/5a3d7de93b85da7cfd03e35517bd91bd1cd1a2ed"
+  ],
+  [
+   "判据敏感性",
+   "干重的容差从 10% 收紧到 5% 后，中位数模型首次达标的训练批数由两批增至三批。换用均值模型，两项指标在 10% 容差下均为两批。",
+   "Tolerance check",
+   "Tightening the limit from 10% to 5% raised the first qualifying dry-weight median from two runs to three. With means, both outcomes met the 10% limit at two runs.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/5a3d7de93b85da7cfd03e35517bd91bd1cd1a2ed"
+  ],
+  [
+   "固定预测复算",
+   "保留原预测，枚举 3,125 种批次重抽排列。与最近一次化验值比较，线性岭回归和核岭回归分别出现 743 次和 1,203 次排名反转。",
+   "Rescoring",
+   "Across 3,125 ordered resamples with predictions fixed, linear and kernel ridge switched rank against persistence 743 and 1,203 times respectively.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/fd93dd226176fdd9d75970dcb41b53ef6f9f6329"
+  ],
+  [
+   "数值核验与归档",
+   "整理平台算术核验、参数剖面、学习曲线和逐项结果表。将动态模型重训列为单独的待验证任务。",
+   "Numerical checks",
+   "Archived arithmetic checks, parameter profiles, learning curves and result tables. Dynamic model refitting remains open.",
+   "https://github.com/xuyuchen231-stack/phd-research/commit/5a3d7de93b85da7cfd03e35517bd91bd1cd1a2ed"
+  ],
+  [
+   "研究网站",
+   "按八个研究章节重组中英文页面，将衍生研究与主课题分开，并补充逐日工作及证据链接。",
+   "Research site",
+   "Reorganised the bilingual site into eight chapters, separated related studies and expanded the daily evidence log.",
+   "https://github.com/xuyuchen231-stack/fermentation-dashboard/commit/61e84bdcccefbda80cbbb68cc4c39c0665da3d2a"
+  ]
+ ]
+}
 const daily={
-18:['重算不同数据量下的误差','Refit on smaller samples','甲醇用 16 个实测值、干重用 8 个，五批误差均未超出全量中位数基准的 110%。','16 methanol and 8 dry-weight assays first met the median baseline’s 10% tolerance.','尚不能据此确定动态模型需要多少数据。','Dynamic models may require different amounts of data.','methods'],
-17:['检查第五批对排名的影响','Check the influence of F5','去掉第五批评分，岭回归从领先 1.095 g/L 变为落后 0.189 g/L。','Removing F5 changed a 1.095 g/L lead into a 0.189 g/L deficit.','需用新批次检验排序。','The ranking needs testing on new runs.','validation'],
-16:['核对数据来源、许可和重复记录','Audit sources and duplicates','11 个来源、122 条序列、156,189 条事件。五条序列用于历史对照。','11 sources, 122 series and 156,189 events. Five series form the benchmark.','部分序列的独立性及化验发布时间待核。','Some group identities and assay release times remain uncertain.','data'],
-15:['统一不同时距的评分范围','Align forecast windows','改用共同的实测时刻比较，减少评分点不同带来的影响。','Compared forecasts on shared targets to limit differences in scoring coverage.','长期预测仍需独立验证。','Longer horizons need independent validation.','validation'],
-14:['记录模型版本与开发批次','Record versions and development runs','区分了用于开发的批次和后续独立验证所需的资料。','Separated development records from future validation evidence.','尚缺独立项目批次。','Independent project runs are still needed.','validation'],
+18:['训练数据量与排名稳定性','Refit on smaller samples','甲醇用 16 个实测值、干重用 8 个，五批误差均未超出全量中位数基准的 110%。','16 methanol and 8 dry-weight assays first met the median baseline’s 10% tolerance.','尚不能据此确定动态模型需要多少数据。','Dynamic models may require different amounts of data.','methods'],
+17:['工作簿核查与逐批复算','Check the influence of F5','去掉第五批评分，岭回归从领先 1.095 g/L 变为落后 0.189 g/L。','Removing F5 changed a 1.095 g/L lead into a 0.189 g/L deficit.','需用新批次检验排序。','The ranking needs testing on new runs.','validation'],
+16:['档案核查与外部复现','Audit sources and duplicates','11 个来源、122 条序列、156,189 条事件。五条序列用于历史对照。','11 sources, 122 series and 156,189 events. Five series form the benchmark.','部分序列的独立性及化验发布时间待核。','Some group identities and assay release times remain uncertain.','data'],
+15:['模型重训与长时距回测','Refitting and forecast horizons','完成七档时距比较。字段纠错后，六信号模型的甲醇误差从 54.864 降至 43.139 g/L。','Compared seven horizons. Correcting inputs reduced methanol error from 54.864 to 43.139 g/L.','长期预测仍需独立验证。','Longer horizons need independent validation.','validation'],
+14:['基准重训与数值复核','Benchmark reproduction','重训后 15 份 CSV 与归档一致，四种模拟延迟下的 2,560 行结果全部吻合。','All 15 CSV files and 2,560 rows across four delay scenarios matched the archive.','尚缺独立项目批次。','Independent project runs are still needed.','validation'],
 13:['整理五批历史回放','Assemble five historical runs','统一 F1–F5 的预测发出时刻与对照目标，建立逐批基准。','Aligned forecast issue times and targets for the F1–F5 benchmark.','历史回放尚不能证明实时性能。','Replay cannot establish live performance.','modeling'],
-12:['校对英文综述','Proofread the review','修订摘要并归档英文稿。','Revised the abstract and archived the manuscript.','归档记录未提供投稿状态。','The archive does not document submission.','publications']}
+12:['校对英文综述','Proofread the review','修订摘要并归档英文稿。','Revised the abstract and archived the manuscript.','当天可核实的是文稿修订，未查到单独的模型运行记录。','The revision is documented. No separate run log was located for this date.','publications']}
 const pages={overview:['Overview','总览'],...Object.fromEntries(chapters.map(c=>[c[0],[c[2],c[1]]])),methods:['Related studies','衍生研究'],publications:['Papers','论文'],log:['Daily log','每日记录']}
 const root='https://github.com/xuyuchen231-stack/',repo=root+'phd-research',archive='results-archive.html'
 let zh=true,metric=0
@@ -146,7 +459,7 @@ function render(){
  const errors=table([t('Mean absolute error (g/L)','平均绝对误差（g/L）'),t('Initial value','初值基准'),t('Mass balance','质量平衡')],[[t('Dry cell weight','干细胞重'),'21.75','2.40'],[t('Residual methanol','残余甲醇'),'6.53','5.96']])
  const article=(title,body,extra='')=>'<article><h3>'+title+'</h3><p>'+body+'</p>'+extra+'</article>'
  const record=(hash,en,cn)=>[archive+'#'+hash,en+' (中文)',cn]
- const week=[[18,"The information in five batches","五批数据的实测数量与评价结果","The five batches supplied 40 observations per outcome. We refitted a constant median to each training subset. With four equally sampled training batches, the first tested totals within 10% of the full-data error in every held-out batch were 16 for methanol and 8 for dry weight. The full-data median still missed methanol by 5.96 g/L on average. A separate check found 743 ranking reversals for linear ridge and 1,203 for kernel ridge in 3,125 resamples.","五批数据中，甲醇和干重各有 40 个实测目标。每次留出一整批，用其余四批的实测值重新估计中位数。每批等量抽取时，甲醇共 16 个、干重共 8 个标签，首次使五个留出批次的平均误差都不超过各自全量误差的 1.10 倍。全量中位数对甲醇的平均误差仍有 5.96 g/L。另一项固定预测的评分检验中，3,125 种重抽排列使线性岭回归和核岭回归分别反转 743 和 1,203 次。","https://github.com/xuyuchen231-stack/phd-research/blob/main/research_tracks/data-scarcity/2026-12-18/budget/README.md"],[17,"One batch changed the ranking","单批数据对模型排名的影响","Excluding F5 from scoring reversed the comparison between linear ridge and persistence. At 66 h the model underestimated methanol and overestimated biomass.","保留模型预测，仅去掉 F5 的评分，线性岭回归与保持法的排名就发生反转。第 66 小时，模型低估了甲醇浓度，高估了干细胞重。","https://github.com/xuyuchen231-stack/phd-research/blob/main/research_tracks/doctoral-review/paper03.md"],[16,"What the public archive contains","公开数据的规模与用途","The audit traced 156,189 events to 122 series from 11 sources. It recorded licences and separated shared or uncertain group identities from the five historical benchmark series.","按来源核对了 156,189 条事件，涉及 11 个来源、122 条序列。整理许可和分组关系后，单独列出五条历史基准序列。","https://xuyuchen231-stack.github.io/fermentation-dashboard/c03-s01/"],[15,"Comparing forecast horizons","预测时距与评分范围","Short and long horizons can be scored on different observations. The comparison was repeated on shared target times to separate the effects of the forecast horizon and the scoring window.","较长时距能评价的时点往往更少。将不同时距限定到共同的实测目标后，重新比较模型误差，检查排名变化是否受评价窗口影响。","https://github.com/xuyuchen231-stack/phd-research/commit/38a4d1ffb79745e12deefa9b8c7f9dd4eae761c6"],[14,"Separating development and validation","划分开发与独立验证","Existing model versions were frozen for later comparisons. The validation plan distinguishes the batches already used in development from future independent evidence.","记录已有模型版本及其开发批次，区分可用于历史复核的资料和后续独立验证需要的证据。","https://github.com/xuyuchen231-stack/phd-research/commit/66fee8d1e1b717b959df7a233d8357304b5a93df"],[13,"A five-batch reference","建立五批历史对照","The UAB replay and forecast benchmark established common issue times and a batch-level comparison for F1–F5.","整理 UAB F1–F5 的历史回放与预测基准，记录预测发出时刻和实测目标，为后续整批比较保留依据。","https://github.com/xuyuchen231-stack/phd-research/commit/31c446c4087d52a7741e3a06089078c68dfb942b"],[12,"Review manuscript","综述稿校对","An English review manuscript was archived after an abstract correction. The link leads to the related review collection.","保存了修订摘要后的英文综述稿。本日为稿件整理记录，链接指向相关综述资料。","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/README.md"]]
+ const week=[[18, "https://github.com/xuyuchen231-stack/phd-research/blob/main/research_tracks/data-scarcity/2026-12-18/budget/README.md"], [17, "https://github.com/xuyuchen231-stack/phd-research/blob/main/research_tracks/doctoral-review/paper03.md"], [16, "https://xuyuchen231-stack.github.io/fermentation-dashboard/c03-s01/"], [15, "https://github.com/xuyuchen231-stack/phd-research/commit/38a4d1ffb79745e12deefa9b8c7f9dd4eae761c6"], [14, "https://github.com/xuyuchen231-stack/phd-research/commit/66fee8d1e1b717b959df7a233d8357304b5a93df"], [13, "https://github.com/xuyuchen231-stack/phd-research/commit/31c446c4087d52a7741e3a06089078c68dfb942b"], [12, "https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/README.md"]]
  const papers=["https://github.com/xuyuchen231-stack/phd-research/blob/main/research_tracks/h3-h5/manuscript/manuscript.pdf","https://github.com/xuyuchen231-stack/phd-research/blob/main/research_tracks/h3-h5/manuscript/Overleaf.zip?raw=true","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/01-validation/Validation_Compact.pdf","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/01-validation/Validation_Overleaf.zip?raw=true","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/02-transfer/Pilot_Transfer_v2.pdf","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/02-transfer/Pilot_Transfer_v2_Overleaf.zip?raw=true","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/03-training-budget/Training_Budget.pdf","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/03-training-budget/Training_Budget_Overleaf.zip?raw=true","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/04-coverage/Forecast_Coverage.pdf","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/04-coverage/Forecast_Coverage_Overleaf.zip?raw=true","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/06-hybrid-review/Hybrid_Review_9Figures.pdf","https://github.com/xuyuchen231-stack/phd-research/blob/main/papers/06-hybrid-review/Hybrid_Review_9Figures_Overleaf.zip?raw=true"]
  const summaries=[
  ['With two scores per sequence, the original design reduced variability for two of six model pairs across 406 industrial identifiers. The revised design met the criterion for six pairs in the Philippines and two in Brazil.','每条序列选取两个时刻评分。在 406 个工业编号上，原方案使六对模型中的两对误差差值波动减小。修订方案在菲律宾数据上有六对达标，在巴西数据上有两对达标。'],
@@ -241,9 +554,13 @@ function render(){
  const fold=(name,html)=>'<details class="aux"><summary>'+name+'</summary>'+html+'</details>'
  const plots=keys=>keys?keys.split(' ').map(k=>F.caseHTML(k)).join(''):''
  const catalog=chapters.map((c,i)=>'<a class="route" href="#'+c[0]+'"><span class="num">0'+(i+1)+'</span><strong>'+pick(c,1)+'</strong><small>'+pick(c,3)+'</small><em>'+pick(c,11)+'　→</em></a>').join('')
- const dates=week.map(([day,en,cn,bodyEN,bodyCN,url])=>{
+ const dates=week.map(([day,url])=>{
+ const items=workItems[day]
+ const list=items.map(([cn,body,en,english,href])=>'<li><b>'+(href?link(href,t(en,cn)):t(en,cn))+'</b><span>'+t(english,body)+'</span></li>').join('')
+ const topics=items.map(row=>t(row[2],row[0])).join(' · ')
+
  const d=daily[day]
- return '<details class="entry" id="day-'+day+'"><summary><time datetime="2026-12-'+day+'">2026-12-'+day+'</time><strong>'+pick(d,0)+'</strong><span>'+pick(d,2)+'</span></summary><div><p>'+t(bodyEN,bodyCN)+'</p><p><b>'+t('Limit · ','证据局限　')+'</b>'+pick(d,4)+'</p>'+links([url,day===12?'Review collection':'Evidence',day===12?'综述资料':'原始记录'],['#'+d[6],...pages[d[6]]],...(day===18?[[url.replace('README.md','exact.csv'),'Results CSV','结果 CSV'],[repo+'/blob/main/research_tracks/data-scarcity/roadmap.md','Roadmap','研究路线图'],[root+'conclusion/blob/main/daily/2026-12-18/README.md','Daily report','当日汇报']]:[]))+'</div></details>'
+ return '<details class="entry" id="day-'+day+'"><summary><time datetime="2026-12-'+day+'">2026-12-'+day+'</time><strong>'+pick(d,0)+'</strong><span>'+pick(d,2)+'</span><small>'+topics+'</small></summary><div><ol class="tasks">'+list+'</ol><p><b>'+t('Limit · ','证据局限　')+'</b>'+pick(d,4)+'</p>'+links([url,day===12?'Review collection':'Evidence',day===12?'综述资料':'原始记录'],['#'+d[6],...pages[d[6]]],...(day===18?[[url.replace('README.md','exact.csv'),'Results CSV','结果 CSV'],[repo+'/blob/main/research_tracks/data-scarcity/roadmap.md','Roadmap','研究路线图'],[root+'conclusion/blob/main/daily/2026-12-18/README.md','Daily report','当日汇报']]:[]))+'</div></details>'
  })
  const weekly=t('12–18 Dec 2026 · Auckland','2026 年 12 月 12–18 日 · 奥克兰')
  const result='<div class="note"><strong>'+t('Five-run replay · Main finding','五批历史回放 · 主要发现')+'</strong><h2>'+t('The model tracked biomass better than the initial estimate but missed the late methanol rise.','质量平衡模型降低了生物量估计误差，但未反映第五批后期甲醇浓度的上升。')+'</h2>'+errors+'<small>'+t('Mean absolute error across five equally weighted batches. Lower is better.','表中为五批等权平均绝对误差，数值越小越接近实测。')+'</small></div>'
@@ -252,7 +569,7 @@ function render(){
  if(id==='overview'){
  html='<section class="intro"><div><span class="kicker">'+t('PHD RESEARCH　/　HISTORICAL TESTING','博士研究　/　历史数据验证阶段')+'</span><h1>'+t('Digital twins for laboratory fermentation','实验室规模发酵数字孪生建模')+'</h1><p>'+t('This study uses online process records to estimate yeast biomass and residual methanol between samples. The goal is a digital twin that updates in step with the laboratory reactor.','本研究利用发酵过程的在线记录，估计两次取样之间的酵母生物量和残余甲醇浓度。研究目标是建立与实验室反应器同步更新的数字孪生模型。')+'</p><p>'+t('The current study replays five completed runs from the Universitat Autònoma de Barcelona (UAB). Of 1,272 estimates per variable, 40 coincide with assays. The system is offline.','现阶段采用巴塞罗那自治大学（UAB）的五批历史数据进行回测。每个变量的 1,272 个估计时刻中，40 个有同期化验结果可供核对。系统尚未接入实时实验。')+'</p>'+go('research')+'　'+go('log')+'</div>'+result+'</section><section><div class="topline"><h2>'+t('Latest work','近期工作')+'</h2>'+link('#log',t('All seven days →','查看七天记录 →'))+'</div>'+dates.slice(0,2).join('')+'</section><section><h2>'+t('Research questions and progress','博士研究主线与进展')+'</h2>'+catalog+links(['#methods','Related studies','衍生研究'],['#publications','Papers and review','研究稿与综述'])+'</section>'+example
  }else if(id==='log'){
- html='<section><span class="kicker">'+weekly+'</span><h1>'+t('Daily research log','每日研究记录')+'</h1><p>'+t('This week the five-run benchmark revealed that one batch can reverse the model ranking. The data study tested a constant baseline only.','本周建立了五批历史对照，发现仅改变第五批是否参与评分，就会改变模型排名。数据量研究目前只验证了固定中位数基准。')+'</p><div class="topline headline"><button id="expand">'+t('Expand all','展开全部')+'</button>'+link(root+'conclusion/blob/main/weekly/2026-12-18/README.md',t('Bilingual report','中英周报'))+'</div>'+dates.join('')+links([root+'conclusion','Reports','汇报汇总'],[root+'fermentation-dashboard/commits/main/','Site history','网页更新记录'])+'<small>'+t('Select a date for evidence and limitations. Some sources require GitHub access.','点击日期展开研究依据与局限。部分原始记录需要 GitHub 仓库权限。')+'</small></section>'
+ html='<section><span class="kicker">'+weekly+'</span><h1>'+t('Daily research log','每日研究记录')+'</h1><p>'+t('This week covered benchmark reproduction, refitting, long-horizon testing and external scoring. Linked items show supporting commits. Auckland archive dates do not establish computation times.','本周复现五批历史基准，完成字段纠错后重训、长时距回测和外部评分复核。按奥克兰日期列出研究与归档记录。分项标题可查看对应提交，归档日期不代表计算持续时间。')+'</p><div class="topline headline"><button id="expand">'+t('Expand all','展开全部')+'</button>'+link(root+'conclusion/blob/main/weekly/2026-12-18/README.md',t('Bilingual report','中英周报'))+'</div>'+dates.join('')+links([root+'conclusion','Reports','汇报汇总'],[root+'fermentation-dashboard/commits/main/','Site history','网页更新记录'])+'<small>'+t('Select a date for evidence and limitations. Some sources require GitHub access.','点击日期展开研究依据与局限。部分原始记录需要 GitHub 仓库权限。')+'</small></section>'
  }else if(id==='publications'){
  html='<section><h1>'+t('Working papers and review','研究稿与综述')+'</h1><p>'+t('These studies examine evaluation and transfer across separate datasets. Their results do not establish live performance.','以下研究分别考察评价方法、跨尺度迁移与建模策略。各稿件使用的数据和评价指标不同，不能合并为实时系统的验证结果。')+'</p>'+detail.publications+fold(t('Figures from related analyses','相关分析图表'),plots('knn transfer fit interval'))+'</section>'
  }else if(id==='methods'){
